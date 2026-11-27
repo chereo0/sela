@@ -1,0 +1,7896 @@
+{
+ "objects": [
+  {
+   "name": "Indoor Pillar left side Enterance Poster 1",
+   "group": "Indoor Pillar left side Enterance Poster 1",
+   "min": [
+    18962.338,
+    0.565,
+    -5726.435
+   ],
+   "max": [
+    18963.65,
+    3.684,
+    -5727.732
+   ],
+   "tris": 12,
+   "mats": [
+    "Painted Plaster (ITVCZQ)",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor Pillar left side Enterance Poster 20",
+   "group": "Indoor Pillar left side Enterance Poster 20",
+   "min": [
+    19034.094,
+    0.565,
+    -5569.172
+   ],
+   "max": [
+    19035.406,
+    3.684,
+    -5570.47
+   ],
+   "tris": 12,
+   "mats": [
+    "Painted Plaster (ITVCZQ)",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor enterance 3 Pillar Poster .014",
+   "group": "Indoor enterance 3 Pillar Poster .014",
+   "min": [
+    18813.412,
+    0.558,
+    -5803.062
+   ],
+   "max": [
+    18814.67,
+    3.677,
+    -5804.337
+   ],
+   "tris": 12,
+   "mats": [
+    "Painted Plaster (ITVCZQ)",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor enterance 3 Pillar Poster .015",
+   "group": "Indoor enterance 3 Pillar Poster .015",
+   "min": [
+    18804.875,
+    0.558,
+    -5806.24
+   ],
+   "max": [
+    18806.133,
+    3.677,
+    -5807.515
+   ],
+   "tris": 12,
+   "mats": [
+    "Painted Plaster (ITVCZQ)",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor enterance 3 Pillar Poster .013",
+   "group": "Indoor enterance 3 Pillar Poster .013",
+   "min": [
+    18821.951,
+    0.558,
+    -5799.884
+   ],
+   "max": [
+    18823.209,
+    3.677,
+    -5801.159
+   ],
+   "tris": 12,
+   "mats": [
+    "Painted Plaster (ITVCZQ)",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor enterance 3 Pillar Poster ",
+   "group": "Indoor enterance 3 Pillar Poster ",
+   "min": [
+    18839.025,
+    0.558,
+    -5793.527
+   ],
+   "max": [
+    18840.283,
+    3.677,
+    -5794.803
+   ],
+   "tris": 12,
+   "mats": [
+    "Painted Plaster (ITVCZQ)",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor enterance 3 Pillar Poster .001",
+   "group": "Indoor enterance 3 Pillar Poster .001",
+   "min": [
+    18847.562,
+    0.558,
+    -5790.349
+   ],
+   "max": [
+    18848.82,
+    3.677,
+    -5791.625
+   ],
+   "tris": 12,
+   "mats": [
+    "Painted Plaster (ITVCZQ)",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor enterance 3 Pillar Poster .002",
+   "group": "Indoor enterance 3 Pillar Poster .002",
+   "min": [
+    18864.639,
+    0.558,
+    -5783.993
+   ],
+   "max": [
+    18865.896,
+    3.578,
+    -5785.269
+   ],
+   "tris": 12,
+   "mats": [
+    "Painted Plaster (ITVCZQ)",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor enterance 3 Pillar Poster .003",
+   "group": "Indoor enterance 3 Pillar Poster .003",
+   "min": [
+    18873.176,
+    0.558,
+    -5780.815
+   ],
+   "max": [
+    18874.434,
+    3.677,
+    -5782.09
+   ],
+   "tris": 12,
+   "mats": [
+    "Painted Plaster (ITVCZQ)",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor enterance 3 Pillar Poster .004",
+   "group": "Indoor enterance 3 Pillar Poster .004",
+   "min": [
+    18890.252,
+    0.558,
+    -5774.459
+   ],
+   "max": [
+    18891.51,
+    3.677,
+    -5775.734
+   ],
+   "tris": 12,
+   "mats": [
+    "Painted Plaster (ITVCZQ)",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor enterance 3 Pillar Poster .005",
+   "group": "Indoor enterance 3 Pillar Poster .005",
+   "min": [
+    18881.715,
+    0.558,
+    -5777.637
+   ],
+   "max": [
+    18882.973,
+    3.578,
+    -5778.913
+   ],
+   "tris": 12,
+   "mats": [
+    "Painted Plaster (ITVCZQ)",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor enterance 3 Pillar Poster .006",
+   "group": "Indoor enterance 3 Pillar Poster .006",
+   "min": [
+    18898.789,
+    0.558,
+    -5771.281
+   ],
+   "max": [
+    18900.047,
+    3.677,
+    -5772.556
+   ],
+   "tris": 12,
+   "mats": [
+    "Painted Plaster (ITVCZQ)",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor enterance 3 Pillar Poster .007",
+   "group": "Indoor enterance 3 Pillar Poster .007",
+   "min": [
+    18907.326,
+    0.558,
+    -5768.103
+   ],
+   "max": [
+    18908.584,
+    3.677,
+    -5769.378
+   ],
+   "tris": 12,
+   "mats": [
+    "Painted Plaster (ITVCZQ)",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor enterance 3 Pillar Poster .008",
+   "group": "Indoor enterance 3 Pillar Poster .008",
+   "min": [
+    18915.865,
+    0.558,
+    -5764.925
+   ],
+   "max": [
+    18917.123,
+    3.677,
+    -5766.2
+   ],
+   "tris": 12,
+   "mats": [
+    "Painted Plaster (ITVCZQ)",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor enterance 3 Pillar Poster .009",
+   "group": "Indoor enterance 3 Pillar Poster .009",
+   "min": [
+    18924.402,
+    0.558,
+    -5761.747
+   ],
+   "max": [
+    18925.66,
+    3.677,
+    -5763.022
+   ],
+   "tris": 12,
+   "mats": [
+    "Painted Plaster (ITVCZQ)",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor enterance 3 Pillar Poster .010",
+   "group": "Indoor enterance 3 Pillar Poster .010",
+   "min": [
+    18932.939,
+    0.558,
+    -5758.568
+   ],
+   "max": [
+    18934.197,
+    3.578,
+    -5759.844
+   ],
+   "tris": 12,
+   "mats": [
+    "Painted Plaster (ITVCZQ)",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor enterance 3 Pillar Poster .011",
+   "group": "Indoor enterance 3 Pillar Poster .011",
+   "min": [
+    18830.488,
+    0.558,
+    -5796.706
+   ],
+   "max": [
+    18831.746,
+    3.677,
+    -5797.981
+   ],
+   "tris": 12,
+   "mats": [
+    "Painted Plaster (ITVCZQ)",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor Pillar left side Enterance Poster 24",
+   "group": "Indoor Pillar left side Enterance Poster 24",
+   "min": [
+    19049.178,
+    0.558,
+    -5536.113
+   ],
+   "max": [
+    19050.49,
+    3.677,
+    -5537.411
+   ],
+   "tris": 12,
+   "mats": [
+    "Painted Plaster (ITVCZQ)",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor Center Pillar Poster ",
+   "group": "Indoor Center Pillar Poster ",
+   "min": [
+    18969.965,
+    1.813,
+    -5759.971
+   ],
+   "max": [
+    18972.168,
+    5.313,
+    -5761.876
+   ],
+   "tris": 32,
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor Center Pillar Poster .001",
+   "group": "Indoor Center Pillar Poster .001",
+   "min": [
+    18964.887,
+    1.813,
+    -5770.142
+   ],
+   "max": [
+    18966.652,
+    5.313,
+    -5772.29
+   ],
+   "tris": 32,
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Outdoor left Side entrance poster 14",
+   "group": "Outdoor left Side entrance poster 14",
+   "min": [
+    18965.42,
+    1.798,
+    -5717.82
+   ],
+   "max": [
+    18965.881,
+    12.628,
+    -5718.801
+   ],
+   "tris": 12,
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Outdoor left Side entrance poster 13",
+   "group": "Outdoor left Side entrance poster 13",
+   "min": [
+    18969.189,
+    1.798,
+    -5709.555
+   ],
+   "max": [
+    18969.65,
+    12.628,
+    -5710.536
+   ],
+   "tris": 12,
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Outdoor left Side entrance poster 22",
+   "group": "Outdoor left Side entrance poster 22",
+   "min": [
+    18855.797,
+    1.798,
+    -5786.469
+   ],
+   "max": [
+    18856.805,
+    12.628,
+    -5786.859
+   ],
+   "tris": 12,
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Outdoor left Side entrance poster 24",
+   "group": "Outdoor left Side entrance poster 24",
+   "min": [
+    18838.721,
+    1.798,
+    -5792.825
+   ],
+   "max": [
+    18839.729,
+    12.628,
+    -5793.215
+   ],
+   "tris": 12,
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Outdoor left Side entrance poster 21",
+   "group": "Outdoor left Side entrance poster 21",
+   "min": [
+    18872.871,
+    1.798,
+    -5780.113
+   ],
+   "max": [
+    18873.879,
+    12.628,
+    -5780.503
+   ],
+   "tris": 12,
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Outdoor left Side entrance poster 26",
+   "group": "Outdoor left Side entrance poster 26",
+   "min": [
+    18821.646,
+    1.798,
+    -5799.182
+   ],
+   "max": [
+    18822.654,
+    12.628,
+    -5799.572
+   ],
+   "tris": 12,
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Outdoor left Side entrance poster 25",
+   "group": "Outdoor left Side entrance poster 25",
+   "min": [
+    18830.184,
+    1.798,
+    -5796.003
+   ],
+   "max": [
+    18831.191,
+    12.628,
+    -5796.394
+   ],
+   "tris": 12,
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Outdoor left Side entrance poster 20",
+   "group": "Outdoor left Side entrance poster 20",
+   "min": [
+    18889.951,
+    1.798,
+    -5773.755
+   ],
+   "max": [
+    18890.959,
+    12.628,
+    -5774.145
+   ],
+   "tris": 12,
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Outdoor left Side entrance poster 23",
+   "group": "Outdoor left Side entrance poster 23",
+   "min": [
+    18847.26,
+    1.798,
+    -5789.647
+   ],
+   "max": [
+    18848.268,
+    12.628,
+    -5790.038
+   ],
+   "tris": 12,
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Outdoor left Side entrance poster 19",
+   "group": "Outdoor left Side entrance poster 19",
+   "min": [
+    18898.49,
+    1.798,
+    -5770.577
+   ],
+   "max": [
+    18899.498,
+    12.628,
+    -5770.967
+   ],
+   "tris": 12,
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Outdoor left Side entrance poster 18",
+   "group": "Outdoor left Side entrance poster 18",
+   "min": [
+    18907.027,
+    1.798,
+    -5767.399
+   ],
+   "max": [
+    18908.035,
+    12.628,
+    -5767.789
+   ],
+   "tris": 12,
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Outdoor left Side entrance poster 15",
+   "group": "Outdoor left Side entrance poster 15",
+   "min": [
+    18961.648,
+    1.805,
+    -5726.084
+   ],
+   "max": [
+    18962.109,
+    12.635,
+    -5727.065
+   ],
+   "tris": 12,
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Outdoor left Side entrance poster 16",
+   "group": "Outdoor left Side entrance poster 16",
+   "min": [
+    18924.104,
+    1.798,
+    -5761.043
+   ],
+   "max": [
+    18925.111,
+    12.628,
+    -5761.433
+   ],
+   "tris": 12,
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Outdoor left Side entrance poster 17",
+   "group": "Outdoor left Side entrance poster 17",
+   "min": [
+    18915.564,
+    1.798,
+    -5764.221
+   ],
+   "max": [
+    18916.572,
+    12.628,
+    -5764.611
+   ],
+   "tris": 12,
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Outdoor left Side entrance poster 27",
+   "group": "Outdoor left Side entrance poster 27",
+   "min": [
+    18813.107,
+    1.798,
+    -5802.36
+   ],
+   "max": [
+    18814.115,
+    12.628,
+    -5802.75
+   ],
+   "tris": 12,
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Outdoor left Side entrance poster 28",
+   "group": "Outdoor left Side entrance poster 28",
+   "min": [
+    18804.574,
+    1.798,
+    -5805.536
+   ],
+   "max": [
+    18805.582,
+    12.628,
+    -5805.926
+   ],
+   "tris": 12,
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor Center Pillar Poster .002",
+   "group": "Indoor Center Pillar Poster .002",
+   "min": [
+    18957.453,
+    1.813,
+    -5772.302
+   ],
+   "max": [
+    18959.273,
+    5.313,
+    -5774.473
+   ],
+   "tris": 32,
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor Center Pillar Poster .003",
+   "group": "Indoor Center Pillar Poster .003",
+   "min": [
+    18948.85,
+    1.813,
+    -5775.505
+   ],
+   "max": [
+    18950.67,
+    5.313,
+    -5777.676
+   ],
+   "tris": 32,
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor Center Pillar Poster .004",
+   "group": "Indoor Center Pillar Poster .004",
+   "min": [
+    18976.199,
+    1.813,
+    -5746.343
+   ],
+   "max": [
+    18978.117,
+    10.104,
+    -5748.018
+   ],
+   "tris": 20,
+   "mats": [
+    "Aluminium (0KSEQV)",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor 2nd entrance Glass Poster 1",
+   "group": "Indoor 2nd entrance Glass Poster 1",
+   "min": [
+    19038.436,
+    1.82,
+    -5442.676
+   ],
+   "max": [
+    19061.367,
+    7.98,
+    -5527.686
+   ],
+   "tris": 20,
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor Pillar left side Enterance Poster 22",
+   "group": "Indoor Pillar left side Enterance Poster 22",
+   "min": [
+    19041.635,
+    0.558,
+    -5552.643
+   ],
+   "max": [
+    19042.947,
+    3.677,
+    -5553.94
+   ],
+   "tris": 12,
+   "mats": [
+    "Painted Plaster (ITVCZQ)",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Outdoor_right_VIP_Poster",
+   "group": "Outdoor_right_VIP_Poster",
+   "min": [
+    19085.174,
+    6.166,
+    -5453.557
+   ],
+   "max": [
+    19094.719,
+    10.456,
+    -5457.836
+   ],
+   "tris": 2,
+   "mats": [
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor 2nd enterance Pillar Poster 1",
+   "group": "Indoor 2nd enterance Pillar Poster 1",
+   "min": [
+    19045.184,
+    1.813,
+    -5474.129
+   ],
+   "max": [
+    19047.242,
+    12.479,
+    -5475.865
+   ],
+   "tris": 22,
+   "mats": [
+    "Aluminium (0KSEQV)",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor 2nd enterance Pillar Poster 4",
+   "group": "Indoor 2nd enterance Pillar Poster 4",
+   "min": [
+    19041.707,
+    1.813,
+    -5482.028
+   ],
+   "max": [
+    19043.598,
+    12.479,
+    -5483.401
+   ],
+   "tris": 22,
+   "mats": [
+    "Aluminium (0KSEQV)",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor 2nd enterance Pillar Poster 2",
+   "group": "Indoor 2nd enterance Pillar Poster 2",
+   "min": [
+    19048.328,
+    1.813,
+    -5467.319
+   ],
+   "max": [
+    19050.387,
+    12.479,
+    -5469.055
+   ],
+   "tris": 22,
+   "mats": [
+    "Aluminium (0KSEQV)",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor 2nd entrance wall Poster 1",
+   "group": "Indoor 2nd entrance wall Poster 1",
+   "min": [
+    18971.332,
+    7.981,
+    -5427.339
+   ],
+   "max": [
+    19070.047,
+    15.545,
+    -5537.578
+   ],
+   "tris": 89,
+   "mats": [
+    "Crazing Tile, Stack (AIKTWH)",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor 2nd entrance wall Poster 8",
+   "group": "Indoor 2nd entrance wall Poster 8",
+   "min": [
+    19058.186,
+    1.813,
+    -5464.132
+   ],
+   "max": [
+    19061.939,
+    12.479,
+    -5471.979
+   ],
+   "tris": 68,
+   "mats": [
+    "Aluminium (0KSEQV)",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor 2nd entrance wall Poster 5",
+   "group": "Indoor 2nd entrance wall Poster 5",
+   "min": [
+    19039.25,
+    9.979,
+    -5482.946
+   ],
+   "max": [
+    19042.807,
+    12.479,
+    -5489.982
+   ],
+   "tris": 12,
+   "mats": [
+    "Aluminium (0KSEQV)",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor 2nd entrance wall Poster 6",
+   "group": "Indoor 2nd entrance wall Poster 6",
+   "min": [
+    19042.656,
+    9.979,
+    -5475.476
+   ],
+   "max": [
+    19046.213,
+    12.479,
+    -5482.512
+   ],
+   "tris": 12,
+   "mats": [
+    "Aluminium (0KSEQV)",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor 2nd entrance wall Poster 7",
+   "group": "Indoor 2nd entrance wall Poster 7",
+   "min": [
+    19046.264,
+    9.979,
+    -5468.603
+   ],
+   "max": [
+    19049.338,
+    12.479,
+    -5474.595
+   ],
+   "tris": 12,
+   "mats": [
+    "Aluminium (0KSEQV)",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor Vip Glass Poster 1",
+   "group": "Indoor Vip Glass Poster 1",
+   "min": [
+    19058.217,
+    1.813,
+    -5471.942
+   ],
+   "max": [
+    19074.721,
+    17.001,
+    -5479.61
+   ],
+   "tris": 16,
+   "mats": [
+    "Aluminium (0KSEQV)",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor VIP Pillar Poster 1",
+   "group": "Indoor VIP Pillar Poster 1",
+   "min": [
+    19109.055,
+    1.813,
+    -5485.054
+   ],
+   "max": [
+    19110.738,
+    4.813,
+    -5486.615
+   ],
+   "tris": 32,
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor VIP Pillar Poster.001",
+   "group": "Indoor VIP Pillar Poster.001",
+   "min": [
+    19112.906,
+    1.813,
+    -5476.607
+   ],
+   "max": [
+    19114.59,
+    4.813,
+    -5478.168
+   ],
+   "tris": 32,
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor VIP Pillar Poster.002",
+   "group": "Indoor VIP Pillar Poster.002",
+   "min": [
+    19082.148,
+    1.813,
+    -5482.795
+   ],
+   "max": [
+    19083.832,
+    4.813,
+    -5484.355
+   ],
+   "tris": 32,
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor VIP Pillar Poster.003",
+   "group": "Indoor VIP Pillar Poster.003",
+   "min": [
+    19071.023,
+    1.813,
+    -5486.388
+   ],
+   "max": [
+    19072.707,
+    4.813,
+    -5487.948
+   ],
+   "tris": 32,
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor VIP Pillar Poster.004",
+   "group": "Indoor VIP Pillar Poster.004",
+   "min": [
+    19085.924,
+    1.813,
+    -5474.511
+   ],
+   "max": [
+    19087.607,
+    4.813,
+    -5476.072
+   ],
+   "tris": 32,
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor VIP Pillar Poster.005",
+   "group": "Indoor VIP Pillar Poster.005",
+   "min": [
+    19089.775,
+    1.813,
+    -5466.064
+   ],
+   "max": [
+    19091.459,
+    4.813,
+    -5467.625
+   ],
+   "tris": 32,
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor VIP Pillar Poster.006",
+   "group": "Indoor VIP Pillar Poster.006",
+   "min": [
+    19101.986,
+    1.813,
+    -5471.63
+   ],
+   "max": [
+    19103.67,
+    4.813,
+    -5473.191
+   ],
+   "tris": 32,
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor VIP Pillar Poster.007",
+   "group": "Indoor VIP Pillar Poster.007",
+   "min": [
+    19094.359,
+    1.813,
+    -5488.361
+   ],
+   "max": [
+    19096.043,
+    4.813,
+    -5489.921
+   ],
+   "tris": 32,
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor VIP Pillar Poster.008",
+   "group": "Indoor VIP Pillar Poster.008",
+   "min": [
+    19098.137,
+    1.813,
+    -5480.077
+   ],
+   "max": [
+    19099.82,
+    4.813,
+    -5481.638
+   ],
+   "tris": 32,
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor Pillar left side Enterance Poster 7",
+   "group": "Indoor Pillar left side Enterance Poster 7",
+   "min": [
+    18984.984,
+    0.565,
+    -5676.799
+   ],
+   "max": [
+    18986.297,
+    3.684,
+    -5678.097
+   ],
+   "tris": 12,
+   "mats": [
+    "Painted Plaster (ITVCZQ)",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor Pillar left side Enterance Poster 6",
+   "group": "Indoor Pillar left side Enterance Poster 6",
+   "min": [
+    18981.203,
+    0.565,
+    -5685.087
+   ],
+   "max": [
+    18982.516,
+    3.585,
+    -5686.385
+   ],
+   "tris": 12,
+   "mats": [
+    "Painted Plaster (ITVCZQ)",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor Pillar left side Enterance Poster 8",
+   "group": "Indoor Pillar left side Enterance Poster 8",
+   "min": [
+    18988.768,
+    0.565,
+    -5668.512
+   ],
+   "max": [
+    18990.08,
+    3.585,
+    -5669.809
+   ],
+   "tris": 12,
+   "mats": [
+    "Painted Plaster (ITVCZQ)",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor Pillar left side Enterance Poster 18",
+   "group": "Indoor Pillar left side Enterance Poster 18",
+   "min": [
+    19026.531,
+    0.565,
+    -5585.748
+   ],
+   "max": [
+    19027.844,
+    3.684,
+    -5587.045
+   ],
+   "tris": 12,
+   "mats": [
+    "Painted Plaster (ITVCZQ)",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor Pillar left side Enterance Poster 19",
+   "group": "Indoor Pillar left side Enterance Poster 19",
+   "min": [
+    19030.312,
+    0.565,
+    -5577.46
+   ],
+   "max": [
+    19031.625,
+    3.585,
+    -5578.757
+   ],
+   "tris": 12,
+   "mats": [
+    "Painted Plaster (ITVCZQ)",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor enterance 3 Pillar Poster .012",
+   "group": "Indoor enterance 3 Pillar Poster .012",
+   "min": [
+    18856.102,
+    0.558,
+    -5787.171
+   ],
+   "max": [
+    18857.359,
+    3.677,
+    -5788.447
+   ],
+   "tris": 12,
+   "mats": [
+    "Painted Plaster (ITVCZQ)",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor Pillar left side Enterance Poster 2",
+   "group": "Indoor Pillar left side Enterance Poster 2",
+   "min": [
+    18966.105,
+    0.558,
+    -5718.17
+   ],
+   "max": [
+    18967.418,
+    3.677,
+    -5719.467
+   ],
+   "tris": 12,
+   "mats": [
+    "Painted Plaster (ITVCZQ)",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor Pillar left side Enterance Poster 3",
+   "group": "Indoor Pillar left side Enterance Poster 3",
+   "min": [
+    18969.877,
+    0.558,
+    -5709.905
+   ],
+   "max": [
+    18971.189,
+    3.677,
+    -5711.203
+   ],
+   "tris": 12,
+   "mats": [
+    "Painted Plaster (ITVCZQ)",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor Pillar left side Enterance Poster 4",
+   "group": "Indoor Pillar left side Enterance Poster 4",
+   "min": [
+    18973.648,
+    0.558,
+    -5701.641
+   ],
+   "max": [
+    18974.961,
+    3.677,
+    -5702.938
+   ],
+   "tris": 12,
+   "mats": [
+    "Painted Plaster (ITVCZQ)",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Outdoor Right Side entrance poster 2",
+   "group": "Outdoor Right Side entrance poster 2",
+   "min": [
+    19037.18,
+    1.831,
+    -5680.265
+   ],
+   "max": [
+    19044.953,
+    6.924,
+    -5697.599
+   ],
+   "tris": 26,
+   "mats": [
+    "Poster"
+   ]
+  },
+  {
+   "name": "outdoor Right Side entrance poster 1",
+   "group": "outdoor Right Side entrance poster 1",
+   "min": [
+    18930.906,
+    1.881,
+    -5809.558
+   ],
+   "max": [
+    18948.711,
+    6.974,
+    -5816.185
+   ],
+   "tris": 26,
+   "mats": [
+    "Poster"
+   ]
+  },
+  {
+   "name": "Outdoor left Side entrance poster 10",
+   "group": "Outdoor left Side entrance poster 10",
+   "min": [
+    18984.297,
+    1.805,
+    -5676.449
+   ],
+   "max": [
+    18984.758,
+    12.635,
+    -5677.43
+   ],
+   "tris": 12,
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Outdoor left Side entrance poster 12",
+   "group": "Outdoor left Side entrance poster 12",
+   "min": [
+    18972.961,
+    1.798,
+    -5701.291
+   ],
+   "max": [
+    18973.422,
+    12.628,
+    -5702.271
+   ],
+   "tris": 12,
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Outdoor left Side entrance poster 11",
+   "group": "Outdoor left Side entrance poster 11",
+   "min": [
+    18976.732,
+    1.798,
+    -5693.026
+   ],
+   "max": [
+    18977.193,
+    12.628,
+    -5694.007
+   ],
+   "tris": 12,
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor Pillar left side Enterance Poster 10",
+   "group": "Indoor Pillar left side Enterance Poster 10",
+   "min": [
+    18996.33,
+    0.565,
+    -5651.936
+   ],
+   "max": [
+    18997.643,
+    3.585,
+    -5653.233
+   ],
+   "tris": 12,
+   "mats": [
+    "Painted Plaster (ITVCZQ)",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor Pillar left side Enterance Poster 11",
+   "group": "Indoor Pillar left side Enterance Poster 11",
+   "min": [
+    19000.111,
+    0.565,
+    -5643.647
+   ],
+   "max": [
+    19001.424,
+    3.684,
+    -5644.945
+   ],
+   "tris": 12,
+   "mats": [
+    "Painted Plaster (ITVCZQ)",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor Pillar left side Enterance Poster 17",
+   "group": "Indoor Pillar left side Enterance Poster 17",
+   "min": [
+    19022.75,
+    0.565,
+    -5594.036
+   ],
+   "max": [
+    19024.062,
+    3.585,
+    -5595.333
+   ],
+   "tris": 12,
+   "mats": [
+    "Painted Plaster (ITVCZQ)",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor Pillar left side Enterance Poster 5",
+   "group": "Indoor Pillar left side Enterance Poster 5",
+   "min": [
+    18977.42,
+    0.558,
+    -5693.376
+   ],
+   "max": [
+    18978.732,
+    3.677,
+    -5694.673
+   ],
+   "tris": 12,
+   "mats": [
+    "Painted Plaster (ITVCZQ)",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor Pillar left side Enterance Poster 12",
+   "group": "Indoor Pillar left side Enterance Poster 12",
+   "min": [
+    19003.881,
+    0.558,
+    -5635.383
+   ],
+   "max": [
+    19005.193,
+    3.677,
+    -5636.68
+   ],
+   "tris": 12,
+   "mats": [
+    "Painted Plaster (ITVCZQ)",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor Pillar left side Enterance Poster 15",
+   "group": "Indoor Pillar left side Enterance Poster 15",
+   "min": [
+    19015.195,
+    0.558,
+    -5610.589
+   ],
+   "max": [
+    19016.508,
+    3.677,
+    -5611.886
+   ],
+   "tris": 12,
+   "mats": [
+    "Painted Plaster (ITVCZQ)",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor Pillar left side Enterance Poster 13",
+   "group": "Indoor Pillar left side Enterance Poster 13",
+   "min": [
+    19007.652,
+    0.558,
+    -5627.118
+   ],
+   "max": [
+    19008.965,
+    3.677,
+    -5628.416
+   ],
+   "tris": 12,
+   "mats": [
+    "Painted Plaster (ITVCZQ)",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor Pillar left side Enterance Poster 16",
+   "group": "Indoor Pillar left side Enterance Poster 16",
+   "min": [
+    19018.965,
+    0.558,
+    -5602.324
+   ],
+   "max": [
+    19020.277,
+    3.677,
+    -5603.622
+   ],
+   "tris": 12,
+   "mats": [
+    "Painted Plaster (ITVCZQ)",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor Pillar left side Enterance Poster 21",
+   "group": "Indoor Pillar left side Enterance Poster 21",
+   "min": [
+    19037.863,
+    0.558,
+    -5560.907
+   ],
+   "max": [
+    19039.176,
+    3.677,
+    -5562.205
+   ],
+   "tris": 12,
+   "mats": [
+    "Painted Plaster (ITVCZQ)",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor Pillar left side Enterance Poster 14",
+   "group": "Indoor Pillar left side Enterance Poster 14",
+   "min": [
+    19011.424,
+    0.558,
+    -5618.853
+   ],
+   "max": [
+    19012.736,
+    3.677,
+    -5620.15
+   ],
+   "tris": 12,
+   "mats": [
+    "Painted Plaster (ITVCZQ)",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Outdoor left Side entrance poster 9",
+   "group": "Outdoor left Side entrance poster 9",
+   "min": [
+    18991.859,
+    1.805,
+    -5659.873
+   ],
+   "max": [
+    18992.32,
+    12.635,
+    -5660.854
+   ],
+   "tris": 12,
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Outdoor left Side entrance poster 8",
+   "group": "Outdoor left Side entrance poster 8",
+   "min": [
+    18999.422,
+    1.805,
+    -5643.297
+   ],
+   "max": [
+    18999.883,
+    12.635,
+    -5644.278
+   ],
+   "tris": 12,
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Outdoor left Side entrance poster 6",
+   "group": "Outdoor left Side entrance poster 6",
+   "min": [
+    19006.965,
+    1.798,
+    -5626.768
+   ],
+   "max": [
+    19007.426,
+    12.628,
+    -5627.749
+   ],
+   "tris": 12,
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Outdoor left Side entrance poster 5",
+   "group": "Outdoor left Side entrance poster 5",
+   "min": [
+    19010.736,
+    1.798,
+    -5618.503
+   ],
+   "max": [
+    19011.197,
+    12.628,
+    -5619.484
+   ],
+   "tris": 12,
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Outdoor left Side entrance poster 4",
+   "group": "Outdoor left Side entrance poster 4",
+   "min": [
+    19014.508,
+    1.798,
+    -5610.239
+   ],
+   "max": [
+    19014.969,
+    12.628,
+    -5611.22
+   ],
+   "tris": 12,
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Outdoor left Side entrance poster 3",
+   "group": "Outdoor left Side entrance poster 3",
+   "min": [
+    19018.279,
+    1.798,
+    -5601.974
+   ],
+   "max": [
+    19018.74,
+    12.628,
+    -5602.955
+   ],
+   "tris": 12,
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Outdoor left Side entrance poster 7",
+   "group": "Outdoor left Side entrance poster 7",
+   "min": [
+    19003.193,
+    1.798,
+    -5635.033
+   ],
+   "max": [
+    19003.654,
+    12.628,
+    -5636.014
+   ],
+   "tris": 12,
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "outdoor right side 2nd enterance ",
+   "group": "outdoor right side 2nd enterance ",
+   "min": [
+    19000.729,
+    2.726,
+    -5420.573
+   ],
+   "max": [
+    19001.342,
+    8.285,
+    -5422.223
+   ],
+   "tris": 2,
+   "mats": [
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor Pillar left side Enterance Poster 9",
+   "group": "Indoor Pillar left side Enterance Poster 9",
+   "min": [
+    18992.549,
+    0.565,
+    -5660.224
+   ],
+   "max": [
+    18993.861,
+    3.684,
+    -5661.521
+   ],
+   "tris": 12,
+   "mats": [
+    "Painted Plaster (ITVCZQ)",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor Pillar left side Enterance Poster 23",
+   "group": "Indoor Pillar left side Enterance Poster 23",
+   "min": [
+    19045.406,
+    0.558,
+    -5544.378
+   ],
+   "max": [
+    19046.719,
+    3.677,
+    -5545.675
+   ],
+   "tris": 12,
+   "mats": [
+    "Painted Plaster (ITVCZQ)",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor 2nd entrance DoorPoster 1",
+   "group": "Indoor 2nd entrance DoorPoster 1",
+   "min": [
+    19003.121,
+    3.991,
+    -5525.132
+   ],
+   "max": [
+    19017.08,
+    6.111,
+    -5531.518
+   ],
+   "tris": 6,
+   "mats": [
+    "Poster"
+   ]
+  },
+  {
+   "name": "outdoor_second_right_door_Poster_2nd entry",
+   "group": "outdoor_second_right_door_Poster_2nd entry",
+   "min": [
+    18993.133,
+    1.778,
+    -5438.323
+   ],
+   "max": [
+    18996.16,
+    8.47,
+    -5439.474
+   ],
+   "tris": 12,
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "outdoor_second_leftt_door_Poster_2nd entry",
+   "group": "outdoor_second_leftt_door_Poster_2nd entry",
+   "min": [
+    18979.947,
+    1.778,
+    -5442.742
+   ],
+   "max": [
+    18984.289,
+    8.47,
+    -5444.382
+   ],
+   "tris": 12,
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor 2nd entrance Glass Poster 2",
+   "group": "Indoor 2nd entrance Glass Poster 2",
+   "min": [
+    18984.951,
+    1.813,
+    -5456.19
+   ],
+   "max": [
+    18988.812,
+    10.769,
+    -5466.366
+   ],
+   "tris": 12,
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor 2nd entrance DoorPoster 3",
+   "group": "Indoor 2nd entrance DoorPoster 3",
+   "min": [
+    19048.078,
+    4.007,
+    -5487.071
+   ],
+   "max": [
+    19051.158,
+    7.973,
+    -5493.827
+   ],
+   "tris": 2,
+   "mats": [
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor 2nd entrance DoorPoster 7",
+   "group": "Indoor 2nd entrance DoorPoster 7",
+   "min": [
+    18984.844,
+    1.813,
+    -5441.217
+   ],
+   "max": [
+    18994.264,
+    5.213,
+    -5445.531
+   ],
+   "tris": 44,
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor 2nd entrance DoorPoster 6",
+   "group": "Indoor 2nd entrance DoorPoster 6",
+   "min": [
+    18996.863,
+    1.885,
+    -5436.798
+   ],
+   "max": [
+    19006.135,
+    5.285,
+    -5441.057
+   ],
+   "tris": 44,
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Outdoor_Right Side entrance poster 3",
+   "group": "Outdoor_Right Side entrance poster 3",
+   "min": [
+    19121.291,
+    1.831,
+    -5492.691
+   ],
+   "max": [
+    19129.064,
+    6.924,
+    -5510.025
+   ],
+   "tris": 26,
+   "mats": [
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor Small enterance right side Poster 1",
+   "group": "Indoor Small enterance right side Poster 1",
+   "min": [
+    18980.986,
+    1.825,
+    -5446.51
+   ],
+   "max": [
+    18983.785,
+    8.285,
+    -5454.031
+   ],
+   "tris": 2,
+   "mats": [
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor 2nd entrance DoorPoster 2",
+   "group": "Indoor 2nd entrance DoorPoster 2",
+   "min": [
+    19044.639,
+    4.007,
+    -5494.526
+   ],
+   "max": [
+    19047.719,
+    7.973,
+    -5501.282
+   ],
+   "tris": 2,
+   "mats": [
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor 2nd entrance Glass Poster 4",
+   "group": "Indoor 2nd entrance Glass Poster 4",
+   "min": [
+    18993.693,
+    1.813,
+    -5479.698
+   ],
+   "max": [
+    18997.494,
+    10.769,
+    -5489.852
+   ],
+   "tris": 12,
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor 2nd entrance Glass Poster 3",
+   "group": "Indoor 2nd entrance Glass Poster 3",
+   "min": [
+    18989.234,
+    1.813,
+    -5467.717
+   ],
+   "max": [
+    18993.035,
+    10.769,
+    -5477.87
+   ],
+   "tris": 12,
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor 2nd entrance DoorPoster 4",
+   "group": "Indoor 2nd entrance DoorPoster 4",
+   "min": [
+    19051.641,
+    4.007,
+    -5479.355
+   ],
+   "max": [
+    19054.721,
+    7.973,
+    -5486.111
+   ],
+   "tris": 2,
+   "mats": [
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor 2nd entrance DoorPoster 5",
+   "group": "Indoor 2nd entrance DoorPoster 5",
+   "min": [
+    19054.896,
+    4.007,
+    -5472.208
+   ],
+   "max": [
+    19057.977,
+    7.973,
+    -5478.964
+   ],
+   "tris": 2,
+   "mats": [
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor Small enterance left side Poster 4",
+   "group": "Indoor Small enterance left side Poster 4",
+   "min": [
+    18984.605,
+    1.813,
+    -5483.422
+   ],
+   "max": [
+    18988.883,
+    7.981,
+    -5494.803
+   ],
+   "tris": 12,
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor Wall Glass Poster 1",
+   "group": "Indoor Wall Glass Poster 1",
+   "min": [
+    19058.777,
+    1.813,
+    -5509.429
+   ],
+   "max": [
+    19062.277,
+    8.094,
+    -5516.899
+   ],
+   "tris": 12,
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor Wall Glass Poster 2",
+   "group": "Indoor Wall Glass Poster 2",
+   "min": [
+    19045.904,
+    1.813,
+    -5501.967
+   ],
+   "max": [
+    19061.246,
+    8.101,
+    -5509.003
+   ],
+   "tris": 12,
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor VIP Pillar Poster.009",
+   "group": "Indoor VIP Pillar Poster.009",
+   "min": [
+    19079.039,
+    1.813,
+    -5489.619
+   ],
+   "max": [
+    19080.723,
+    4.813,
+    -5491.18
+   ],
+   "tris": 32,
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "outdoor_center_door_Poster_2nd entry",
+   "group": "outdoor_center_door_Poster_2nd entry",
+   "min": [
+    18984.496,
+    1.808,
+    -5439.921
+   ],
+   "max": [
+    18993.256,
+    8.268,
+    -5443.182
+   ],
+   "tris": 14,
+   "mats": [
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor VIP Pillar Poster.010",
+   "group": "Indoor VIP Pillar Poster.010",
+   "min": [
+    19075.355,
+    1.813,
+    -5497.697
+   ],
+   "max": [
+    19077.039,
+    4.813,
+    -5499.257
+   ],
+   "tris": 32,
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "outdoor_first_left_door_Poster_2nd entry",
+   "group": "outdoor_first_left_door_Poster_2nd entry",
+   "min": [
+    18972.508,
+    1.808,
+    -5444.82
+   ],
+   "max": [
+    18980.082,
+    8.268,
+    -5447.64
+   ],
+   "tris": 8,
+   "mats": [
+    "Poster"
+   ]
+  },
+  {
+   "name": "outdoor_first_right_door_Poster_2nd entry",
+   "group": "outdoor_first_right_door_Poster_2nd entry",
+   "min": [
+    18996.367,
+    1.885,
+    -5435.502
+   ],
+   "max": [
+    19005.127,
+    8.268,
+    -5438.763
+   ],
+   "tris": 8,
+   "mats": [
+    "Poster"
+   ]
+  },
+  {
+   "name": "outdoor _3rd entry_Poster",
+   "group": "outdoor _3rd entry_Poster",
+   "min": [
+    19000.035,
+    3.991,
+    -5523.954
+   ],
+   "max": [
+    19019.994,
+    8.28,
+    -5533.084
+   ],
+   "tris": 2,
+   "mats": [
+    "Poster"
+   ]
+  },
+  {
+   "name": "outdoor_left_Side_Poster_2nd entry",
+   "group": "outdoor_left_Side_Poster_2nd entry",
+   "min": [
+    18971.469,
+    1.825,
+    -5449.037
+   ],
+   "max": [
+    18998.883,
+    8.281,
+    -5522.679
+   ],
+   "tris": 2,
+   "mats": [
+    "Poster"
+   ]
+  },
+  {
+   "name": "Outdoor_left_VIP_Poster",
+   "group": "Outdoor_left_VIP_Poster",
+   "min": [
+    19039.568,
+    3.991,
+    -5432.305
+   ],
+   "max": [
+    19060.549,
+    8.281,
+    -5441.867
+   ],
+   "tris": 2,
+   "mats": [
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor 2nd enterance Pillar Poster 3",
+   "group": "Indoor 2nd enterance Pillar Poster 3",
+   "min": [
+    19038.266,
+    1.813,
+    -5489.483
+   ],
+   "max": [
+    19040.156,
+    12.479,
+    -5490.856
+   ],
+   "tris": 22,
+   "mats": [
+    "Aluminium (0KSEQV)",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor 2nd entrance wallPoster 2",
+   "group": "Indoor 2nd entrance wallPoster 2",
+   "min": [
+    19032.1,
+    1.813,
+    -5497.801
+   ],
+   "max": [
+    19035.414,
+    11.479,
+    -5504.756
+   ],
+   "tris": 20,
+   "mats": [
+    "Aluminum",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor 2nd entrance wallPoster 3",
+   "group": "Indoor 2nd entrance wallPoster 3",
+   "min": [
+    19036.498,
+    1.813,
+    -5497.974
+   ],
+   "max": [
+    19044.223,
+    11.479,
+    -5501.64
+   ],
+   "tris": 20,
+   "mats": [
+    "Aluminium (0KSEQV)",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor 2nd entrance wall Poster 3",
+   "group": "Indoor 2nd entrance wall Poster 3",
+   "min": [
+    19033.039,
+    1.813,
+    -5505.463
+   ],
+   "max": [
+    19040.764,
+    11.479,
+    -5509.129
+   ],
+   "tris": 20,
+   "mats": [
+    "Aluminium (0KSEQV)",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor 2nd entrance wall Poster 4",
+   "group": "Indoor 2nd entrance wall Poster 4",
+   "min": [
+    19035.828,
+    9.979,
+    -5490.453
+   ],
+   "max": [
+    19039.385,
+    12.479,
+    -5497.489
+   ],
+   "tris": 12,
+   "mats": [
+    "Aluminium (0KSEQV)",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor Small enterance left pillar",
+   "group": "Indoor Small enterance left pillar",
+   "min": [
+    18990.158,
+    1.813,
+    -5498.006
+   ],
+   "max": [
+    18991.434,
+    3.689,
+    -5499.264
+   ],
+   "tris": 12,
+   "mats": [
+    "Painted Plaster (ITVCZQ)",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor 2nd entrance Glass Poster 5",
+   "group": "Indoor 2nd entrance Glass Poster 5",
+   "min": [
+    19021.227,
+    4.572,
+    -5517.295
+   ],
+   "max": [
+    19036.836,
+    7.981,
+    -5532.738
+   ],
+   "tris": 20,
+   "mats": [
+    "Painted Plaster (ITVCZQ)",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor 2nd Floor Vip enterance wall Poster",
+   "group": "Indoor 2nd Floor Vip enterance wall Poster",
+   "min": [
+    19095.568,
+    10.456,
+    -5489.236
+   ],
+   "max": [
+    19122.096,
+    14.999,
+    -5501.472
+   ],
+   "tris": 32,
+   "mats": [
+    "Aluminium (0KSEQV)",
+    "Poster"
+   ]
+  },
+  {
+   "name": "outdoor_side Poster_coulmn 3 _3rd entry",
+   "group": "outdoor_side Poster_coulmn 3 _3rd entry",
+   "min": [
+    19013.824,
+    0.57,
+    -5544.776
+   ],
+   "max": [
+    19015.809,
+    3.571,
+    -5546.764
+   ],
+   "tris": 28,
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "outdoor_side Poster coulmn 2 _3rd entry",
+   "group": "outdoor_side Poster coulmn 2 _3rd entry",
+   "min": [
+    18999.082,
+    0.57,
+    -5538.083
+   ],
+   "max": [
+    19001.066,
+    3.571,
+    -5540.071
+   ],
+   "tris": 28,
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "outdoor_side Poster coulmn 1 _3rd entry",
+   "group": "outdoor_side Poster coulmn 1 _3rd entry",
+   "min": [
+    18987.404,
+    0.57,
+    -5532.411
+   ],
+   "max": [
+    18989.523,
+    3.57,
+    -5534.53
+   ],
+   "tris": 28,
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "outdoor_side Poster coulmn 4 _2nd entry",
+   "group": "outdoor_side Poster coulmn 4 _2nd entry",
+   "min": [
+    18980.809,
+    0.569,
+    -5515.41
+   ],
+   "max": [
+    18982.74,
+    3.571,
+    -5517.343
+   ],
+   "tris": 28,
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "outdoor_side Poster coulmn 3_2nd entry",
+   "group": "outdoor_side Poster coulmn 3_2nd entry",
+   "min": [
+    18974.791,
+    0.569,
+    -5499.244
+   ],
+   "max": [
+    18976.723,
+    3.571,
+    -5501.177
+   ],
+   "tris": 28,
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "outdoor_side Poster coulmn 2 _2nd entry",
+   "group": "outdoor_side Poster coulmn 2 _2nd entry",
+   "min": [
+    18965.584,
+    0.569,
+    -5474.512
+   ],
+   "max": [
+    18967.516,
+    3.571,
+    -5476.445
+   ],
+   "tris": 28,
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "outdoor_side Poster coulmn 1 _2nd entry",
+   "group": "outdoor_side Poster coulmn 1 _2nd entry",
+   "min": [
+    18957.344,
+    0.569,
+    -5452.374
+   ],
+   "max": [
+    18959.275,
+    3.571,
+    -5454.307
+   ],
+   "tris": 28,
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor Glass Tringal left side Poster 3",
+   "group": "Indoor Glass Tringal left side Poster 3",
+   "min": [
+    19042.348,
+    0.558,
+    -5545.552
+   ],
+   "max": [
+    19045.553,
+    9.041,
+    -5552.576
+   ],
+   "tris": 1,
+   "mats": [
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor Glass Tringal left side Poster 1",
+   "group": "Indoor Glass Tringal left side Poster 1",
+   "min": [
+    19049.891,
+    0.558,
+    -5529.023
+   ],
+   "max": [
+    19053.096,
+    9.041,
+    -5536.047
+   ],
+   "tris": 1,
+   "mats": [
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor Glass Tringal left side Poster 2",
+   "group": "Indoor Glass Tringal left side Poster 2",
+   "min": [
+    19046.119,
+    0.558,
+    -5537.288
+   ],
+   "max": [
+    19049.324,
+    9.041,
+    -5544.312
+   ],
+   "tris": 1,
+   "mats": [
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor Glass Tringal left side Poster 4",
+   "group": "Indoor Glass Tringal left side Poster 4",
+   "min": [
+    19038.576,
+    0.558,
+    -5553.817
+   ],
+   "max": [
+    19041.781,
+    9.041,
+    -5560.841
+   ],
+   "tris": 1,
+   "mats": [
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor Glass Tringal left side Poster 15",
+   "group": "Indoor Glass Tringal left side Poster 15",
+   "min": [
+    19034.805,
+    0.558,
+    -5562.082
+   ],
+   "max": [
+    19038.01,
+    9.041,
+    -5569.105
+   ],
+   "tris": 1,
+   "mats": [
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor VIP Pillar Poster.011",
+   "group": "Indoor VIP Pillar Poster.011",
+   "min": [
+    19098.469,
+    1.813,
+    -5508.211
+   ],
+   "max": [
+    19100.152,
+    4.813,
+    -5509.772
+   ],
+   "tris": 32,
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor VIP Pillar Poster.012",
+   "group": "Indoor VIP Pillar Poster.012",
+   "min": [
+    19102.195,
+    1.813,
+    -5500.155
+   ],
+   "max": [
+    19103.879,
+    4.813,
+    -5501.715
+   ],
+   "tris": 32,
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor VIP Pillar Poster.013",
+   "group": "Indoor VIP Pillar Poster.013",
+   "min": [
+    19105.279,
+    1.813,
+    -5493.338
+   ],
+   "max": [
+    19106.963,
+    4.813,
+    -5494.899
+   ],
+   "tris": 32,
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor VIP Pillar Poster.014",
+   "group": "Indoor VIP Pillar Poster.014",
+   "min": [
+    19067.494,
+    1.813,
+    -5494.121
+   ],
+   "max": [
+    19069.178,
+    4.813,
+    -5495.681
+   ],
+   "tris": 32,
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor VIP Pillar Poster.015",
+   "group": "Indoor VIP Pillar Poster.015",
+   "min": [
+    19064.086,
+    1.813,
+    -5501.322
+   ],
+   "max": [
+    19066.363,
+    4.813,
+    -5503.154
+   ],
+   "tris": 32,
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Outdoor left Side entrance poster 2",
+   "group": "Outdoor left Side entrance poster 2",
+   "min": [
+    19025.842,
+    1.805,
+    -5585.398
+   ],
+   "max": [
+    19026.303,
+    12.635,
+    -5586.379
+   ],
+   "tris": 12,
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Outdoor left Side entrance poster 1",
+   "group": "Outdoor left Side entrance poster 1",
+   "min": [
+    19033.404,
+    1.805,
+    -5568.822
+   ],
+   "max": [
+    19033.865,
+    12.635,
+    -5569.803
+   ],
+   "tris": 12,
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor VIP Pillar Poster.016",
+   "group": "Indoor VIP Pillar Poster.016",
+   "min": [
+    19091.25,
+    1.813,
+    -5495.186
+   ],
+   "max": [
+    19092.934,
+    4.813,
+    -5496.746
+   ],
+   "tris": 32,
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor VIP Pillar Poster.017",
+   "group": "Indoor VIP Pillar Poster.017",
+   "min": [
+    19087.566,
+    1.813,
+    -5503.263
+   ],
+   "max": [
+    19089.25,
+    4.813,
+    -5504.824
+   ],
+   "tris": 32,
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor 2nd left Side hall entrance Wall Poster ",
+   "group": "Indoor 2nd left Side hall entrance Wall Poster ",
+   "min": [
+    19038.479,
+    1.82,
+    -5521.115
+   ],
+   "max": [
+    19052.682,
+    7.981,
+    -5527.595
+   ],
+   "tris": 2,
+   "mats": [
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor 2nd Rightt Side hall entrance Glass Poster ",
+   "group": "Indoor 2nd Rightt Side hall entrance Glass Poster ",
+   "min": [
+    19042.834,
+    1.813,
+    -5510.243
+   ],
+   "max": [
+    19057.545,
+    8.094,
+    -5516.96
+   ],
+   "tris": 18,
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor 2nd entrance Glass Poster 6",
+   "group": "Indoor 2nd entrance Glass Poster 6",
+   "min": [
+    19006.021,
+    1.813,
+    -5493.297
+   ],
+   "max": [
+    19031.342,
+    5.063,
+    -5504.868
+   ],
+   "tris": 12,
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor 2nd floor vip enterance Right side poster 1",
+   "group": "Indoor 2nd floor vip enterance Right side poster 1",
+   "min": [
+    19087.693,
+    9.513,
+    -5509.04
+   ],
+   "max": [
+    19098.768,
+    10.457,
+    -5533.335
+   ],
+   "tris": 2,
+   "mats": [
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor 2nd floor vip enterance right side poster 3",
+   "group": "Indoor 2nd floor vip enterance right side poster 3",
+   "min": [
+    19012.867,
+    9.513,
+    -5672.29
+   ],
+   "max": [
+    19024.355,
+    10.456,
+    -5697.494
+   ],
+   "tris": 2,
+   "mats": [
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor 2nd floor vip enterance Right side poster 2",
+   "group": "Indoor 2nd floor vip enterance Right side poster 2",
+   "min": [
+    19049.957,
+    9.513,
+    -5590.919
+   ],
+   "max": [
+    19061.445,
+    10.456,
+    -5616.124
+   ],
+   "tris": 2,
+   "mats": [
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor center wall interior poster 2",
+   "group": "Indoor center wall interior poster 2",
+   "min": [
+    18969.814,
+    7.013,
+    -5743.945
+   ],
+   "max": [
+    18976.486,
+    10.104,
+    -5746.712
+   ],
+   "tris": 2,
+   "mats": [
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor center wall interior poster ",
+   "group": "Indoor center wall interior poster ",
+   "min": [
+    18959.564,
+    2.313,
+    -5735.808
+   ],
+   "max": [
+    18967.033,
+    5.755,
+    -5738.905
+   ],
+   "tris": 2,
+   "mats": [
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor Small enterance right side Poster 4",
+   "group": "Indoor Small enterance right side Poster 4",
+   "min": [
+    18993.404,
+    1.825,
+    -5479.869
+   ],
+   "max": [
+    18996.674,
+    8.285,
+    -5488.655
+   ],
+   "tris": 2,
+   "mats": [
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor Small enterance right side Poster 3",
+   "group": "Indoor Small enterance right side Poster 3",
+   "min": [
+    18988.943,
+    1.825,
+    -5467.887
+   ],
+   "max": [
+    18992.686,
+    8.285,
+    -5477.938
+   ],
+   "tris": 2,
+   "mats": [
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor Small enterance right side Poster 2",
+   "group": "Indoor Small enterance right side Poster 2",
+   "min": [
+    18984.662,
+    1.825,
+    -5456.383
+   ],
+   "max": [
+    18988.402,
+    8.285,
+    -5466.435
+   ],
+   "tris": 2,
+   "mats": [
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor Small enterance left side Poster 1",
+   "group": "Indoor Small enterance left side Poster 1",
+   "min": [
+    18971.76,
+    1.813,
+    -5448.911
+   ],
+   "max": [
+    18975.074,
+    7.981,
+    -5457.705
+   ],
+   "tris": 12,
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor Small enterance left side Poster 2",
+   "group": "Indoor Small enterance left side Poster 2",
+   "min": [
+    18975.4,
+    1.813,
+    -5458.69
+   ],
+   "max": [
+    18979.678,
+    7.981,
+    -5470.071
+   ],
+   "tris": 12,
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor Small enterance left side Poster 3",
+   "group": "Indoor Small enterance left side Poster 3",
+   "min": [
+    18980.004,
+    1.813,
+    -5471.056
+   ],
+   "max": [
+    18984.279,
+    7.981,
+    -5482.437
+   ],
+   "tris": 12,
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor left wing screen 1",
+   "group": "Indoor left wing screen 1",
+   "min": [
+    18921.76,
+    10.054,
+    -5772.341
+   ],
+   "max": [
+    18923.256,
+    12.154,
+    -5776.208
+   ],
+   "tris": 36,
+   "mats": [
+    "Blue",
+    "Carbon Steel"
+   ]
+  },
+  {
+   "name": "Indoor left wing screen 2",
+   "group": "Indoor left wing screen 2",
+   "min": [
+    18921.693,
+    10.054,
+    -5772.366
+   ],
+   "max": [
+    18923.189,
+    12.154,
+    -5776.232
+   ],
+   "tris": 36,
+   "mats": [
+    "Blue",
+    "Carbon Steel"
+   ]
+  },
+  {
+   "name": "Indoor left wing screen 3",
+   "group": "Indoor left wing screen 3",
+   "min": [
+    18896.914,
+    10.054,
+    -5781.59
+   ],
+   "max": [
+    18898.41,
+    12.154,
+    -5785.457
+   ],
+   "tris": 36,
+   "mats": [
+    "Blue",
+    "Carbon Steel"
+   ]
+  },
+  {
+   "name": "Indoor left wing screen 4",
+   "group": "Indoor left wing screen 4",
+   "min": [
+    18896.848,
+    10.054,
+    -5781.614
+   ],
+   "max": [
+    18898.344,
+    12.154,
+    -5785.481
+   ],
+   "tris": 36,
+   "mats": [
+    "Blue",
+    "Carbon Steel"
+   ]
+  },
+  {
+   "name": "Indoor Center screen 9",
+   "group": "Indoor Center screen 9",
+   "min": [
+    19006.361,
+    10.081,
+    -5667.169
+   ],
+   "max": [
+    19010.121,
+    12.181,
+    -5668.935
+   ],
+   "tris": 36,
+   "mats": [
+    "Blue",
+    "Carbon Steel"
+   ]
+  },
+  {
+   "name": "Indoor Center screen 10",
+   "group": "Indoor Center screen 10",
+   "min": [
+    19006.332,
+    10.081,
+    -5667.232
+   ],
+   "max": [
+    19010.092,
+    12.181,
+    -5668.999
+   ],
+   "tris": 36,
+   "mats": [
+    "Blue",
+    "Carbon Steel"
+   ]
+  },
+  {
+   "name": "Indoor Center screen 11",
+   "group": "Indoor Center screen 11",
+   "min": [
+    18991.943,
+    10.081,
+    -5698.799
+   ],
+   "max": [
+    18995.703,
+    12.181,
+    -5700.565
+   ],
+   "tris": 36,
+   "mats": [
+    "Blue",
+    "Carbon Steel"
+   ]
+  },
+  {
+   "name": "Indoor Center screen 12",
+   "group": "Indoor Center screen 12",
+   "min": [
+    18991.914,
+    10.081,
+    -5698.862
+   ],
+   "max": [
+    18995.674,
+    12.181,
+    -5700.628
+   ],
+   "tris": 36,
+   "mats": [
+    "Blue",
+    "Carbon Steel"
+   ]
+  },
+  {
+   "name": "Indoor Center screen 5",
+   "group": "Indoor Center screen 5",
+   "min": [
+    19035.195,
+    10.081,
+    -5603.909
+   ],
+   "max": [
+    19038.955,
+    12.181,
+    -5605.675
+   ],
+   "tris": 36,
+   "mats": [
+    "Blue",
+    "Carbon Steel"
+   ]
+  },
+  {
+   "name": "Indoor Center screen 6",
+   "group": "Indoor Center screen 6",
+   "min": [
+    19035.166,
+    10.081,
+    -5603.973
+   ],
+   "max": [
+    19038.926,
+    12.181,
+    -5605.739
+   ],
+   "tris": 36,
+   "mats": [
+    "Blue",
+    "Carbon Steel"
+   ]
+  },
+  {
+   "name": "Indoor Center screen 7",
+   "group": "Indoor Center screen 7",
+   "min": [
+    19020.777,
+    10.081,
+    -5635.539
+   ],
+   "max": [
+    19024.537,
+    12.181,
+    -5637.305
+   ],
+   "tris": 36,
+   "mats": [
+    "Blue",
+    "Carbon Steel"
+   ]
+  },
+  {
+   "name": "Indoor Center screen 8",
+   "group": "Indoor Center screen 8",
+   "min": [
+    19020.748,
+    10.081,
+    -5635.603
+   ],
+   "max": [
+    19024.508,
+    12.181,
+    -5637.369
+   ],
+   "tris": 36,
+   "mats": [
+    "Blue",
+    "Carbon Steel"
+   ]
+  },
+  {
+   "name": "Indoor Center screen 1",
+   "group": "Indoor Center screen 1",
+   "min": [
+    19064.031,
+    10.081,
+    -5540.649
+   ],
+   "max": [
+    19067.791,
+    12.181,
+    -5542.416
+   ],
+   "tris": 36,
+   "mats": [
+    "Blue",
+    "Carbon Steel"
+   ]
+  },
+  {
+   "name": "Indoor Center screen 2",
+   "group": "Indoor Center screen 2",
+   "min": [
+    19064.002,
+    10.081,
+    -5540.713
+   ],
+   "max": [
+    19067.762,
+    12.181,
+    -5542.479
+   ],
+   "tris": 36,
+   "mats": [
+    "Blue",
+    "Carbon Steel"
+   ]
+  },
+  {
+   "name": "Indoor Center screen 3",
+   "group": "Indoor Center screen 3",
+   "min": [
+    19049.613,
+    10.081,
+    -5572.279
+   ],
+   "max": [
+    19053.373,
+    12.181,
+    -5574.045
+   ],
+   "tris": 36,
+   "mats": [
+    "Blue",
+    "Carbon Steel"
+   ]
+  },
+  {
+   "name": "Indoor Center screen 4",
+   "group": "Indoor Center screen 4",
+   "min": [
+    19049.584,
+    10.081,
+    -5572.343
+   ],
+   "max": [
+    19053.344,
+    12.181,
+    -5574.109
+   ],
+   "tris": 36,
+   "mats": [
+    "Blue",
+    "Carbon Steel"
+   ]
+  },
+  {
+   "name": "Interior_Hall_Land",
+   "group": "Interior_Hall_Land",
+   "min": [
+    18805.096,
+    0.595,
+    -5427.546
+   ],
+   "max": [
+    19133.51,
+    1.809,
+    -5853.434
+   ],
+   "tris": 80,
+   "mats": [
+    "[Marble Carrara Floor Tile]"
+   ]
+  },
+  {
+   "name": "Exterior_Stairs_outdoor",
+   "group": "Exterior_Stairs_outdoor",
+   "min": [
+    18854.053,
+    0.518,
+    -5420.633
+   ],
+   "max": [
+    19067.4,
+    3.388,
+    -5787.487
+   ],
+   "tris": 38454,
+   "mats": [
+    "Finnish Grey Brick Flemish (0SMTLM)",
+    "Granite (93RAO3)",
+    "Green grass or lawn",
+    "Matte Stack (GM5C9R)"
+   ]
+  },
+  {
+   "name": "Interior_Ceiling",
+   "group": "Interior_Ceiling",
+   "min": [
+    18804.904,
+    15.565,
+    -5427.31
+   ],
+   "max": [
+    19134.426,
+    18.749,
+    -5853.504
+   ],
+   "tris": 416,
+   "mats": [
+    "Metal roof sheets"
+   ]
+  },
+  {
+   "name": "Interior_Elec_Stairs",
+   "group": "Interior_Elec_Stairs",
+   "min": [
+    18862.018,
+    1.744,
+    -5478.254
+   ],
+   "max": [
+    19104.84,
+    12.958,
+    -5828.563
+   ],
+   "tris": 104593,
+   "mats": [
+    "*2",
+    "Carbon Steel",
+    "Concrete_Scored_Brick_Gray",
+    "Material"
+   ]
+  },
+  {
+   "name": "Exterior_Carbon_Metal_Frame_Work",
+   "group": "Exterior_Carbon_Metal_Frame_Work",
+   "min": [
+    18804.59,
+    -0.253,
+    -5409.331
+   ],
+   "max": [
+    19134.732,
+    22.927,
+    -5854.697
+   ],
+   "tris": 519107,
+   "mats": [
+    "Aluminum",
+    "Carbon Steel",
+    "Stainless Steel (6JTSQK)",
+    "[0045_Goldenrod]"
+   ]
+  },
+  {
+   "name": "interior_Wall_Aluminim_Sheets",
+   "group": "interior_Wall_Aluminim_Sheets",
+   "min": [
+    18804.369,
+    -0.253,
+    -5420.623
+   ],
+   "max": [
+    19133.568,
+    19.162,
+    -5854.051
+   ],
+   "tris": 37416,
+   "mats": [
+    "Aluminium (0KSEQV)",
+    "CON-Bone, Stack (0H2H5L)",
+    "Painted Plaster (ITVCZQ)",
+    "Stainless Steel (6JTSQK)"
+   ]
+  },
+  {
+   "name": "Exterior_Floor",
+   "group": "Exterior_Floor",
+   "min": [
+    18822.494,
+    0.464,
+    -5396.541
+   ],
+   "max": [
+    19147.674,
+    1.763,
+    -5863.03
+   ],
+   "tris": 94,
+   "mats": [
+    "Granite Stack (U6LZ0K)"
+   ]
+  },
+  {
+   "name": "Interior_Coulmn",
+   "group": "Interior_Coulmn",
+   "min": [
+    18805.076,
+    1.794,
+    -5422.469
+   ],
+   "max": [
+    19121.088,
+    18.374,
+    -5850.521
+   ],
+   "tris": 44969,
+   "mats": [
+    "Material"
+   ]
+  },
+  {
+   "name": "Exterior_Walls",
+   "group": "Exterior_Walls",
+   "min": [
+    18805.104,
+    0.558,
+    -5422.35
+   ],
+   "max": [
+    19133.744,
+    19.171,
+    -5853.639
+   ],
+   "tris": 676,
+   "mats": [
+    "Painted Plaster (ITVCZQ)"
+   ]
+  },
+  {
+   "name": "Interior_Ceiling Support",
+   "group": "Interior_Ceiling Support",
+   "min": [
+    18813.838,
+    11.696,
+    -5428.041
+   ],
+   "max": [
+    19110.654,
+    18.737,
+    -5840.059
+   ],
+   "tris": 29957,
+   "mats": [
+    "Material"
+   ]
+  },
+  {
+   "name": "Exterior_Outdoor",
+   "group": "Exterior_Outdoor",
+   "min": [
+    18903.191,
+    0.553,
+    -5613.823
+   ],
+   "max": [
+    19011.643,
+    8.357,
+    -5768.33
+   ],
+   "tris": 19772,
+   "mats": [
+    "Aluminium (0KSEQV)",
+    "Carbon Steel",
+    "Painted Plaster (ITVCZQ)"
+   ]
+  },
+  {
+   "name": "Interior_Doors",
+   "group": "Interior_Doors",
+   "min": [
+    18884.877,
+    1.788,
+    -5466.402
+   ],
+   "max": [
+    19088.721,
+    12.548,
+    -5820.015
+   ],
+   "tris": 8543,
+   "mats": [
+    "[Metal_Aluminum_Anodized]3",
+    "[Wood Veneer 01]",
+    "eb_HANDLE1",
+    "eb_HARDWARE1"
+   ]
+  },
+  {
+   "name": "Exterior_Door_Frames",
+   "group": "Exterior_Door_Frames",
+   "min": [
+    18997.34,
+    1.813,
+    -5489.292
+   ],
+   "max": [
+    19031.486,
+    5.213,
+    -5505.055
+   ],
+   "tris": 1114,
+   "mats": [
+    "Aluminium (0KSEQV)"
+   ]
+  },
+  {
+   "name": "Interior glass",
+   "group": "Interior glass",
+   "min": [
+    18862.014,
+    1.828,
+    -5442.896
+   ],
+   "max": [
+    19104.82,
+    12.967,
+    -5828.556
+   ],
+   "tris": 33052,
+   "mats": [
+    "AR3DMat PBR Brushed Aluminum",
+    "Translucent_Glass_Blue",
+    "Translucent_Glass_Tan",
+    "[Translucent Glass Gray]"
+   ]
+  },
+  {
+   "name": "Interior_Lambs",
+   "group": "Interior_Lambs",
+   "min": [
+    18814.932,
+    15.986,
+    -5481.237
+   ],
+   "max": [
+    19105.957,
+    18.776,
+    -5835.095
+   ],
+   "tris": 42901,
+   "mats": [
+    "Carbon Steel",
+    "Lamp"
+   ]
+  },
+  {
+   "name": "Exterior Glass",
+   "group": "Exterior Glass",
+   "min": [
+    18804.887,
+    0.678,
+    -5420.539
+   ],
+   "max": [
+    19133.535,
+    22.89,
+    -5851.205
+   ],
+   "tris": 54776,
+   "mats": [
+    "[Translucent Glass Gray]"
+   ]
+  },
+  {
+   "name": "Exterior_Walls_Aluminim_Sheets",
+   "group": "Exterior_Walls_Aluminim_Sheets",
+   "min": [
+    18804.896,
+    -0.253,
+    -5409.225
+   ],
+   "max": [
+    19133.551,
+    19.17,
+    -5854.047
+   ],
+   "tris": 6359,
+   "mats": [
+    "Aluminium (0KSEQV)"
+   ]
+  },
+  {
+   "name": "exterior_Ceiling",
+   "group": "exterior_Ceiling",
+   "min": [
+    18804.904,
+    15.565,
+    -5427.31
+   ],
+   "max": [
+    19134.426,
+    18.749,
+    -5853.504
+   ],
+   "tris": 150,
+   "mats": [
+    "Material.001"
+   ]
+  }
+ ],
+ "signs": [
+  {
+   "name": "Indoor Pillar left side Enterance Poster 1",
+   "group": "Indoor Pillar left side Enterance Poster 1",
+   "label": "Indoor Pillar left side Enterance Poster 1",
+   "centre": [
+    18962.994,
+    2.125,
+    -5727.083
+   ],
+   "size": [
+    1.31,
+    3.12,
+    1.3
+   ],
+   "normal": [
+    -0.415,
+    0.0,
+    -0.91
+   ],
+   "mats": [
+    "Painted Plaster (ITVCZQ)",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor Pillar left side Enterance Poster 20",
+   "group": "Indoor Pillar left side Enterance Poster 20",
+   "label": "Indoor Pillar left side Enterance Poster 20",
+   "centre": [
+    19034.75,
+    2.125,
+    -5569.821
+   ],
+   "size": [
+    1.31,
+    3.12,
+    1.3
+   ],
+   "normal": [
+    -0.415,
+    0.0,
+    -0.91
+   ],
+   "mats": [
+    "Painted Plaster (ITVCZQ)",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor enterance 3 Pillar Poster .014",
+   "group": "Indoor enterance 3 Pillar Poster .014",
+   "label": "Indoor enterance 3 Pillar Poster .014",
+   "centre": [
+    18814.041,
+    2.118,
+    -5803.699
+   ],
+   "size": [
+    1.28,
+    3.12,
+    1.26
+   ],
+   "normal": [
+    -0.937,
+    0.0,
+    -0.349
+   ],
+   "mats": [
+    "Painted Plaster (ITVCZQ)",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor enterance 3 Pillar Poster .015",
+   "group": "Indoor enterance 3 Pillar Poster .015",
+   "label": "Indoor enterance 3 Pillar Poster .015",
+   "centre": [
+    18805.504,
+    2.118,
+    -5806.877
+   ],
+   "size": [
+    1.28,
+    3.12,
+    1.26
+   ],
+   "normal": [
+    -0.937,
+    0.0,
+    -0.349
+   ],
+   "mats": [
+    "Painted Plaster (ITVCZQ)",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor enterance 3 Pillar Poster .013",
+   "group": "Indoor enterance 3 Pillar Poster .013",
+   "label": "Indoor enterance 3 Pillar Poster .013",
+   "centre": [
+    18822.58,
+    2.118,
+    -5800.521
+   ],
+   "size": [
+    1.28,
+    3.12,
+    1.26
+   ],
+   "normal": [
+    -0.937,
+    0.0,
+    -0.349
+   ],
+   "mats": [
+    "Painted Plaster (ITVCZQ)",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor enterance 3 Pillar Poster ",
+   "group": "Indoor enterance 3 Pillar Poster ",
+   "label": "Indoor enterance 3 Pillar Poster ",
+   "centre": [
+    18839.654,
+    2.118,
+    -5794.165
+   ],
+   "size": [
+    1.28,
+    3.12,
+    1.26
+   ],
+   "normal": [
+    -0.937,
+    0.0,
+    -0.349
+   ],
+   "mats": [
+    "Painted Plaster (ITVCZQ)",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor enterance 3 Pillar Poster .001",
+   "group": "Indoor enterance 3 Pillar Poster .001",
+   "label": "Indoor enterance 3 Pillar Poster .001",
+   "centre": [
+    18848.191,
+    2.118,
+    -5790.987
+   ],
+   "size": [
+    1.28,
+    3.12,
+    1.26
+   ],
+   "normal": [
+    -0.937,
+    0.0,
+    -0.349
+   ],
+   "mats": [
+    "Painted Plaster (ITVCZQ)",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor enterance 3 Pillar Poster .002",
+   "group": "Indoor enterance 3 Pillar Poster .002",
+   "label": "Indoor enterance 3 Pillar Poster .002",
+   "centre": [
+    18865.268,
+    2.068,
+    -5784.631
+   ],
+   "size": [
+    1.28,
+    3.02,
+    1.26
+   ],
+   "normal": [
+    -0.937,
+    0.0,
+    -0.349
+   ],
+   "mats": [
+    "Painted Plaster (ITVCZQ)",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor enterance 3 Pillar Poster .003",
+   "group": "Indoor enterance 3 Pillar Poster .003",
+   "label": "Indoor enterance 3 Pillar Poster .003",
+   "centre": [
+    18873.805,
+    2.118,
+    -5781.453
+   ],
+   "size": [
+    1.28,
+    3.12,
+    1.26
+   ],
+   "normal": [
+    -0.937,
+    0.0,
+    -0.349
+   ],
+   "mats": [
+    "Painted Plaster (ITVCZQ)",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor enterance 3 Pillar Poster .004",
+   "group": "Indoor enterance 3 Pillar Poster .004",
+   "label": "Indoor enterance 3 Pillar Poster .004",
+   "centre": [
+    18890.881,
+    2.118,
+    -5775.097
+   ],
+   "size": [
+    1.28,
+    3.12,
+    1.26
+   ],
+   "normal": [
+    -0.937,
+    0.0,
+    -0.349
+   ],
+   "mats": [
+    "Painted Plaster (ITVCZQ)",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor enterance 3 Pillar Poster .005",
+   "group": "Indoor enterance 3 Pillar Poster .005",
+   "label": "Indoor enterance 3 Pillar Poster .005",
+   "centre": [
+    18882.344,
+    2.068,
+    -5778.275
+   ],
+   "size": [
+    1.28,
+    3.02,
+    1.26
+   ],
+   "normal": [
+    -0.937,
+    0.0,
+    -0.349
+   ],
+   "mats": [
+    "Painted Plaster (ITVCZQ)",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor enterance 3 Pillar Poster .006",
+   "group": "Indoor enterance 3 Pillar Poster .006",
+   "label": "Indoor enterance 3 Pillar Poster .006",
+   "centre": [
+    18899.418,
+    2.118,
+    -5771.918
+   ],
+   "size": [
+    1.28,
+    3.12,
+    1.26
+   ],
+   "normal": [
+    -0.937,
+    0.0,
+    -0.349
+   ],
+   "mats": [
+    "Painted Plaster (ITVCZQ)",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor enterance 3 Pillar Poster .007",
+   "group": "Indoor enterance 3 Pillar Poster .007",
+   "label": "Indoor enterance 3 Pillar Poster .007",
+   "centre": [
+    18907.955,
+    2.118,
+    -5768.74
+   ],
+   "size": [
+    1.28,
+    3.12,
+    1.26
+   ],
+   "normal": [
+    -0.937,
+    0.0,
+    -0.349
+   ],
+   "mats": [
+    "Painted Plaster (ITVCZQ)",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor enterance 3 Pillar Poster .008",
+   "group": "Indoor enterance 3 Pillar Poster .008",
+   "label": "Indoor enterance 3 Pillar Poster .008",
+   "centre": [
+    18916.494,
+    2.118,
+    -5765.562
+   ],
+   "size": [
+    1.28,
+    3.12,
+    1.26
+   ],
+   "normal": [
+    -0.937,
+    0.0,
+    -0.349
+   ],
+   "mats": [
+    "Painted Plaster (ITVCZQ)",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor enterance 3 Pillar Poster .009",
+   "group": "Indoor enterance 3 Pillar Poster .009",
+   "label": "Indoor enterance 3 Pillar Poster .009",
+   "centre": [
+    18925.031,
+    2.118,
+    -5762.384
+   ],
+   "size": [
+    1.28,
+    3.12,
+    1.26
+   ],
+   "normal": [
+    -0.937,
+    0.0,
+    -0.349
+   ],
+   "mats": [
+    "Painted Plaster (ITVCZQ)",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor enterance 3 Pillar Poster .010",
+   "group": "Indoor enterance 3 Pillar Poster .010",
+   "label": "Indoor enterance 3 Pillar Poster .010",
+   "centre": [
+    18933.568,
+    2.068,
+    -5759.206
+   ],
+   "size": [
+    1.28,
+    3.02,
+    1.26
+   ],
+   "normal": [
+    -0.937,
+    0.0,
+    -0.349
+   ],
+   "mats": [
+    "Painted Plaster (ITVCZQ)",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor enterance 3 Pillar Poster .011",
+   "group": "Indoor enterance 3 Pillar Poster .011",
+   "label": "Indoor enterance 3 Pillar Poster .011",
+   "centre": [
+    18831.117,
+    2.118,
+    -5797.343
+   ],
+   "size": [
+    1.28,
+    3.12,
+    1.26
+   ],
+   "normal": [
+    -0.937,
+    0.0,
+    -0.349
+   ],
+   "mats": [
+    "Painted Plaster (ITVCZQ)",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor Pillar left side Enterance Poster 24",
+   "group": "Indoor Pillar left side Enterance Poster 24",
+   "label": "Indoor Pillar left side Enterance Poster 24",
+   "centre": [
+    19049.834,
+    2.118,
+    -5536.762
+   ],
+   "size": [
+    1.31,
+    3.12,
+    1.3
+   ],
+   "normal": [
+    -0.415,
+    0.0,
+    -0.91
+   ],
+   "mats": [
+    "Painted Plaster (ITVCZQ)",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor Center Pillar Poster ",
+   "group": "Indoor Center Pillar Poster ",
+   "label": "Indoor Center Pillar Poster ",
+   "centre": [
+    18971.066,
+    3.563,
+    -5760.923
+   ],
+   "size": [
+    2.2,
+    3.5,
+    1.91
+   ],
+   "normal": [
+    -0.415,
+    0.0,
+    -0.91
+   ],
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor Center Pillar Poster .001",
+   "group": "Indoor Center Pillar Poster .001",
+   "label": "Indoor Center Pillar Poster .001",
+   "centre": [
+    18965.77,
+    3.563,
+    -5771.216
+   ],
+   "size": [
+    2.15,
+    3.5,
+    1.77
+   ],
+   "normal": [
+    -0.95,
+    0.0,
+    -0.313
+   ],
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Outdoor left Side entrance poster 14",
+   "group": "Outdoor left Side entrance poster 14",
+   "label": "Outdoor left Side entrance poster 14",
+   "centre": [
+    18965.65,
+    7.213,
+    -5718.311
+   ],
+   "size": [
+    0.98,
+    10.83,
+    0.46
+   ],
+   "normal": [
+    0.91,
+    0.0,
+    -0.415
+   ],
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Outdoor left Side entrance poster 13",
+   "group": "Outdoor left Side entrance poster 13",
+   "label": "Outdoor left Side entrance poster 13",
+   "centre": [
+    18969.42,
+    7.213,
+    -5710.046
+   ],
+   "size": [
+    0.98,
+    10.83,
+    0.46
+   ],
+   "normal": [
+    0.91,
+    0.0,
+    -0.415
+   ],
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Outdoor left Side entrance poster 22",
+   "group": "Outdoor left Side entrance poster 22",
+   "label": "Outdoor left Side entrance poster 22",
+   "centre": [
+    18856.301,
+    7.213,
+    -5786.664
+   ],
+   "size": [
+    1.01,
+    10.83,
+    0.39
+   ],
+   "normal": [
+    0.349,
+    0.0,
+    -0.937
+   ],
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Outdoor left Side entrance poster 24",
+   "group": "Outdoor left Side entrance poster 24",
+   "label": "Outdoor left Side entrance poster 24",
+   "centre": [
+    18839.225,
+    7.213,
+    -5793.021
+   ],
+   "size": [
+    1.01,
+    10.83,
+    0.39
+   ],
+   "normal": [
+    0.349,
+    0.0,
+    -0.937
+   ],
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Outdoor left Side entrance poster 21",
+   "group": "Outdoor left Side entrance poster 21",
+   "label": "Outdoor left Side entrance poster 21",
+   "centre": [
+    18873.375,
+    7.213,
+    -5780.309
+   ],
+   "size": [
+    1.01,
+    10.83,
+    0.39
+   ],
+   "normal": [
+    0.349,
+    0.0,
+    -0.937
+   ],
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Outdoor left Side entrance poster 26",
+   "group": "Outdoor left Side entrance poster 26",
+   "label": "Outdoor left Side entrance poster 26",
+   "centre": [
+    18822.15,
+    7.213,
+    -5799.377
+   ],
+   "size": [
+    1.01,
+    10.83,
+    0.39
+   ],
+   "normal": [
+    0.349,
+    0.0,
+    -0.937
+   ],
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Outdoor left Side entrance poster 25",
+   "group": "Outdoor left Side entrance poster 25",
+   "label": "Outdoor left Side entrance poster 25",
+   "centre": [
+    18830.688,
+    7.213,
+    -5796.198
+   ],
+   "size": [
+    1.01,
+    10.83,
+    0.39
+   ],
+   "normal": [
+    0.349,
+    0.0,
+    -0.937
+   ],
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Outdoor left Side entrance poster 20",
+   "group": "Outdoor left Side entrance poster 20",
+   "label": "Outdoor left Side entrance poster 20",
+   "centre": [
+    18890.455,
+    7.213,
+    -5773.95
+   ],
+   "size": [
+    1.01,
+    10.83,
+    0.39
+   ],
+   "normal": [
+    0.349,
+    0.0,
+    -0.937
+   ],
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Outdoor left Side entrance poster 23",
+   "group": "Outdoor left Side entrance poster 23",
+   "label": "Outdoor left Side entrance poster 23",
+   "centre": [
+    18847.764,
+    7.213,
+    -5789.843
+   ],
+   "size": [
+    1.01,
+    10.83,
+    0.39
+   ],
+   "normal": [
+    0.349,
+    0.0,
+    -0.937
+   ],
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Outdoor left Side entrance poster 19",
+   "group": "Outdoor left Side entrance poster 19",
+   "label": "Outdoor left Side entrance poster 19",
+   "centre": [
+    18898.994,
+    7.213,
+    -5770.772
+   ],
+   "size": [
+    1.01,
+    10.83,
+    0.39
+   ],
+   "normal": [
+    0.349,
+    0.0,
+    -0.937
+   ],
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Outdoor left Side entrance poster 18",
+   "group": "Outdoor left Side entrance poster 18",
+   "label": "Outdoor left Side entrance poster 18",
+   "centre": [
+    18907.531,
+    7.213,
+    -5767.594
+   ],
+   "size": [
+    1.01,
+    10.83,
+    0.39
+   ],
+   "normal": [
+    0.349,
+    0.0,
+    -0.937
+   ],
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Outdoor left Side entrance poster 15",
+   "group": "Outdoor left Side entrance poster 15",
+   "label": "Outdoor left Side entrance poster 15",
+   "centre": [
+    18961.879,
+    7.22,
+    -5726.574
+   ],
+   "size": [
+    0.98,
+    10.83,
+    0.46
+   ],
+   "normal": [
+    0.91,
+    0.0,
+    -0.415
+   ],
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Outdoor left Side entrance poster 16",
+   "group": "Outdoor left Side entrance poster 16",
+   "label": "Outdoor left Side entrance poster 16",
+   "centre": [
+    18924.607,
+    7.213,
+    -5761.238
+   ],
+   "size": [
+    1.01,
+    10.83,
+    0.39
+   ],
+   "normal": [
+    0.349,
+    0.0,
+    -0.937
+   ],
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Outdoor left Side entrance poster 17",
+   "group": "Outdoor left Side entrance poster 17",
+   "label": "Outdoor left Side entrance poster 17",
+   "centre": [
+    18916.068,
+    7.213,
+    -5764.416
+   ],
+   "size": [
+    1.01,
+    10.83,
+    0.39
+   ],
+   "normal": [
+    0.349,
+    0.0,
+    -0.937
+   ],
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Outdoor left Side entrance poster 27",
+   "group": "Outdoor left Side entrance poster 27",
+   "label": "Outdoor left Side entrance poster 27",
+   "centre": [
+    18813.611,
+    7.213,
+    -5802.555
+   ],
+   "size": [
+    1.01,
+    10.83,
+    0.39
+   ],
+   "normal": [
+    0.349,
+    0.0,
+    -0.937
+   ],
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Outdoor left Side entrance poster 28",
+   "group": "Outdoor left Side entrance poster 28",
+   "label": "Outdoor left Side entrance poster 28",
+   "centre": [
+    18805.078,
+    7.213,
+    -5805.731
+   ],
+   "size": [
+    1.01,
+    10.83,
+    0.39
+   ],
+   "normal": [
+    0.349,
+    0.0,
+    -0.937
+   ],
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor Center Pillar Poster .002",
+   "group": "Indoor Center Pillar Poster .002",
+   "label": "Indoor Center Pillar Poster .002",
+   "centre": [
+    18958.363,
+    3.563,
+    -5773.388
+   ],
+   "size": [
+    2.17,
+    3.5,
+    1.82
+   ],
+   "normal": [
+    -0.937,
+    0.0,
+    -0.35
+   ],
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor Center Pillar Poster .003",
+   "group": "Indoor Center Pillar Poster .003",
+   "label": "Indoor Center Pillar Poster .003",
+   "centre": [
+    18949.76,
+    3.563,
+    -5776.59
+   ],
+   "size": [
+    2.17,
+    3.5,
+    1.82
+   ],
+   "normal": [
+    -0.937,
+    0.0,
+    -0.35
+   ],
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor Center Pillar Poster .004",
+   "group": "Indoor Center Pillar Poster .004",
+   "label": "Indoor Center Pillar Poster .004",
+   "centre": [
+    18977.158,
+    5.959,
+    -5747.18
+   ],
+   "size": [
+    1.92,
+    8.29,
+    1.67
+   ],
+   "normal": [
+    0.383,
+    0.0,
+    0.924
+   ],
+   "mats": [
+    "Aluminium (0KSEQV)",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor 2nd entrance Glass Poster 1",
+   "group": "Indoor 2nd entrance Glass Poster 1",
+   "label": "Indoor 2nd entrance Glass Poster 1",
+   "centre": [
+    19049.902,
+    4.9,
+    -5485.181
+   ],
+   "size": [
+    85.01,
+    6.16,
+    22.93
+   ],
+   "normal": [
+    -0.415,
+    0.0,
+    -0.91
+   ],
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor Pillar left side Enterance Poster 22",
+   "group": "Indoor Pillar left side Enterance Poster 22",
+   "label": "Indoor Pillar left side Enterance Poster 22",
+   "centre": [
+    19042.291,
+    2.118,
+    -5553.291
+   ],
+   "size": [
+    1.31,
+    3.12,
+    1.3
+   ],
+   "normal": [
+    -0.415,
+    0.0,
+    -0.91
+   ],
+   "mats": [
+    "Painted Plaster (ITVCZQ)",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Outdoor_right_VIP_Poster",
+   "group": "Outdoor_right_VIP_Poster",
+   "label": "Outdoor_right_VIP_Poster",
+   "centre": [
+    19089.945,
+    8.311,
+    -5455.696
+   ],
+   "size": [
+    9.54,
+    4.29,
+    4.28
+   ],
+   "normal": [
+    0.409,
+    0.0,
+    0.912
+   ],
+   "mats": [
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor 2nd enterance Pillar Poster 1",
+   "group": "Indoor 2nd enterance Pillar Poster 1",
+   "label": "Indoor 2nd enterance Pillar Poster 1",
+   "centre": [
+    19046.213,
+    7.146,
+    -5474.997
+   ],
+   "size": [
+    2.06,
+    10.67,
+    1.74
+   ],
+   "normal": [
+    -0.419,
+    0.0,
+    -0.908
+   ],
+   "mats": [
+    "Aluminium (0KSEQV)",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor 2nd enterance Pillar Poster 4",
+   "group": "Indoor 2nd enterance Pillar Poster 4",
+   "label": "Indoor 2nd enterance Pillar Poster 4",
+   "centre": [
+    19042.652,
+    7.146,
+    -5482.715
+   ],
+   "size": [
+    1.89,
+    10.67,
+    1.37
+   ],
+   "normal": [
+    -0.419,
+    0.0,
+    -0.908
+   ],
+   "mats": [
+    "Aluminium (0KSEQV)",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor 2nd enterance Pillar Poster 2",
+   "group": "Indoor 2nd enterance Pillar Poster 2",
+   "label": "Indoor 2nd enterance Pillar Poster 2",
+   "centre": [
+    19049.357,
+    7.146,
+    -5468.187
+   ],
+   "size": [
+    2.06,
+    10.67,
+    1.74
+   ],
+   "normal": [
+    -0.419,
+    0.0,
+    -0.908
+   ],
+   "mats": [
+    "Aluminium (0KSEQV)",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor 2nd entrance wall Poster 1",
+   "group": "Indoor 2nd entrance wall Poster 1",
+   "label": "Indoor 2nd entrance wall Poster 1",
+   "centre": [
+    19020.689,
+    11.763,
+    -5482.458
+   ],
+   "size": [
+    110.24,
+    7.56,
+    98.71
+   ],
+   "normal": [
+    -0.937,
+    0.0,
+    -0.349
+   ],
+   "mats": [
+    "Crazing Tile, Stack (AIKTWH)",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor 2nd entrance wall Poster 8",
+   "group": "Indoor 2nd entrance wall Poster 8",
+   "label": "Indoor 2nd entrance wall Poster 8",
+   "centre": [
+    19060.062,
+    7.146,
+    -5468.056
+   ],
+   "size": [
+    7.85,
+    10.67,
+    3.75
+   ],
+   "normal": [
+    0.91,
+    0.0,
+    -0.415
+   ],
+   "mats": [
+    "Aluminium (0KSEQV)",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor 2nd entrance wall Poster 5",
+   "group": "Indoor 2nd entrance wall Poster 5",
+   "label": "Indoor 2nd entrance wall Poster 5",
+   "centre": [
+    19041.027,
+    11.229,
+    -5486.464
+   ],
+   "size": [
+    7.04,
+    2.5,
+    3.56
+   ],
+   "normal": [
+    -0.908,
+    0.0,
+    0.419
+   ],
+   "mats": [
+    "Aluminium (0KSEQV)",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor 2nd entrance wall Poster 6",
+   "group": "Indoor 2nd entrance wall Poster 6",
+   "label": "Indoor 2nd entrance wall Poster 6",
+   "centre": [
+    19044.434,
+    11.229,
+    -5478.994
+   ],
+   "size": [
+    7.04,
+    2.5,
+    3.56
+   ],
+   "normal": [
+    -0.908,
+    0.0,
+    0.419
+   ],
+   "mats": [
+    "Aluminium (0KSEQV)",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor 2nd entrance wall Poster 7",
+   "group": "Indoor 2nd entrance wall Poster 7",
+   "label": "Indoor 2nd entrance wall Poster 7",
+   "centre": [
+    19047.801,
+    11.229,
+    -5471.599
+   ],
+   "size": [
+    5.99,
+    2.5,
+    3.07
+   ],
+   "normal": [
+    0.908,
+    0.0,
+    -0.419
+   ],
+   "mats": [
+    "Aluminium (0KSEQV)",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor Vip Glass Poster 1",
+   "group": "Indoor Vip Glass Poster 1",
+   "label": "Indoor Vip Glass Poster 1",
+   "centre": [
+    19066.469,
+    9.407,
+    -5475.776
+   ],
+   "size": [
+    16.5,
+    15.19,
+    7.67
+   ],
+   "normal": [
+    0.415,
+    0.0,
+    0.91
+   ],
+   "mats": [
+    "Aluminium (0KSEQV)",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor VIP Pillar Poster 1",
+   "group": "Indoor VIP Pillar Poster 1",
+   "label": "Indoor VIP Pillar Poster 1",
+   "centre": [
+    19109.896,
+    3.313,
+    -5485.834
+   ],
+   "size": [
+    1.68,
+    3.0,
+    1.56
+   ],
+   "normal": [
+    -0.415,
+    0.0,
+    -0.91
+   ],
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor VIP Pillar Poster.001",
+   "group": "Indoor VIP Pillar Poster.001",
+   "label": "Indoor VIP Pillar Poster.001",
+   "centre": [
+    19113.748,
+    3.313,
+    -5477.388
+   ],
+   "size": [
+    1.68,
+    3.0,
+    1.56
+   ],
+   "normal": [
+    -0.415,
+    0.0,
+    -0.91
+   ],
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor VIP Pillar Poster.002",
+   "group": "Indoor VIP Pillar Poster.002",
+   "label": "Indoor VIP Pillar Poster.002",
+   "centre": [
+    19082.99,
+    3.313,
+    -5483.575
+   ],
+   "size": [
+    1.68,
+    3.0,
+    1.56
+   ],
+   "normal": [
+    -0.415,
+    0.0,
+    -0.91
+   ],
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor VIP Pillar Poster.003",
+   "group": "Indoor VIP Pillar Poster.003",
+   "label": "Indoor VIP Pillar Poster.003",
+   "centre": [
+    19071.865,
+    3.313,
+    -5487.168
+   ],
+   "size": [
+    1.68,
+    3.0,
+    1.56
+   ],
+   "normal": [
+    -0.415,
+    0.0,
+    -0.91
+   ],
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor VIP Pillar Poster.004",
+   "group": "Indoor VIP Pillar Poster.004",
+   "label": "Indoor VIP Pillar Poster.004",
+   "centre": [
+    19086.766,
+    3.313,
+    -5475.292
+   ],
+   "size": [
+    1.68,
+    3.0,
+    1.56
+   ],
+   "normal": [
+    -0.415,
+    0.0,
+    -0.91
+   ],
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor VIP Pillar Poster.005",
+   "group": "Indoor VIP Pillar Poster.005",
+   "label": "Indoor VIP Pillar Poster.005",
+   "centre": [
+    19090.617,
+    3.313,
+    -5466.845
+   ],
+   "size": [
+    1.68,
+    3.0,
+    1.56
+   ],
+   "normal": [
+    -0.415,
+    0.0,
+    -0.91
+   ],
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor VIP Pillar Poster.006",
+   "group": "Indoor VIP Pillar Poster.006",
+   "label": "Indoor VIP Pillar Poster.006",
+   "centre": [
+    19102.828,
+    3.313,
+    -5472.411
+   ],
+   "size": [
+    1.68,
+    3.0,
+    1.56
+   ],
+   "normal": [
+    -0.415,
+    0.0,
+    -0.91
+   ],
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor VIP Pillar Poster.007",
+   "group": "Indoor VIP Pillar Poster.007",
+   "label": "Indoor VIP Pillar Poster.007",
+   "centre": [
+    19095.201,
+    3.313,
+    -5489.141
+   ],
+   "size": [
+    1.68,
+    3.0,
+    1.56
+   ],
+   "normal": [
+    -0.415,
+    0.0,
+    -0.91
+   ],
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor VIP Pillar Poster.008",
+   "group": "Indoor VIP Pillar Poster.008",
+   "label": "Indoor VIP Pillar Poster.008",
+   "centre": [
+    19098.979,
+    3.313,
+    -5480.857
+   ],
+   "size": [
+    1.68,
+    3.0,
+    1.56
+   ],
+   "normal": [
+    -0.415,
+    0.0,
+    -0.91
+   ],
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor Pillar left side Enterance Poster 7",
+   "group": "Indoor Pillar left side Enterance Poster 7",
+   "label": "Indoor Pillar left side Enterance Poster 7",
+   "centre": [
+    18985.641,
+    2.125,
+    -5677.448
+   ],
+   "size": [
+    1.31,
+    3.12,
+    1.3
+   ],
+   "normal": [
+    -0.415,
+    0.0,
+    -0.91
+   ],
+   "mats": [
+    "Painted Plaster (ITVCZQ)",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor Pillar left side Enterance Poster 6",
+   "group": "Indoor Pillar left side Enterance Poster 6",
+   "label": "Indoor Pillar left side Enterance Poster 6",
+   "centre": [
+    18981.859,
+    2.075,
+    -5685.736
+   ],
+   "size": [
+    1.31,
+    3.02,
+    1.3
+   ],
+   "normal": [
+    -0.415,
+    0.0,
+    -0.91
+   ],
+   "mats": [
+    "Painted Plaster (ITVCZQ)",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor Pillar left side Enterance Poster 8",
+   "group": "Indoor Pillar left side Enterance Poster 8",
+   "label": "Indoor Pillar left side Enterance Poster 8",
+   "centre": [
+    18989.424,
+    2.075,
+    -5669.16
+   ],
+   "size": [
+    1.31,
+    3.02,
+    1.3
+   ],
+   "normal": [
+    -0.415,
+    0.0,
+    -0.91
+   ],
+   "mats": [
+    "Painted Plaster (ITVCZQ)",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor Pillar left side Enterance Poster 18",
+   "group": "Indoor Pillar left side Enterance Poster 18",
+   "label": "Indoor Pillar left side Enterance Poster 18",
+   "centre": [
+    19027.188,
+    2.125,
+    -5586.396
+   ],
+   "size": [
+    1.31,
+    3.12,
+    1.3
+   ],
+   "normal": [
+    -0.415,
+    0.0,
+    -0.91
+   ],
+   "mats": [
+    "Painted Plaster (ITVCZQ)",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor Pillar left side Enterance Poster 19",
+   "group": "Indoor Pillar left side Enterance Poster 19",
+   "label": "Indoor Pillar left side Enterance Poster 19",
+   "centre": [
+    19030.969,
+    2.075,
+    -5578.108
+   ],
+   "size": [
+    1.31,
+    3.02,
+    1.3
+   ],
+   "normal": [
+    -0.415,
+    0.0,
+    -0.91
+   ],
+   "mats": [
+    "Painted Plaster (ITVCZQ)",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor enterance 3 Pillar Poster .012",
+   "group": "Indoor enterance 3 Pillar Poster .012",
+   "label": "Indoor enterance 3 Pillar Poster .012",
+   "centre": [
+    18856.73,
+    2.118,
+    -5787.809
+   ],
+   "size": [
+    1.28,
+    3.12,
+    1.26
+   ],
+   "normal": [
+    -0.937,
+    0.0,
+    -0.349
+   ],
+   "mats": [
+    "Painted Plaster (ITVCZQ)",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor Pillar left side Enterance Poster 2",
+   "group": "Indoor Pillar left side Enterance Poster 2",
+   "label": "Indoor Pillar left side Enterance Poster 2",
+   "centre": [
+    18966.762,
+    2.118,
+    -5718.818
+   ],
+   "size": [
+    1.31,
+    3.12,
+    1.3
+   ],
+   "normal": [
+    -0.415,
+    0.0,
+    -0.91
+   ],
+   "mats": [
+    "Painted Plaster (ITVCZQ)",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor Pillar left side Enterance Poster 3",
+   "group": "Indoor Pillar left side Enterance Poster 3",
+   "label": "Indoor Pillar left side Enterance Poster 3",
+   "centre": [
+    18970.533,
+    2.118,
+    -5710.554
+   ],
+   "size": [
+    1.31,
+    3.12,
+    1.3
+   ],
+   "normal": [
+    -0.415,
+    0.0,
+    -0.91
+   ],
+   "mats": [
+    "Painted Plaster (ITVCZQ)",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor Pillar left side Enterance Poster 4",
+   "group": "Indoor Pillar left side Enterance Poster 4",
+   "label": "Indoor Pillar left side Enterance Poster 4",
+   "centre": [
+    18974.305,
+    2.118,
+    -5702.289
+   ],
+   "size": [
+    1.31,
+    3.12,
+    1.3
+   ],
+   "normal": [
+    -0.415,
+    0.0,
+    -0.91
+   ],
+   "mats": [
+    "Painted Plaster (ITVCZQ)",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Outdoor Right Side entrance poster 2",
+   "group": "Outdoor Right Side entrance poster 2",
+   "label": "Outdoor Right Side entrance poster 2",
+   "centre": [
+    19041.066,
+    4.377,
+    -5688.932
+   ],
+   "size": [
+    17.33,
+    5.09,
+    7.77
+   ],
+   "normal": [
+    0.912,
+    0.0,
+    -0.409
+   ],
+   "mats": [
+    "Poster"
+   ]
+  },
+  {
+   "name": "outdoor Right Side entrance poster 1",
+   "group": "outdoor Right Side entrance poster 1",
+   "label": "outdoor Right Side entrance poster 1",
+   "centre": [
+    18939.809,
+    4.427,
+    -5812.871
+   ],
+   "size": [
+    17.8,
+    5.09,
+    6.63
+   ],
+   "normal": [
+    0.349,
+    0.0,
+    -0.937
+   ],
+   "mats": [
+    "Poster"
+   ]
+  },
+  {
+   "name": "Outdoor left Side entrance poster 10",
+   "group": "Outdoor left Side entrance poster 10",
+   "label": "Outdoor left Side entrance poster 10",
+   "centre": [
+    18984.527,
+    7.22,
+    -5676.939
+   ],
+   "size": [
+    0.98,
+    10.83,
+    0.46
+   ],
+   "normal": [
+    0.91,
+    0.0,
+    -0.415
+   ],
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Outdoor left Side entrance poster 12",
+   "group": "Outdoor left Side entrance poster 12",
+   "label": "Outdoor left Side entrance poster 12",
+   "centre": [
+    18973.191,
+    7.213,
+    -5701.781
+   ],
+   "size": [
+    0.98,
+    10.83,
+    0.46
+   ],
+   "normal": [
+    0.91,
+    0.0,
+    -0.415
+   ],
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Outdoor left Side entrance poster 11",
+   "group": "Outdoor left Side entrance poster 11",
+   "label": "Outdoor left Side entrance poster 11",
+   "centre": [
+    18976.963,
+    7.213,
+    -5693.517
+   ],
+   "size": [
+    0.98,
+    10.83,
+    0.46
+   ],
+   "normal": [
+    0.91,
+    0.0,
+    -0.415
+   ],
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor Pillar left side Enterance Poster 10",
+   "group": "Indoor Pillar left side Enterance Poster 10",
+   "label": "Indoor Pillar left side Enterance Poster 10",
+   "centre": [
+    18996.986,
+    2.075,
+    -5652.584
+   ],
+   "size": [
+    1.31,
+    3.02,
+    1.3
+   ],
+   "normal": [
+    -0.415,
+    0.0,
+    -0.91
+   ],
+   "mats": [
+    "Painted Plaster (ITVCZQ)",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor Pillar left side Enterance Poster 11",
+   "group": "Indoor Pillar left side Enterance Poster 11",
+   "label": "Indoor Pillar left side Enterance Poster 11",
+   "centre": [
+    19000.768,
+    2.125,
+    -5644.296
+   ],
+   "size": [
+    1.31,
+    3.12,
+    1.3
+   ],
+   "normal": [
+    -0.415,
+    0.0,
+    -0.91
+   ],
+   "mats": [
+    "Painted Plaster (ITVCZQ)",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor Pillar left side Enterance Poster 17",
+   "group": "Indoor Pillar left side Enterance Poster 17",
+   "label": "Indoor Pillar left side Enterance Poster 17",
+   "centre": [
+    19023.406,
+    2.075,
+    -5594.685
+   ],
+   "size": [
+    1.31,
+    3.02,
+    1.3
+   ],
+   "normal": [
+    -0.415,
+    0.0,
+    -0.91
+   ],
+   "mats": [
+    "Painted Plaster (ITVCZQ)",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor Pillar left side Enterance Poster 5",
+   "group": "Indoor Pillar left side Enterance Poster 5",
+   "label": "Indoor Pillar left side Enterance Poster 5",
+   "centre": [
+    18978.076,
+    2.118,
+    -5694.024
+   ],
+   "size": [
+    1.31,
+    3.12,
+    1.3
+   ],
+   "normal": [
+    -0.415,
+    0.0,
+    -0.91
+   ],
+   "mats": [
+    "Painted Plaster (ITVCZQ)",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor Pillar left side Enterance Poster 12",
+   "group": "Indoor Pillar left side Enterance Poster 12",
+   "label": "Indoor Pillar left side Enterance Poster 12",
+   "centre": [
+    19004.537,
+    2.118,
+    -5636.031
+   ],
+   "size": [
+    1.31,
+    3.12,
+    1.3
+   ],
+   "normal": [
+    -0.415,
+    0.0,
+    -0.91
+   ],
+   "mats": [
+    "Painted Plaster (ITVCZQ)",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor Pillar left side Enterance Poster 15",
+   "group": "Indoor Pillar left side Enterance Poster 15",
+   "label": "Indoor Pillar left side Enterance Poster 15",
+   "centre": [
+    19015.852,
+    2.118,
+    -5611.237
+   ],
+   "size": [
+    1.31,
+    3.12,
+    1.3
+   ],
+   "normal": [
+    -0.415,
+    0.0,
+    -0.91
+   ],
+   "mats": [
+    "Painted Plaster (ITVCZQ)",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor Pillar left side Enterance Poster 13",
+   "group": "Indoor Pillar left side Enterance Poster 13",
+   "label": "Indoor Pillar left side Enterance Poster 13",
+   "centre": [
+    19008.309,
+    2.118,
+    -5627.767
+   ],
+   "size": [
+    1.31,
+    3.12,
+    1.3
+   ],
+   "normal": [
+    -0.415,
+    0.0,
+    -0.91
+   ],
+   "mats": [
+    "Painted Plaster (ITVCZQ)",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor Pillar left side Enterance Poster 16",
+   "group": "Indoor Pillar left side Enterance Poster 16",
+   "label": "Indoor Pillar left side Enterance Poster 16",
+   "centre": [
+    19019.621,
+    2.118,
+    -5602.973
+   ],
+   "size": [
+    1.31,
+    3.12,
+    1.3
+   ],
+   "normal": [
+    -0.415,
+    0.0,
+    -0.91
+   ],
+   "mats": [
+    "Painted Plaster (ITVCZQ)",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor Pillar left side Enterance Poster 21",
+   "group": "Indoor Pillar left side Enterance Poster 21",
+   "label": "Indoor Pillar left side Enterance Poster 21",
+   "centre": [
+    19038.52,
+    2.118,
+    -5561.556
+   ],
+   "size": [
+    1.31,
+    3.12,
+    1.3
+   ],
+   "normal": [
+    -0.415,
+    0.0,
+    -0.91
+   ],
+   "mats": [
+    "Painted Plaster (ITVCZQ)",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor Pillar left side Enterance Poster 14",
+   "group": "Indoor Pillar left side Enterance Poster 14",
+   "label": "Indoor Pillar left side Enterance Poster 14",
+   "centre": [
+    19012.08,
+    2.118,
+    -5619.502
+   ],
+   "size": [
+    1.31,
+    3.12,
+    1.3
+   ],
+   "normal": [
+    -0.415,
+    0.0,
+    -0.91
+   ],
+   "mats": [
+    "Painted Plaster (ITVCZQ)",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Outdoor left Side entrance poster 9",
+   "group": "Outdoor left Side entrance poster 9",
+   "label": "Outdoor left Side entrance poster 9",
+   "centre": [
+    18992.09,
+    7.22,
+    -5660.363
+   ],
+   "size": [
+    0.98,
+    10.83,
+    0.46
+   ],
+   "normal": [
+    0.91,
+    0.0,
+    -0.415
+   ],
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Outdoor left Side entrance poster 8",
+   "group": "Outdoor left Side entrance poster 8",
+   "label": "Outdoor left Side entrance poster 8",
+   "centre": [
+    18999.652,
+    7.22,
+    -5643.787
+   ],
+   "size": [
+    0.98,
+    10.83,
+    0.46
+   ],
+   "normal": [
+    0.91,
+    0.0,
+    -0.415
+   ],
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Outdoor left Side entrance poster 6",
+   "group": "Outdoor left Side entrance poster 6",
+   "label": "Outdoor left Side entrance poster 6",
+   "centre": [
+    19007.195,
+    7.213,
+    -5627.259
+   ],
+   "size": [
+    0.98,
+    10.83,
+    0.46
+   ],
+   "normal": [
+    0.91,
+    0.0,
+    -0.415
+   ],
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Outdoor left Side entrance poster 5",
+   "group": "Outdoor left Side entrance poster 5",
+   "label": "Outdoor left Side entrance poster 5",
+   "centre": [
+    19010.967,
+    7.213,
+    -5618.993
+   ],
+   "size": [
+    0.98,
+    10.83,
+    0.46
+   ],
+   "normal": [
+    0.91,
+    0.0,
+    -0.415
+   ],
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Outdoor left Side entrance poster 4",
+   "group": "Outdoor left Side entrance poster 4",
+   "label": "Outdoor left Side entrance poster 4",
+   "centre": [
+    19014.738,
+    7.213,
+    -5610.729
+   ],
+   "size": [
+    0.98,
+    10.83,
+    0.46
+   ],
+   "normal": [
+    0.91,
+    0.0,
+    -0.415
+   ],
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Outdoor left Side entrance poster 3",
+   "group": "Outdoor left Side entrance poster 3",
+   "label": "Outdoor left Side entrance poster 3",
+   "centre": [
+    19018.51,
+    7.213,
+    -5602.465
+   ],
+   "size": [
+    0.98,
+    10.83,
+    0.46
+   ],
+   "normal": [
+    0.91,
+    0.0,
+    -0.415
+   ],
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Outdoor left Side entrance poster 7",
+   "group": "Outdoor left Side entrance poster 7",
+   "label": "Outdoor left Side entrance poster 7",
+   "centre": [
+    19003.424,
+    7.213,
+    -5635.523
+   ],
+   "size": [
+    0.98,
+    10.83,
+    0.46
+   ],
+   "normal": [
+    0.91,
+    0.0,
+    -0.415
+   ],
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor Pillar left side Enterance Poster 9",
+   "group": "Indoor Pillar left side Enterance Poster 9",
+   "label": "Indoor Pillar left side Enterance Poster 9",
+   "centre": [
+    18993.205,
+    2.125,
+    -5660.872
+   ],
+   "size": [
+    1.31,
+    3.12,
+    1.3
+   ],
+   "normal": [
+    -0.415,
+    0.0,
+    -0.91
+   ],
+   "mats": [
+    "Painted Plaster (ITVCZQ)",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor Pillar left side Enterance Poster 23",
+   "group": "Indoor Pillar left side Enterance Poster 23",
+   "label": "Indoor Pillar left side Enterance Poster 23",
+   "centre": [
+    19046.062,
+    2.118,
+    -5545.026
+   ],
+   "size": [
+    1.31,
+    3.12,
+    1.3
+   ],
+   "normal": [
+    -0.415,
+    0.0,
+    -0.91
+   ],
+   "mats": [
+    "Painted Plaster (ITVCZQ)",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor 2nd entrance DoorPoster 1",
+   "group": "Indoor 2nd entrance DoorPoster 1",
+   "label": "Indoor 2nd entrance DoorPoster 1",
+   "centre": [
+    19010.102,
+    5.051,
+    -5528.325
+   ],
+   "size": [
+    13.96,
+    2.12,
+    6.39
+   ],
+   "normal": [
+    0.416,
+    0.0,
+    0.909
+   ],
+   "mats": [
+    "Poster"
+   ]
+  },
+  {
+   "name": "outdoor_second_right_door_Poster_2nd entry",
+   "group": "outdoor_second_right_door_Poster_2nd entry",
+   "label": "outdoor_second_right_door_Poster_2nd entry",
+   "centre": [
+    18994.646,
+    5.124,
+    -5438.898
+   ],
+   "size": [
+    3.03,
+    6.69,
+    1.15
+   ],
+   "normal": [
+    0.349,
+    0.0,
+    -0.937
+   ],
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "outdoor_second_leftt_door_Poster_2nd entry",
+   "group": "outdoor_second_leftt_door_Poster_2nd entry",
+   "label": "outdoor_second_leftt_door_Poster_2nd entry",
+   "centre": [
+    18982.117,
+    5.124,
+    -5443.562
+   ],
+   "size": [
+    4.34,
+    6.69,
+    1.64
+   ],
+   "normal": [
+    0.349,
+    0.0,
+    -0.937
+   ],
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor 2nd entrance Glass Poster 2",
+   "group": "Indoor 2nd entrance Glass Poster 2",
+   "label": "Indoor 2nd entrance Glass Poster 2",
+   "centre": [
+    18986.883,
+    6.291,
+    -5461.278
+   ],
+   "size": [
+    10.18,
+    8.96,
+    3.86
+   ],
+   "normal": [
+    -0.937,
+    0.0,
+    -0.349
+   ],
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor 2nd entrance DoorPoster 3",
+   "group": "Indoor 2nd entrance DoorPoster 3",
+   "label": "Indoor 2nd entrance DoorPoster 3",
+   "centre": [
+    19049.617,
+    5.99,
+    -5490.449
+   ],
+   "size": [
+    6.76,
+    3.97,
+    3.08
+   ],
+   "normal": [
+    -0.91,
+    0.0,
+    0.415
+   ],
+   "mats": [
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor 2nd entrance DoorPoster 7",
+   "group": "Indoor 2nd entrance DoorPoster 7",
+   "label": "Indoor 2nd entrance DoorPoster 7",
+   "centre": [
+    18989.555,
+    3.513,
+    -5443.374
+   ],
+   "size": [
+    9.42,
+    3.4,
+    4.31
+   ],
+   "normal": [
+    0.349,
+    0.0,
+    -0.937
+   ],
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor 2nd entrance DoorPoster 6",
+   "group": "Indoor 2nd entrance DoorPoster 6",
+   "label": "Indoor 2nd entrance DoorPoster 6",
+   "centre": [
+    19001.5,
+    3.585,
+    -5438.927
+   ],
+   "size": [
+    9.27,
+    3.4,
+    4.26
+   ],
+   "normal": [
+    0.0,
+    1.0,
+    -0.0
+   ],
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Outdoor_Right Side entrance poster 3",
+   "group": "Outdoor_Right Side entrance poster 3",
+   "label": "Outdoor_Right Side entrance poster 3",
+   "centre": [
+    19125.178,
+    4.377,
+    -5501.358
+   ],
+   "size": [
+    17.33,
+    5.09,
+    7.77
+   ],
+   "normal": [
+    0.912,
+    0.0,
+    -0.409
+   ],
+   "mats": [
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor Small enterance right side Poster 1",
+   "group": "Indoor Small enterance right side Poster 1",
+   "label": "Indoor Small enterance right side Poster 1",
+   "centre": [
+    18982.387,
+    5.055,
+    -5450.271
+   ],
+   "size": [
+    7.52,
+    6.46,
+    2.8
+   ],
+   "normal": [
+    -0.937,
+    0.0,
+    -0.349
+   ],
+   "mats": [
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor 2nd entrance DoorPoster 2",
+   "group": "Indoor 2nd entrance DoorPoster 2",
+   "label": "Indoor 2nd entrance DoorPoster 2",
+   "centre": [
+    19046.18,
+    5.99,
+    -5497.904
+   ],
+   "size": [
+    6.76,
+    3.97,
+    3.08
+   ],
+   "normal": [
+    -0.91,
+    0.0,
+    0.415
+   ],
+   "mats": [
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor 2nd entrance Glass Poster 4",
+   "group": "Indoor 2nd entrance Glass Poster 4",
+   "label": "Indoor 2nd entrance Glass Poster 4",
+   "centre": [
+    18995.594,
+    6.291,
+    -5484.775
+   ],
+   "size": [
+    10.15,
+    8.96,
+    3.8
+   ],
+   "normal": [
+    -0.937,
+    0.0,
+    -0.349
+   ],
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor 2nd entrance Glass Poster 3",
+   "group": "Indoor 2nd entrance Glass Poster 3",
+   "label": "Indoor 2nd entrance Glass Poster 3",
+   "centre": [
+    18991.135,
+    6.291,
+    -5472.793
+   ],
+   "size": [
+    10.15,
+    8.96,
+    3.8
+   ],
+   "normal": [
+    -0.937,
+    0.0,
+    -0.349
+   ],
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor 2nd entrance DoorPoster 4",
+   "group": "Indoor 2nd entrance DoorPoster 4",
+   "label": "Indoor 2nd entrance DoorPoster 4",
+   "centre": [
+    19053.18,
+    5.99,
+    -5482.733
+   ],
+   "size": [
+    6.76,
+    3.97,
+    3.08
+   ],
+   "normal": [
+    -0.91,
+    0.0,
+    0.415
+   ],
+   "mats": [
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor 2nd entrance DoorPoster 5",
+   "group": "Indoor 2nd entrance DoorPoster 5",
+   "label": "Indoor 2nd entrance DoorPoster 5",
+   "centre": [
+    19056.438,
+    5.99,
+    -5475.586
+   ],
+   "size": [
+    6.76,
+    3.97,
+    3.08
+   ],
+   "normal": [
+    -0.91,
+    0.0,
+    0.415
+   ],
+   "mats": [
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor Small enterance left side Poster 4",
+   "group": "Indoor Small enterance left side Poster 4",
+   "label": "Indoor Small enterance left side Poster 4",
+   "centre": [
+    18986.744,
+    4.897,
+    -5489.113
+   ],
+   "size": [
+    11.38,
+    6.17,
+    4.28
+   ],
+   "normal": [
+    -0.937,
+    0.0,
+    -0.349
+   ],
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor Wall Glass Poster 1",
+   "group": "Indoor Wall Glass Poster 1",
+   "label": "Indoor Wall Glass Poster 1",
+   "centre": [
+    19060.527,
+    4.953,
+    -5513.164
+   ],
+   "size": [
+    7.47,
+    6.28,
+    3.5
+   ],
+   "normal": [
+    -0.91,
+    0.0,
+    0.415
+   ],
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor Wall Glass Poster 2",
+   "group": "Indoor Wall Glass Poster 2",
+   "label": "Indoor Wall Glass Poster 2",
+   "centre": [
+    19053.574,
+    4.957,
+    -5505.485
+   ],
+   "size": [
+    15.34,
+    6.29,
+    7.04
+   ],
+   "normal": [
+    0.415,
+    0.0,
+    0.91
+   ],
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor VIP Pillar Poster.009",
+   "group": "Indoor VIP Pillar Poster.009",
+   "label": "Indoor VIP Pillar Poster.009",
+   "centre": [
+    19079.881,
+    3.313,
+    -5490.399
+   ],
+   "size": [
+    1.68,
+    3.0,
+    1.56
+   ],
+   "normal": [
+    -0.415,
+    0.0,
+    -0.91
+   ],
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "outdoor_center_door_Poster_2nd entry",
+   "group": "outdoor_center_door_Poster_2nd entry",
+   "label": "outdoor_center_door_Poster_2nd entry",
+   "centre": [
+    18988.875,
+    5.038,
+    -5441.552
+   ],
+   "size": [
+    8.76,
+    6.46,
+    3.26
+   ],
+   "normal": [
+    -0.349,
+    0.0,
+    0.937
+   ],
+   "mats": [
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor VIP Pillar Poster.010",
+   "group": "Indoor VIP Pillar Poster.010",
+   "label": "Indoor VIP Pillar Poster.010",
+   "centre": [
+    19076.197,
+    3.313,
+    -5498.477
+   ],
+   "size": [
+    1.68,
+    3.0,
+    1.56
+   ],
+   "normal": [
+    -0.415,
+    0.0,
+    -0.91
+   ],
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "outdoor_first_left_door_Poster_2nd entry",
+   "group": "outdoor_first_left_door_Poster_2nd entry",
+   "label": "outdoor_first_left_door_Poster_2nd entry",
+   "centre": [
+    18976.295,
+    5.038,
+    -5446.23
+   ],
+   "size": [
+    7.57,
+    6.46,
+    2.82
+   ],
+   "normal": [
+    -0.349,
+    0.0,
+    0.937
+   ],
+   "mats": [
+    "Poster"
+   ]
+  },
+  {
+   "name": "outdoor_first_right_door_Poster_2nd entry",
+   "group": "outdoor_first_right_door_Poster_2nd entry",
+   "label": "outdoor_first_right_door_Poster_2nd entry",
+   "centre": [
+    19000.746,
+    5.077,
+    -5437.133
+   ],
+   "size": [
+    8.76,
+    6.38,
+    3.26
+   ],
+   "normal": [
+    -0.349,
+    0.0,
+    0.937
+   ],
+   "mats": [
+    "Poster"
+   ]
+  },
+  {
+   "name": "outdoor _3rd entry_Poster",
+   "group": "outdoor _3rd entry_Poster",
+   "label": "outdoor _3rd entry_Poster",
+   "centre": [
+    19010.016,
+    6.136,
+    -5528.519
+   ],
+   "size": [
+    19.96,
+    4.29,
+    9.13
+   ],
+   "normal": [
+    -0.416,
+    0.0,
+    -0.909
+   ],
+   "mats": [
+    "Poster"
+   ]
+  },
+  {
+   "name": "outdoor_left_Side_Poster_2nd entry",
+   "group": "outdoor_left_Side_Poster_2nd entry",
+   "label": "outdoor_left_Side_Poster_2nd entry",
+   "centre": [
+    18985.176,
+    5.053,
+    -5485.858
+   ],
+   "size": [
+    73.64,
+    6.46,
+    27.41
+   ],
+   "normal": [
+    -0.937,
+    0.0,
+    -0.349
+   ],
+   "mats": [
+    "Poster"
+   ]
+  },
+  {
+   "name": "Outdoor_left_VIP_Poster",
+   "group": "Outdoor_left_VIP_Poster",
+   "label": "Outdoor_left_VIP_Poster",
+   "centre": [
+    19050.059,
+    6.136,
+    -5437.086
+   ],
+   "size": [
+    20.98,
+    4.29,
+    9.56
+   ],
+   "normal": [
+    0.415,
+    0.0,
+    0.91
+   ],
+   "mats": [
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor 2nd enterance Pillar Poster 3",
+   "group": "Indoor 2nd enterance Pillar Poster 3",
+   "label": "Indoor 2nd enterance Pillar Poster 3",
+   "centre": [
+    19039.211,
+    7.146,
+    -5490.169
+   ],
+   "size": [
+    1.89,
+    10.67,
+    1.37
+   ],
+   "normal": [
+    -0.419,
+    0.0,
+    -0.908
+   ],
+   "mats": [
+    "Aluminium (0KSEQV)",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor 2nd entrance wallPoster 2",
+   "group": "Indoor 2nd entrance wallPoster 2",
+   "label": "Indoor 2nd entrance wallPoster 2",
+   "centre": [
+    19033.758,
+    6.646,
+    -5501.279
+   ],
+   "size": [
+    6.96,
+    9.67,
+    3.31
+   ],
+   "normal": [
+    0.91,
+    0.0,
+    -0.415
+   ],
+   "mats": [
+    "Aluminum",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor 2nd entrance wallPoster 3",
+   "group": "Indoor 2nd entrance wallPoster 3",
+   "label": "Indoor 2nd entrance wallPoster 3",
+   "centre": [
+    19040.359,
+    6.646,
+    -5499.807
+   ],
+   "size": [
+    7.72,
+    9.67,
+    3.67
+   ],
+   "normal": [
+    -0.415,
+    0.0,
+    -0.91
+   ],
+   "mats": [
+    "Aluminium (0KSEQV)",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor 2nd entrance wall Poster 3",
+   "group": "Indoor 2nd entrance wall Poster 3",
+   "label": "Indoor 2nd entrance wall Poster 3",
+   "centre": [
+    19036.902,
+    6.646,
+    -5507.296
+   ],
+   "size": [
+    7.72,
+    9.67,
+    3.67
+   ],
+   "normal": [
+    0.415,
+    0.0,
+    0.91
+   ],
+   "mats": [
+    "Aluminium (0KSEQV)",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor 2nd entrance wall Poster 4",
+   "group": "Indoor 2nd entrance wall Poster 4",
+   "label": "Indoor 2nd entrance wall Poster 4",
+   "centre": [
+    19037.605,
+    11.229,
+    -5493.971
+   ],
+   "size": [
+    7.04,
+    2.5,
+    3.56
+   ],
+   "normal": [
+    -0.908,
+    0.0,
+    0.419
+   ],
+   "mats": [
+    "Aluminium (0KSEQV)",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor 2nd entrance Glass Poster 5",
+   "group": "Indoor 2nd entrance Glass Poster 5",
+   "label": "Indoor 2nd entrance Glass Poster 5",
+   "centre": [
+    19029.031,
+    6.276,
+    -5525.017
+   ],
+   "size": [
+    15.61,
+    3.41,
+    15.44
+   ],
+   "normal": [
+    -0.91,
+    0.0,
+    0.415
+   ],
+   "mats": [
+    "Painted Plaster (ITVCZQ)",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor 2nd Floor Vip enterance wall Poster",
+   "group": "Indoor 2nd Floor Vip enterance wall Poster",
+   "label": "Indoor 2nd Floor Vip enterance wall Poster",
+   "centre": [
+    19108.832,
+    12.727,
+    -5495.354
+   ],
+   "size": [
+    26.53,
+    4.54,
+    12.24
+   ],
+   "normal": [
+    0.415,
+    0.0,
+    0.91
+   ],
+   "mats": [
+    "Aluminium (0KSEQV)",
+    "Poster"
+   ]
+  },
+  {
+   "name": "outdoor_side Poster_coulmn 3 _3rd entry",
+   "group": "outdoor_side Poster_coulmn 3 _3rd entry",
+   "label": "outdoor_side Poster_coulmn 3 _3rd entry",
+   "centre": [
+    19014.816,
+    2.07,
+    -5545.77
+   ],
+   "size": [
+    1.99,
+    3.0,
+    1.98
+   ],
+   "normal": [
+    0.413,
+    0.001,
+    0.911
+   ],
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "outdoor_side Poster coulmn 2 _3rd entry",
+   "group": "outdoor_side Poster coulmn 2 _3rd entry",
+   "label": "outdoor_side Poster coulmn 2 _3rd entry",
+   "centre": [
+    19000.074,
+    2.07,
+    -5539.077
+   ],
+   "size": [
+    1.99,
+    3.0,
+    1.98
+   ],
+   "normal": [
+    0.413,
+    0.001,
+    0.911
+   ],
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "outdoor_side Poster coulmn 1 _3rd entry",
+   "group": "outdoor_side Poster coulmn 1 _3rd entry",
+   "label": "outdoor_side Poster coulmn 1 _3rd entry",
+   "centre": [
+    18988.465,
+    2.07,
+    -5533.471
+   ],
+   "size": [
+    2.12,
+    3.0,
+    2.12
+   ],
+   "normal": [
+    0.737,
+    0.0,
+    0.675
+   ],
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "outdoor_side Poster coulmn 4 _2nd entry",
+   "group": "outdoor_side Poster coulmn 4 _2nd entry",
+   "label": "outdoor_side Poster coulmn 4 _2nd entry",
+   "centre": [
+    18981.773,
+    2.07,
+    -5516.377
+   ],
+   "size": [
+    1.93,
+    3.0,
+    1.93
+   ],
+   "normal": [
+    0.936,
+    -0.0,
+    0.352
+   ],
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "outdoor_side Poster coulmn 3_2nd entry",
+   "group": "outdoor_side Poster coulmn 3_2nd entry",
+   "label": "outdoor_side Poster coulmn 3_2nd entry",
+   "centre": [
+    18975.758,
+    2.07,
+    -5500.211
+   ],
+   "size": [
+    1.93,
+    3.0,
+    1.93
+   ],
+   "normal": [
+    0.936,
+    -0.0,
+    0.352
+   ],
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "outdoor_side Poster coulmn 2 _2nd entry",
+   "group": "outdoor_side Poster coulmn 2 _2nd entry",
+   "label": "outdoor_side Poster coulmn 2 _2nd entry",
+   "centre": [
+    18966.551,
+    2.07,
+    -5475.479
+   ],
+   "size": [
+    1.93,
+    3.0,
+    1.93
+   ],
+   "normal": [
+    0.936,
+    -0.0,
+    0.352
+   ],
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "outdoor_side Poster coulmn 1 _2nd entry",
+   "group": "outdoor_side Poster coulmn 1 _2nd entry",
+   "label": "outdoor_side Poster coulmn 1 _2nd entry",
+   "centre": [
+    18958.309,
+    2.07,
+    -5453.34
+   ],
+   "size": [
+    1.93,
+    3.0,
+    1.93
+   ],
+   "normal": [
+    0.936,
+    -0.0,
+    0.352
+   ],
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor Glass Tringal left side Poster 3",
+   "group": "Indoor Glass Tringal left side Poster 3",
+   "label": "Indoor Glass Tringal left side Poster 3",
+   "centre": [
+    19043.949,
+    4.799,
+    -5549.064
+   ],
+   "size": [
+    7.02,
+    8.48,
+    3.21
+   ],
+   "normal": [
+    0.91,
+    0.0,
+    -0.415
+   ],
+   "mats": [
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor Glass Tringal left side Poster 1",
+   "group": "Indoor Glass Tringal left side Poster 1",
+   "label": "Indoor Glass Tringal left side Poster 1",
+   "centre": [
+    19051.492,
+    4.799,
+    -5532.535
+   ],
+   "size": [
+    7.02,
+    8.48,
+    3.21
+   ],
+   "normal": [
+    0.91,
+    0.0,
+    -0.415
+   ],
+   "mats": [
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor Glass Tringal left side Poster 2",
+   "group": "Indoor Glass Tringal left side Poster 2",
+   "label": "Indoor Glass Tringal left side Poster 2",
+   "centre": [
+    19047.723,
+    4.799,
+    -5540.8
+   ],
+   "size": [
+    7.02,
+    8.48,
+    3.21
+   ],
+   "normal": [
+    0.91,
+    0.0,
+    -0.415
+   ],
+   "mats": [
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor Glass Tringal left side Poster 4",
+   "group": "Indoor Glass Tringal left side Poster 4",
+   "label": "Indoor Glass Tringal left side Poster 4",
+   "centre": [
+    19040.18,
+    4.799,
+    -5557.329
+   ],
+   "size": [
+    7.02,
+    8.48,
+    3.21
+   ],
+   "normal": [
+    0.91,
+    0.0,
+    -0.415
+   ],
+   "mats": [
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor Glass Tringal left side Poster 15",
+   "group": "Indoor Glass Tringal left side Poster 15",
+   "label": "Indoor Glass Tringal left side Poster 15",
+   "centre": [
+    19036.406,
+    4.799,
+    -5565.594
+   ],
+   "size": [
+    7.02,
+    8.48,
+    3.21
+   ],
+   "normal": [
+    0.91,
+    0.0,
+    -0.415
+   ],
+   "mats": [
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor VIP Pillar Poster.011",
+   "group": "Indoor VIP Pillar Poster.011",
+   "label": "Indoor VIP Pillar Poster.011",
+   "centre": [
+    19099.311,
+    3.313,
+    -5508.992
+   ],
+   "size": [
+    1.68,
+    3.0,
+    1.56
+   ],
+   "normal": [
+    -0.415,
+    0.0,
+    -0.91
+   ],
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor VIP Pillar Poster.012",
+   "group": "Indoor VIP Pillar Poster.012",
+   "label": "Indoor VIP Pillar Poster.012",
+   "centre": [
+    19103.037,
+    3.313,
+    -5500.935
+   ],
+   "size": [
+    1.68,
+    3.0,
+    1.56
+   ],
+   "normal": [
+    -0.415,
+    0.0,
+    -0.91
+   ],
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor VIP Pillar Poster.013",
+   "group": "Indoor VIP Pillar Poster.013",
+   "label": "Indoor VIP Pillar Poster.013",
+   "centre": [
+    19106.121,
+    3.313,
+    -5494.119
+   ],
+   "size": [
+    1.68,
+    3.0,
+    1.56
+   ],
+   "normal": [
+    -0.415,
+    0.0,
+    -0.91
+   ],
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor VIP Pillar Poster.014",
+   "group": "Indoor VIP Pillar Poster.014",
+   "label": "Indoor VIP Pillar Poster.014",
+   "centre": [
+    19068.336,
+    3.313,
+    -5494.901
+   ],
+   "size": [
+    1.68,
+    3.0,
+    1.56
+   ],
+   "normal": [
+    -0.415,
+    0.0,
+    -0.91
+   ],
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor VIP Pillar Poster.015",
+   "group": "Indoor VIP Pillar Poster.015",
+   "label": "Indoor VIP Pillar Poster.015",
+   "centre": [
+    19065.225,
+    3.313,
+    -5502.238
+   ],
+   "size": [
+    2.28,
+    3.0,
+    1.83
+   ],
+   "normal": [
+    -0.416,
+    0.0,
+    -0.909
+   ],
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Outdoor left Side entrance poster 2",
+   "group": "Outdoor left Side entrance poster 2",
+   "label": "Outdoor left Side entrance poster 2",
+   "centre": [
+    19026.072,
+    7.22,
+    -5585.889
+   ],
+   "size": [
+    0.98,
+    10.83,
+    0.46
+   ],
+   "normal": [
+    0.91,
+    0.0,
+    -0.415
+   ],
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Outdoor left Side entrance poster 1",
+   "group": "Outdoor left Side entrance poster 1",
+   "label": "Outdoor left Side entrance poster 1",
+   "centre": [
+    19033.635,
+    7.22,
+    -5569.312
+   ],
+   "size": [
+    0.98,
+    10.83,
+    0.46
+   ],
+   "normal": [
+    0.91,
+    0.0,
+    -0.415
+   ],
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor VIP Pillar Poster.016",
+   "group": "Indoor VIP Pillar Poster.016",
+   "label": "Indoor VIP Pillar Poster.016",
+   "centre": [
+    19092.092,
+    3.313,
+    -5495.966
+   ],
+   "size": [
+    1.68,
+    3.0,
+    1.56
+   ],
+   "normal": [
+    -0.415,
+    0.0,
+    -0.91
+   ],
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor VIP Pillar Poster.017",
+   "group": "Indoor VIP Pillar Poster.017",
+   "label": "Indoor VIP Pillar Poster.017",
+   "centre": [
+    19088.408,
+    3.313,
+    -5504.043
+   ],
+   "size": [
+    1.68,
+    3.0,
+    1.56
+   ],
+   "normal": [
+    -0.415,
+    0.0,
+    -0.91
+   ],
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor 2nd left Side hall entrance Wall Poster ",
+   "group": "Indoor 2nd left Side hall entrance Wall Poster ",
+   "label": "Indoor 2nd left Side hall entrance Wall Poster ",
+   "centre": [
+    19045.58,
+    4.901,
+    -5524.355
+   ],
+   "size": [
+    14.2,
+    6.16,
+    6.48
+   ],
+   "normal": [
+    0.415,
+    0.0,
+    0.91
+   ],
+   "mats": [
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor 2nd Rightt Side hall entrance Glass Poster ",
+   "group": "Indoor 2nd Rightt Side hall entrance Glass Poster ",
+   "label": "Indoor 2nd Rightt Side hall entrance Glass Poster ",
+   "centre": [
+    19050.189,
+    4.954,
+    -5513.602
+   ],
+   "size": [
+    14.71,
+    6.28,
+    6.72
+   ],
+   "normal": [
+    -0.415,
+    0.0,
+    -0.91
+   ],
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor 2nd entrance Glass Poster 6",
+   "group": "Indoor 2nd entrance Glass Poster 6",
+   "label": "Indoor 2nd entrance Glass Poster 6",
+   "centre": [
+    19018.682,
+    3.438,
+    -5499.083
+   ],
+   "size": [
+    25.32,
+    3.25,
+    11.57
+   ],
+   "normal": [
+    0.415,
+    0.0,
+    0.91
+   ],
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor 2nd floor vip enterance Right side poster 1",
+   "group": "Indoor 2nd floor vip enterance Right side poster 1",
+   "label": "Indoor 2nd floor vip enterance Right side poster 1",
+   "centre": [
+    19093.23,
+    9.985,
+    -5521.188
+   ],
+   "size": [
+    24.29,
+    0.94,
+    11.07
+   ],
+   "normal": [
+    -0.91,
+    0.0,
+    0.415
+   ],
+   "mats": [
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor 2nd floor vip enterance right side poster 3",
+   "group": "Indoor 2nd floor vip enterance right side poster 3",
+   "label": "Indoor 2nd floor vip enterance right side poster 3",
+   "centre": [
+    19018.611,
+    9.985,
+    -5684.892
+   ],
+   "size": [
+    25.2,
+    0.94,
+    11.49
+   ],
+   "normal": [
+    -0.91,
+    0.0,
+    0.415
+   ],
+   "mats": [
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor 2nd floor vip enterance Right side poster 2",
+   "group": "Indoor 2nd floor vip enterance Right side poster 2",
+   "label": "Indoor 2nd floor vip enterance Right side poster 2",
+   "centre": [
+    19055.701,
+    9.985,
+    -5603.521
+   ],
+   "size": [
+    25.21,
+    0.94,
+    11.49
+   ],
+   "normal": [
+    -0.91,
+    0.0,
+    0.415
+   ],
+   "mats": [
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor center wall interior poster 2",
+   "group": "Indoor center wall interior poster 2",
+   "label": "Indoor center wall interior poster 2",
+   "centre": [
+    18973.15,
+    8.559,
+    -5745.329
+   ],
+   "size": [
+    6.67,
+    3.09,
+    2.77
+   ],
+   "normal": [
+    0.383,
+    0.0,
+    0.924
+   ],
+   "mats": [
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor center wall interior poster ",
+   "group": "Indoor center wall interior poster ",
+   "label": "Indoor center wall interior poster ",
+   "centre": [
+    18963.299,
+    4.034,
+    -5737.356
+   ],
+   "size": [
+    7.47,
+    3.44,
+    3.1
+   ],
+   "normal": [
+    0.383,
+    0.0,
+    0.924
+   ],
+   "mats": [
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor Small enterance right side Poster 4",
+   "group": "Indoor Small enterance right side Poster 4",
+   "label": "Indoor Small enterance right side Poster 4",
+   "centre": [
+    18995.039,
+    5.055,
+    -5484.262
+   ],
+   "size": [
+    8.79,
+    6.46,
+    3.27
+   ],
+   "normal": [
+    -0.937,
+    0.0,
+    -0.349
+   ],
+   "mats": [
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor Small enterance right side Poster 3",
+   "group": "Indoor Small enterance right side Poster 3",
+   "label": "Indoor Small enterance right side Poster 3",
+   "centre": [
+    18990.814,
+    5.055,
+    -5472.913
+   ],
+   "size": [
+    10.05,
+    6.46,
+    3.74
+   ],
+   "normal": [
+    -0.937,
+    0.0,
+    -0.349
+   ],
+   "mats": [
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor Small enterance right side Poster 2",
+   "group": "Indoor Small enterance right side Poster 2",
+   "label": "Indoor Small enterance right side Poster 2",
+   "centre": [
+    18986.531,
+    5.055,
+    -5461.409
+   ],
+   "size": [
+    10.05,
+    6.46,
+    3.74
+   ],
+   "normal": [
+    -0.937,
+    0.0,
+    -0.349
+   ],
+   "mats": [
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor Small enterance left side Poster 1",
+   "group": "Indoor Small enterance left side Poster 1",
+   "label": "Indoor Small enterance left side Poster 1",
+   "centre": [
+    18973.418,
+    4.897,
+    -5453.308
+   ],
+   "size": [
+    8.79,
+    6.17,
+    3.31
+   ],
+   "normal": [
+    -0.937,
+    0.0,
+    -0.349
+   ],
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor Small enterance left side Poster 2",
+   "group": "Indoor Small enterance left side Poster 2",
+   "label": "Indoor Small enterance left side Poster 2",
+   "centre": [
+    18977.539,
+    4.897,
+    -5464.38
+   ],
+   "size": [
+    11.38,
+    6.17,
+    4.28
+   ],
+   "normal": [
+    -0.937,
+    0.0,
+    -0.349
+   ],
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor Small enterance left side Poster 3",
+   "group": "Indoor Small enterance left side Poster 3",
+   "label": "Indoor Small enterance left side Poster 3",
+   "centre": [
+    18982.141,
+    4.897,
+    -5476.747
+   ],
+   "size": [
+    11.38,
+    6.17,
+    4.28
+   ],
+   "normal": [
+    -0.937,
+    0.0,
+    -0.349
+   ],
+   "mats": [
+    "DefaultMaterial",
+    "Poster"
+   ]
+  },
+  {
+   "name": "Indoor left wing screen 1",
+   "group": "Indoor left wing screen 1",
+   "label": "Indoor left wing screen 1",
+   "centre": [
+    18922.508,
+    11.104,
+    -5774.274
+   ],
+   "size": [
+    3.87,
+    2.1,
+    1.5
+   ],
+   "normal": [
+    0.937,
+    0.0,
+    0.349
+   ],
+   "mats": [
+    "Blue",
+    "Carbon Steel"
+   ]
+  },
+  {
+   "name": "Indoor left wing screen 2",
+   "group": "Indoor left wing screen 2",
+   "label": "Indoor left wing screen 2",
+   "centre": [
+    18922.441,
+    11.104,
+    -5774.299
+   ],
+   "size": [
+    3.87,
+    2.1,
+    1.5
+   ],
+   "normal": [
+    -0.937,
+    -0.0,
+    -0.349
+   ],
+   "mats": [
+    "Blue",
+    "Carbon Steel"
+   ]
+  },
+  {
+   "name": "Indoor left wing screen 3",
+   "group": "Indoor left wing screen 3",
+   "label": "Indoor left wing screen 3",
+   "centre": [
+    18897.662,
+    11.104,
+    -5783.523
+   ],
+   "size": [
+    3.87,
+    2.1,
+    1.5
+   ],
+   "normal": [
+    0.937,
+    0.0,
+    0.349
+   ],
+   "mats": [
+    "Blue",
+    "Carbon Steel"
+   ]
+  },
+  {
+   "name": "Indoor left wing screen 4",
+   "group": "Indoor left wing screen 4",
+   "label": "Indoor left wing screen 4",
+   "centre": [
+    18897.596,
+    11.104,
+    -5783.548
+   ],
+   "size": [
+    3.87,
+    2.1,
+    1.5
+   ],
+   "normal": [
+    -0.937,
+    -0.0,
+    -0.349
+   ],
+   "mats": [
+    "Blue",
+    "Carbon Steel"
+   ]
+  },
+  {
+   "name": "Indoor Center screen 9",
+   "group": "Indoor Center screen 9",
+   "label": "Indoor Center screen 9",
+   "centre": [
+    19008.242,
+    11.131,
+    -5668.052
+   ],
+   "size": [
+    3.76,
+    2.1,
+    1.77
+   ],
+   "normal": [
+    0.415,
+    -0.0,
+    0.91
+   ],
+   "mats": [
+    "Blue",
+    "Carbon Steel"
+   ]
+  },
+  {
+   "name": "Indoor Center screen 10",
+   "group": "Indoor Center screen 10",
+   "label": "Indoor Center screen 10",
+   "centre": [
+    19008.211,
+    11.131,
+    -5668.115
+   ],
+   "size": [
+    3.76,
+    2.1,
+    1.77
+   ],
+   "normal": [
+    -0.415,
+    -0.0,
+    -0.91
+   ],
+   "mats": [
+    "Blue",
+    "Carbon Steel"
+   ]
+  },
+  {
+   "name": "Indoor Center screen 11",
+   "group": "Indoor Center screen 11",
+   "label": "Indoor Center screen 11",
+   "centre": [
+    18993.824,
+    11.131,
+    -5699.682
+   ],
+   "size": [
+    3.76,
+    2.1,
+    1.77
+   ],
+   "normal": [
+    0.415,
+    -0.0,
+    0.91
+   ],
+   "mats": [
+    "Blue",
+    "Carbon Steel"
+   ]
+  },
+  {
+   "name": "Indoor Center screen 12",
+   "group": "Indoor Center screen 12",
+   "label": "Indoor Center screen 12",
+   "centre": [
+    18993.793,
+    11.131,
+    -5699.745
+   ],
+   "size": [
+    3.76,
+    2.1,
+    1.77
+   ],
+   "normal": [
+    -0.415,
+    -0.0,
+    -0.91
+   ],
+   "mats": [
+    "Blue",
+    "Carbon Steel"
+   ]
+  },
+  {
+   "name": "Indoor Center screen 5",
+   "group": "Indoor Center screen 5",
+   "label": "Indoor Center screen 5",
+   "centre": [
+    19037.074,
+    11.131,
+    -5604.792
+   ],
+   "size": [
+    3.76,
+    2.1,
+    1.77
+   ],
+   "normal": [
+    0.415,
+    -0.0,
+    0.91
+   ],
+   "mats": [
+    "Blue",
+    "Carbon Steel"
+   ]
+  },
+  {
+   "name": "Indoor Center screen 6",
+   "group": "Indoor Center screen 6",
+   "label": "Indoor Center screen 6",
+   "centre": [
+    19037.047,
+    11.131,
+    -5604.855
+   ],
+   "size": [
+    3.76,
+    2.1,
+    1.77
+   ],
+   "normal": [
+    -0.415,
+    -0.0,
+    -0.91
+   ],
+   "mats": [
+    "Blue",
+    "Carbon Steel"
+   ]
+  },
+  {
+   "name": "Indoor Center screen 7",
+   "group": "Indoor Center screen 7",
+   "label": "Indoor Center screen 7",
+   "centre": [
+    19022.656,
+    11.131,
+    -5636.422
+   ],
+   "size": [
+    3.76,
+    2.1,
+    1.77
+   ],
+   "normal": [
+    0.415,
+    -0.0,
+    0.91
+   ],
+   "mats": [
+    "Blue",
+    "Carbon Steel"
+   ]
+  },
+  {
+   "name": "Indoor Center screen 8",
+   "group": "Indoor Center screen 8",
+   "label": "Indoor Center screen 8",
+   "centre": [
+    19022.629,
+    11.131,
+    -5636.485
+   ],
+   "size": [
+    3.76,
+    2.1,
+    1.77
+   ],
+   "normal": [
+    -0.415,
+    -0.0,
+    -0.91
+   ],
+   "mats": [
+    "Blue",
+    "Carbon Steel"
+   ]
+  },
+  {
+   "name": "Indoor Center screen 1",
+   "group": "Indoor Center screen 1",
+   "label": "Indoor Center screen 1",
+   "centre": [
+    19065.91,
+    11.131,
+    -5541.532
+   ],
+   "size": [
+    3.76,
+    2.1,
+    1.77
+   ],
+   "normal": [
+    0.415,
+    -0.0,
+    0.91
+   ],
+   "mats": [
+    "Blue",
+    "Carbon Steel"
+   ]
+  },
+  {
+   "name": "Indoor Center screen 2",
+   "group": "Indoor Center screen 2",
+   "label": "Indoor Center screen 2",
+   "centre": [
+    19065.883,
+    11.131,
+    -5541.596
+   ],
+   "size": [
+    3.76,
+    2.1,
+    1.77
+   ],
+   "normal": [
+    -0.415,
+    -0.0,
+    -0.91
+   ],
+   "mats": [
+    "Blue",
+    "Carbon Steel"
+   ]
+  },
+  {
+   "name": "Indoor Center screen 3",
+   "group": "Indoor Center screen 3",
+   "label": "Indoor Center screen 3",
+   "centre": [
+    19051.492,
+    11.131,
+    -5573.162
+   ],
+   "size": [
+    3.76,
+    2.1,
+    1.77
+   ],
+   "normal": [
+    0.415,
+    -0.0,
+    0.91
+   ],
+   "mats": [
+    "Blue",
+    "Carbon Steel"
+   ]
+  },
+  {
+   "name": "Indoor Center screen 4",
+   "group": "Indoor Center screen 4",
+   "label": "Indoor Center screen 4",
+   "centre": [
+    19051.465,
+    11.131,
+    -5573.226
+   ],
+   "size": [
+    3.76,
+    2.1,
+    1.77
+   ],
+   "normal": [
+    -0.415,
+    -0.0,
+    -0.91
+   ],
+   "mats": [
+    "Blue",
+    "Carbon Steel"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,4374 @@
+{
+ "objects": [
+  {
+   "name": "sand",
+   "group": "sand",
+   "min": [
+    7994.619,
+    0.445,
+    3998.231
+   ],
+   "max": [
+    27994.619,
+    0.445,
+    -16001.769
+   ],
+   "tris": 2107,
+   "mats": [
+    "Sand (6S437P)"
+   ]
+  },
+  {
+   "name": "G-Object.11869",
+   "group": "G-Object.11869",
+   "min": [
+    18054.25,
+    0.5,
+    -4429.182
+   ],
+   "max": [
+    18840.24,
+    0.5,
+    -4917.433
+   ],
+   "tris": 477,
+   "mats": [
+    "Concrete"
+   ]
+  },
+  {
+   "name": "G-Object.023",
+   "group": "G-Object.023",
+   "min": [
+    15507.937,
+    0.247,
+    -292.128
+   ],
+   "max": [
+    21814.777,
+    0.632,
+    -5963.395
+   ],
+   "tris": 17824,
+   "mats": [
+    "Asphalt Texture"
+   ]
+  },
+  {
+   "name": "G-Object.020",
+   "group": "G-Object.020",
+   "min": [
+    18691.951,
+    0.5,
+    -4467.659
+   ],
+   "max": [
+    20182.057,
+    0.663,
+    -7143.869
+   ],
+   "tris": 2002,
+   "mats": [
+    "Concrete"
+   ]
+  },
+  {
+   "name": "G-Object.019",
+   "group": "G-Object.019",
+   "min": [
+    19172.996,
+    0.5,
+    -4951.042
+   ],
+   "max": [
+    19389.373,
+    0.5,
+    -5126.106
+   ],
+   "tris": 289,
+   "mats": [
+    "Concrete"
+   ]
+  },
+  {
+   "name": "G-Object.018",
+   "group": "G-Object.018",
+   "min": [
+    17705.232,
+    0.5,
+    -4966.643
+   ],
+   "max": [
+    18352.93,
+    0.5,
+    -5642.346
+   ],
+   "tris": 776,
+   "mats": [
+    "Concrete"
+   ]
+  },
+  {
+   "name": "G-Object.010",
+   "group": "G-Object.010",
+   "min": [
+    16098.688,
+    0.3,
+    -1199.95
+   ],
+   "max": [
+    21762.516,
+    21.102,
+    -5872.869
+   ],
+   "tris": 134059,
+   "mats": [
+    "1_Material #38",
+    "<auto>",
+    "Buff Flemish (73ZSUG)",
+    "Concrete"
+   ]
+  },
+  {
+   "name": "G-Object.006",
+   "group": "G-Object.006",
+   "min": [
+    19011.975,
+    0.5,
+    -5207.314
+   ],
+   "max": [
+    19052.037,
+    0.5,
+    -5287.849
+   ],
+   "tris": 160,
+   "mats": [
+    "Concrete"
+   ]
+  },
+  {
+   "name": "G-Object.005",
+   "group": "G-Object.005",
+   "min": [
+    19037.609,
+    0.5,
+    -5176.316
+   ],
+   "max": [
+    19169.029,
+    0.5,
+    -5359.289
+   ],
+   "tris": 356,
+   "mats": [
+    "Concrete"
+   ]
+  },
+  {
+   "name": "G-Object.002",
+   "group": "G-Object.002",
+   "min": [
+    18275.846,
+    0.344,
+    -4926.873
+   ],
+   "max": [
+    19655.625,
+    1.776,
+    -6305.389
+   ],
+   "tris": 3731,
+   "mats": [
+    "Concrete.001",
+    "Natural Grass Ground"
+   ]
+  },
+  {
+   "name": "Parking",
+   "group": "Parking",
+   "min": [
+    18259.383,
+    0.39,
+    -4771.642
+   ],
+   "max": [
+    19096.865,
+    0.693,
+    -5259.775
+   ],
+   "tris": 356818,
+   "mats": [
+    "Buff Flemish (73ZSUG)",
+    "DefaultMaterial",
+    "Finnish Grey Brick Herringbone (90YSLO).001",
+    "Polished Concrete (6GLVX8).001"
+   ]
+  },
+  {
+   "name": "G-Object.003",
+   "group": "G-Object.003",
+   "min": [
+    18575.371,
+    0.5,
+    -5153.236
+   ],
+   "max": [
+    18927.701,
+    0.672,
+    -5333.604
+   ],
+   "tris": 22034,
+   "mats": [
+    "Exposed Aggregate (92ITYU).002",
+    "Finnish Grey Brick Herringbone (90YSLO).003",
+    "Pilotage Stack (KGQQ2S)"
+   ]
+  },
+  {
+   "name": "water base",
+   "group": "water base",
+   "min": [
+    19058.031,
+    0.3,
+    -5367.475
+   ],
+   "max": [
+    19108.031,
+    1.499,
+    -5417.475
+   ],
+   "tris": 3259,
+   "mats": [
+    "Buff Flemish (73ZSUG).001",
+    "Moss (7ALN93).001",
+    "Polished Concrete Staggered (VXHTKW).001",
+    "[Water Sparkling]"
+   ]
+  },
+  {
+   "name": "Tree Fern Large.004",
+   "group": "Tree Fern Large.004",
+   "min": [
+    19060.104,
+    0.225,
+    -5371.926
+   ],
+   "max": [
+    19105.742,
+    11.966,
+    -5413.29
+   ],
+   "tris": 292530,
+   "mats": [
+    "TreeFern_Bark",
+    "TreeFern_Leave"
+   ]
+  },
+  {
+   "name": "outdoor right road poster.043",
+   "group": "outdoor right road poster.043",
+   "min": [
+    21720.486,
+    0.525,
+    -1257.283
+   ],
+   "max": [
+    21726.885,
+    7.525,
+    -1261.046
+   ],
+   "tris": 16,
+   "mats": [
+    "DefaultMaterial.005",
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[Color M07]"
+   ]
+  },
+  {
+   "name": "outdoor left road poster.048",
+   "group": "outdoor left road poster.048",
+   "min": [
+    16062.925,
+    0.515,
+    -1448.936
+   ],
+   "max": [
+    16066.688,
+    4.515,
+    -1455.334
+   ],
+   "tris": 16,
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor left road poster.001",
+   "group": "outdoor left road poster.001",
+   "min": [
+    16092.462,
+    0.5,
+    -1516.452
+   ],
+   "max": [
+    16096.225,
+    4.5,
+    -1522.85
+   ],
+   "tris": 16,
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor left road poster.002",
+   "group": "outdoor left road poster.002",
+   "min": [
+    16152.991,
+    0.5,
+    -1662.152
+   ],
+   "max": [
+    16156.754,
+    4.5,
+    -1668.55
+   ],
+   "tris": 16,
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor left road poster.003",
+   "group": "outdoor left road poster.003",
+   "min": [
+    16214.413,
+    0.5,
+    -1807.852
+   ],
+   "max": [
+    16218.176,
+    4.5,
+    -1814.25
+   ],
+   "tris": 16,
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor left road poster.004",
+   "group": "outdoor left road poster.004",
+   "min": [
+    16275.969,
+    0.5,
+    -1953.552
+   ],
+   "max": [
+    16279.731,
+    4.5,
+    -1959.95
+   ],
+   "tris": 16,
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor left road poster.005",
+   "group": "outdoor left road poster.005",
+   "min": [
+    16338.257,
+    0.5,
+    -2099.252
+   ],
+   "max": [
+    16342.02,
+    4.5,
+    -2105.651
+   ],
+   "tris": 16,
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor left road poster.006",
+   "group": "outdoor left road poster.006",
+   "min": [
+    16641.822,
+    0.5,
+    -2827.753
+   ],
+   "max": [
+    16645.586,
+    4.5,
+    -2834.151
+   ],
+   "tris": 16,
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor left road poster.007",
+   "group": "outdoor left road poster.007",
+   "min": [
+    16869.92,
+    0.5,
+    -3264.853
+   ],
+   "max": [
+    16873.684,
+    4.5,
+    -3271.251
+   ],
+   "tris": 16,
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor left road poster.008",
+   "group": "outdoor left road poster.008",
+   "min": [
+    16399.73,
+    0.5,
+    -2244.952
+   ],
+   "max": [
+    16403.494,
+    4.5,
+    -2251.351
+   ],
+   "tris": 16,
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor left road poster.009",
+   "group": "outdoor left road poster.009",
+   "min": [
+    16519.375,
+    0.5,
+    -2536.353
+   ],
+   "max": [
+    16523.139,
+    4.5,
+    -2542.751
+   ],
+   "tris": 16,
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor left road poster.010",
+   "group": "outdoor left road poster.010",
+   "min": [
+    16958.133,
+    0.5,
+    -3410.553
+   ],
+   "max": [
+    16961.896,
+    4.5,
+    -3416.951
+   ],
+   "tris": 16,
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor left road poster.011",
+   "group": "outdoor left road poster.011",
+   "min": [
+    17167.961,
+    0.5,
+    -3701.953
+   ],
+   "max": [
+    17171.725,
+    4.5,
+    -3708.351
+   ],
+   "tris": 16,
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor left road poster.012",
+   "group": "outdoor left road poster.012",
+   "min": [
+    16459.801,
+    0.5,
+    -2390.652
+   ],
+   "max": [
+    16463.564,
+    4.5,
+    -2397.051
+   ],
+   "tris": 16,
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor left road poster.013",
+   "group": "outdoor left road poster.013",
+   "min": [
+    16579.539,
+    0.5,
+    -2682.052
+   ],
+   "max": [
+    16583.303,
+    4.5,
+    -2688.451
+   ],
+   "tris": 16,
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor left road poster.014",
+   "group": "outdoor left road poster.014",
+   "min": [
+    17058.25,
+    0.5,
+    -3556.253
+   ],
+   "max": [
+    17062.014,
+    4.5,
+    -3562.651
+   ],
+   "tris": 16,
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor left road poster.015",
+   "group": "outdoor left road poster.015",
+   "min": [
+    16709.814,
+    0.5,
+    -2973.453
+   ],
+   "max": [
+    16713.578,
+    4.5,
+    -2979.851
+   ],
+   "tris": 16,
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor left road poster.016",
+   "group": "outdoor left road poster.016",
+   "min": [
+    16786.789,
+    0.5,
+    -3119.153
+   ],
+   "max": [
+    16790.553,
+    4.5,
+    -3125.551
+   ],
+   "tris": 16,
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor left road poster.017",
+   "group": "outdoor left road poster.017",
+   "min": [
+    17291.643,
+    0.5,
+    -3847.653
+   ],
+   "max": [
+    17295.406,
+    4.5,
+    -3854.052
+   ],
+   "tris": 16,
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor left road poster.018",
+   "group": "outdoor left road poster.018",
+   "min": [
+    17581.809,
+    0.5,
+    -4139.053
+   ],
+   "max": [
+    17585.572,
+    4.5,
+    -4145.452
+   ],
+   "tris": 16,
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor left road poster.019",
+   "group": "outdoor left road poster.019",
+   "min": [
+    17842.01,
+    0.5,
+    -4430.453
+   ],
+   "max": [
+    17845.773,
+    4.5,
+    -4436.852
+   ],
+   "tris": 16,
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor left road poster.020",
+   "group": "outdoor left road poster.020",
+   "min": [
+    17432.678,
+    0.5,
+    -3993.353
+   ],
+   "max": [
+    17436.441,
+    4.5,
+    -3999.751
+   ],
+   "tris": 16,
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor left road poster.021",
+   "group": "outdoor left road poster.021",
+   "min": [
+    17721.684,
+    0.5,
+    -4284.753
+   ],
+   "max": [
+    17725.447,
+    4.5,
+    -4291.152
+   ],
+   "tris": 16,
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor left road poster.022",
+   "group": "outdoor left road poster.022",
+   "min": [
+    17946.057,
+    0.5,
+    -4576.153
+   ],
+   "max": [
+    17949.82,
+    4.5,
+    -4582.552
+   ],
+   "tris": 16,
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor left road poster.023",
+   "group": "outdoor left road poster.023",
+   "min": [
+    16087.791,
+    0.53,
+    -1341.49
+   ],
+   "max": [
+    16094.419,
+    7.53,
+    -1344.714
+   ],
+   "tris": 16,
+   "mats": [
+    "DefaultMaterial.005",
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[Color M07]"
+   ]
+  },
+  {
+   "name": "outdoor left road poster.024",
+   "group": "outdoor left road poster.024",
+   "min": [
+    16049.016,
+    0.4,
+    -1299.118
+   ],
+   "max": [
+    16056.657,
+    7.4,
+    -1309.127
+   ],
+   "tris": 25,
+   "mats": [
+    "DefaultMaterial.005",
+    "Panners",
+    "[0098_DodgerBlue]"
+   ]
+  },
+  {
+   "name": "outdoor left road poster.025",
+   "group": "outdoor left road poster.025",
+   "min": [
+    17978.463,
+    0.515,
+    -4505.083
+   ],
+   "max": [
+    17982.227,
+    4.515,
+    -4511.481
+   ],
+   "tris": 16,
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor left road poster.026",
+   "group": "outdoor left road poster.026",
+   "min": [
+    17871.025,
+    0.515,
+    -4359.383
+   ],
+   "max": [
+    17874.789,
+    4.515,
+    -4365.782
+   ],
+   "tris": 16,
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor left road poster.027",
+   "group": "outdoor left road poster.027",
+   "min": [
+    17748.582,
+    0.515,
+    -4213.683
+   ],
+   "max": [
+    17752.346,
+    4.515,
+    -4220.082
+   ],
+   "tris": 16,
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor left road poster.028",
+   "group": "outdoor left road poster.028",
+   "min": [
+    17604.787,
+    0.515,
+    -4067.983
+   ],
+   "max": [
+    17608.551,
+    4.515,
+    -4074.382
+   ],
+   "tris": 16,
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor left road poster.029",
+   "group": "outdoor left road poster.029",
+   "min": [
+    17456.15,
+    0.515,
+    -3922.283
+   ],
+   "max": [
+    17459.914,
+    4.515,
+    -3928.681
+   ],
+   "tris": 16,
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor left road poster.030",
+   "group": "outdoor left road poster.030",
+   "min": [
+    16910.834,
+    0.515,
+    -3193.782
+   ],
+   "max": [
+    16914.598,
+    4.515,
+    -3200.181
+   ],
+   "tris": 16,
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor left road poster.031",
+   "group": "outdoor left road poster.031",
+   "min": [
+    16684.115,
+    0.515,
+    -2756.682
+   ],
+   "max": [
+    16687.879,
+    4.515,
+    -2763.081
+   ],
+   "tris": 16,
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor left road poster.032",
+   "group": "outdoor left road poster.032",
+   "min": [
+    17318.15,
+    0.515,
+    -3776.583
+   ],
+   "max": [
+    17321.914,
+    4.515,
+    -3782.981
+   ],
+   "tris": 16,
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor left road poster.033",
+   "group": "outdoor left road poster.033",
+   "min": [
+    17092.275,
+    0.515,
+    -3485.183
+   ],
+   "max": [
+    17096.039,
+    4.515,
+    -3491.581
+   ],
+   "tris": 16,
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor left road poster.034",
+   "group": "outdoor left road poster.034",
+   "min": [
+    16619.705,
+    0.515,
+    -2610.982
+   ],
+   "max": [
+    16623.469,
+    4.515,
+    -2617.38
+   ],
+   "tris": 16,
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor left road poster.035",
+   "group": "outdoor left road poster.035",
+   "min": [
+    16502.389,
+    0.515,
+    -2319.582
+   ],
+   "max": [
+    16506.152,
+    4.515,
+    -2325.98
+   ],
+   "tris": 16,
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor left road poster.036",
+   "group": "outdoor left road poster.036",
+   "min": [
+    17196.176,
+    0.515,
+    -3630.883
+   ],
+   "max": [
+    17199.939,
+    4.515,
+    -3637.281
+   ],
+   "tris": 16,
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor left road poster.037",
+   "group": "outdoor left road poster.037",
+   "min": [
+    16998.299,
+    0.515,
+    -3339.482
+   ],
+   "max": [
+    17002.062,
+    4.515,
+    -3345.881
+   ],
+   "tris": 16,
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor left road poster.038",
+   "group": "outdoor left road poster.038",
+   "min": [
+    16560.039,
+    0.515,
+    -2465.282
+   ],
+   "max": [
+    16563.803,
+    4.515,
+    -2471.68
+   ],
+   "tris": 16,
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor left road poster.039",
+   "group": "outdoor left road poster.039",
+   "min": [
+    16829.516,
+    0.515,
+    -3048.082
+   ],
+   "max": [
+    16833.279,
+    4.515,
+    -3054.481
+   ],
+   "tris": 16,
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor left road poster.040",
+   "group": "outdoor left road poster.040",
+   "min": [
+    16753.715,
+    0.515,
+    -2902.382
+   ],
+   "max": [
+    16757.479,
+    4.515,
+    -2908.781
+   ],
+   "tris": 16,
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor left road poster.041",
+   "group": "outdoor left road poster.041",
+   "min": [
+    16441.57,
+    0.515,
+    -2173.882
+   ],
+   "max": [
+    16445.334,
+    4.515,
+    -2180.28
+   ],
+   "tris": 16,
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor left road poster.042",
+   "group": "outdoor left road poster.042",
+   "min": [
+    16316.492,
+    0.515,
+    -1882.482
+   ],
+   "max": [
+    16320.255,
+    4.515,
+    -1888.88
+   ],
+   "tris": 16,
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor left road poster.043",
+   "group": "outdoor left road poster.043",
+   "min": [
+    16195.281,
+    0.515,
+    -1591.082
+   ],
+   "max": [
+    16199.044,
+    4.515,
+    -1597.48
+   ],
+   "tris": 16,
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor left road poster.044",
+   "group": "outdoor left road poster.044",
+   "min": [
+    16378.869,
+    0.515,
+    -2028.182
+   ],
+   "max": [
+    16382.632,
+    4.515,
+    -2034.58
+   ],
+   "tris": 16,
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor left road poster.045",
+   "group": "outdoor left road poster.045",
+   "min": [
+    16254.88,
+    0.515,
+    -1736.782
+   ],
+   "max": [
+    16258.643,
+    4.515,
+    -1743.18
+   ],
+   "tris": 16,
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor left road poster.046",
+   "group": "outdoor left road poster.046",
+   "min": [
+    16133.455,
+    0.515,
+    -1445.382
+   ],
+   "max": [
+    16137.218,
+    4.515,
+    -1451.78
+   ],
+   "tris": 16,
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor left road poster.047",
+   "group": "outdoor left road poster.047",
+   "min": [
+    16033.006,
+    0.53,
+    -1362.617
+   ],
+   "max": [
+    16039.634,
+    7.53,
+    -1365.841
+   ],
+   "tris": 16,
+   "mats": [
+    "DefaultMaterial.005",
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[Color M07]"
+   ]
+  },
+  {
+   "name": "outdoor right road poster.001",
+   "group": "outdoor right road poster.001",
+   "min": [
+    19440.354,
+    0.596,
+    -4832.49
+   ],
+   "max": [
+    19446.752,
+    4.596,
+    -4836.253
+   ],
+   "tris": 16,
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor right road poster.002",
+   "group": "outdoor right road poster.002",
+   "min": [
+    19554.572,
+    0.515,
+    -4615.229
+   ],
+   "max": [
+    19560.971,
+    4.515,
+    -4618.993
+   ],
+   "tris": 16,
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor right road poster.003",
+   "group": "outdoor right road poster.003",
+   "min": [
+    19669.701,
+    0.515,
+    -4396.819
+   ],
+   "max": [
+    19676.1,
+    4.515,
+    -4400.583
+   ],
+   "tris": 16,
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor right road poster.004",
+   "group": "outdoor right road poster.004",
+   "min": [
+    19784.807,
+    0.515,
+    -4178.113
+   ],
+   "max": [
+    19791.205,
+    4.515,
+    -4181.876
+   ],
+   "tris": 16,
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor right road poster.005",
+   "group": "outdoor right road poster.005",
+   "min": [
+    19899.877,
+    0.515,
+    -3958.599
+   ],
+   "max": [
+    19906.275,
+    4.515,
+    -3962.362
+   ],
+   "tris": 16,
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor right road poster.006",
+   "group": "outdoor right road poster.006",
+   "min": [
+    20015.006,
+    0.515,
+    -3750.645
+   ],
+   "max": [
+    20021.404,
+    4.515,
+    -3754.407
+   ],
+   "tris": 16,
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor right road poster.007",
+   "group": "outdoor right road poster.007",
+   "min": [
+    20130.123,
+    0.515,
+    -3539.402
+   ],
+   "max": [
+    20136.521,
+    4.515,
+    -3543.165
+   ],
+   "tris": 16,
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor right road poster.008",
+   "group": "outdoor right road poster.008",
+   "min": [
+    20245.291,
+    0.515,
+    -3311.056
+   ],
+   "max": [
+    20251.689,
+    4.515,
+    -3314.819
+   ],
+   "tris": 16,
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor right road poster.009",
+   "group": "outdoor right road poster.009",
+   "min": [
+    20360.377,
+    0.515,
+    -3096.676
+   ],
+   "max": [
+    20366.775,
+    4.515,
+    -3100.438
+   ],
+   "tris": 16,
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor right road poster.010",
+   "group": "outdoor right road poster.010",
+   "min": [
+    20475.555,
+    0.515,
+    -2884.782
+   ],
+   "max": [
+    20481.953,
+    4.515,
+    -2888.545
+   ],
+   "tris": 16,
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor right road poster.011",
+   "group": "outdoor right road poster.011",
+   "min": [
+    20590.602,
+    0.515,
+    -2660.771
+   ],
+   "max": [
+    20597.0,
+    4.515,
+    -2664.534
+   ],
+   "tris": 16,
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor right road poster.012",
+   "group": "outdoor right road poster.012",
+   "min": [
+    20705.691,
+    0.515,
+    -2438.548
+   ],
+   "max": [
+    20712.09,
+    4.515,
+    -2442.311
+   ],
+   "tris": 16,
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor right road poster.013",
+   "group": "outdoor right road poster.013",
+   "min": [
+    20820.859,
+    0.515,
+    -2216.083
+   ],
+   "max": [
+    20827.258,
+    4.515,
+    -2219.846
+   ],
+   "tris": 16,
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor right road poster.014",
+   "group": "outdoor right road poster.014",
+   "min": [
+    20935.953,
+    0.515,
+    -1994.837
+   ],
+   "max": [
+    20942.352,
+    4.515,
+    -1998.6
+   ],
+   "tris": 16,
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor right road poster.015",
+   "group": "outdoor right road poster.015",
+   "min": [
+    21051.121,
+    0.515,
+    -1778.035
+   ],
+   "max": [
+    21057.52,
+    4.515,
+    -1781.798
+   ],
+   "tris": 16,
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor right road poster.016",
+   "group": "outdoor right road poster.016",
+   "min": [
+    21166.098,
+    0.515,
+    -1615.536
+   ],
+   "max": [
+    21172.496,
+    4.515,
+    -1619.299
+   ],
+   "tris": 16,
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor right road poster.017",
+   "group": "outdoor right road poster.017",
+   "min": [
+    21278.408,
+    0.515,
+    -1505.509
+   ],
+   "max": [
+    21284.807,
+    4.515,
+    -1509.272
+   ],
+   "tris": 16,
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor right road poster.018",
+   "group": "outdoor right road poster.018",
+   "min": [
+    21391.613,
+    0.515,
+    -1421.23
+   ],
+   "max": [
+    21398.012,
+    4.515,
+    -1424.993
+   ],
+   "tris": 16,
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor right road poster.019",
+   "group": "outdoor right road poster.019",
+   "min": [
+    21606.701,
+    0.515,
+    -1283.305
+   ],
+   "max": [
+    21613.1,
+    4.515,
+    -1287.068
+   ],
+   "tris": 16,
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor right road poster.020",
+   "group": "outdoor right road poster.020",
+   "min": [
+    21506.959,
+    0.515,
+    -1348.785
+   ],
+   "max": [
+    21513.357,
+    4.515,
+    -1352.548
+   ],
+   "tris": 16,
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor right road poster.021",
+   "group": "outdoor right road poster.021",
+   "min": [
+    21676.316,
+    0.515,
+    -1232.69
+   ],
+   "max": [
+    21682.715,
+    7.515,
+    -1236.453
+   ],
+   "tris": 16,
+   "mats": [
+    "DefaultMaterial.005",
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[Color M07]"
+   ]
+  },
+  {
+   "name": "outdoor right road poster.022",
+   "group": "outdoor right road poster.022",
+   "min": [
+    21769.271,
+    0.4,
+    -1187.313
+   ],
+   "max": [
+    21780.461,
+    7.4,
+    -1193.743
+   ],
+   "tris": 25,
+   "mats": [
+    "DefaultMaterial.005",
+    "Panners",
+    "[0098_DodgerBlue]"
+   ]
+  },
+  {
+   "name": "outdoor right road poster.023",
+   "group": "outdoor right road poster.023",
+   "min": [
+    19371.621,
+    0.525,
+    -5065.304
+   ],
+   "max": [
+    19378.02,
+    4.525,
+    -5069.067
+   ],
+   "tris": 16,
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor right road poster.024",
+   "group": "outdoor right road poster.024",
+   "min": [
+    19480.625,
+    0.525,
+    -4857.082
+   ],
+   "max": [
+    19487.023,
+    4.525,
+    -4860.845
+   ],
+   "tris": 16,
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor right road poster.025",
+   "group": "outdoor right road poster.025",
+   "min": [
+    19595.74,
+    0.525,
+    -4638.093
+   ],
+   "max": [
+    19602.139,
+    4.525,
+    -4641.856
+   ],
+   "tris": 16,
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor right road poster.026",
+   "group": "outdoor right road poster.026",
+   "min": [
+    19710.855,
+    0.525,
+    -4419.709
+   ],
+   "max": [
+    19717.254,
+    4.525,
+    -4423.472
+   ],
+   "tris": 16,
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor right road poster.027",
+   "group": "outdoor right road poster.027",
+   "min": [
+    19825.971,
+    0.525,
+    -4200.985
+   ],
+   "max": [
+    19832.369,
+    4.525,
+    -4204.749
+   ],
+   "tris": 16,
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor right road poster.028",
+   "group": "outdoor right road poster.028",
+   "min": [
+    19941.086,
+    0.525,
+    -3981.39
+   ],
+   "max": [
+    19947.484,
+    4.525,
+    -3985.153
+   ],
+   "tris": 16,
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor right road poster.029",
+   "group": "outdoor right road poster.029",
+   "min": [
+    20056.201,
+    0.525,
+    -3773.445
+   ],
+   "max": [
+    20062.6,
+    4.525,
+    -3777.208
+   ],
+   "tris": 16,
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor right road poster.030",
+   "group": "outdoor right road poster.030",
+   "min": [
+    20171.316,
+    0.525,
+    -3562.268
+   ],
+   "max": [
+    20177.715,
+    4.525,
+    -3566.031
+   ],
+   "tris": 16,
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor right road poster.031",
+   "group": "outdoor right road poster.031",
+   "min": [
+    20286.43,
+    0.525,
+    -3333.978
+   ],
+   "max": [
+    20292.828,
+    4.525,
+    -3337.741
+   ],
+   "tris": 16,
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor right road poster.032",
+   "group": "outdoor right road poster.032",
+   "min": [
+    20401.545,
+    0.525,
+    -3119.514
+   ],
+   "max": [
+    20407.943,
+    4.525,
+    -3123.277
+   ],
+   "tris": 16,
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor right road poster.033",
+   "group": "outdoor right road poster.033",
+   "min": [
+    20516.66,
+    0.525,
+    -2907.743
+   ],
+   "max": [
+    20523.059,
+    4.525,
+    -2911.506
+   ],
+   "tris": 16,
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor right road poster.034",
+   "group": "outdoor right road poster.034",
+   "min": [
+    20631.775,
+    0.525,
+    -2683.698
+   ],
+   "max": [
+    20638.174,
+    4.525,
+    -2687.461
+   ],
+   "tris": 16,
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor right road poster.035",
+   "group": "outdoor right road poster.035",
+   "min": [
+    20746.891,
+    0.525,
+    -2461.338
+   ],
+   "max": [
+    20753.289,
+    4.525,
+    -2465.101
+   ],
+   "tris": 16,
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor right road poster.036",
+   "group": "outdoor right road poster.036",
+   "min": [
+    20862.006,
+    0.525,
+    -2239.009
+   ],
+   "max": [
+    20868.404,
+    4.525,
+    -2242.772
+   ],
+   "tris": 16,
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor right road poster.037",
+   "group": "outdoor right road poster.037",
+   "min": [
+    20977.121,
+    0.525,
+    -2017.725
+   ],
+   "max": [
+    20983.52,
+    4.525,
+    -2021.488
+   ],
+   "tris": 16,
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor right road poster.038",
+   "group": "outdoor right road poster.038",
+   "min": [
+    21092.236,
+    0.525,
+    -1801.02
+   ],
+   "max": [
+    21098.635,
+    4.525,
+    -1804.783
+   ],
+   "tris": 16,
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor right road poster.039",
+   "group": "outdoor right road poster.039",
+   "min": [
+    21207.352,
+    0.525,
+    -1639.633
+   ],
+   "max": [
+    21213.75,
+    4.525,
+    -1643.396
+   ],
+   "tris": 16,
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor right road poster.040",
+   "group": "outdoor right road poster.040",
+   "min": [
+    21322.467,
+    0.525,
+    -1529.873
+   ],
+   "max": [
+    21328.865,
+    4.525,
+    -1533.636
+   ],
+   "tris": 16,
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor right road poster.041",
+   "group": "outdoor right road poster.041",
+   "min": [
+    21437.582,
+    0.525,
+    -1446.793
+   ],
+   "max": [
+    21443.98,
+    4.525,
+    -1450.556
+   ],
+   "tris": 16,
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor right road poster.042",
+   "group": "outdoor right road poster.042",
+   "min": [
+    21552.695,
+    0.525,
+    -1374.181
+   ],
+   "max": [
+    21559.094,
+    4.525,
+    -1377.944
+   ],
+   "tris": 16,
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  }
+ ],
+ "signs": [
+  {
+   "name": "outdoor right road poster.043",
+   "group": "outdoor right road poster.043",
+   "label": "outdoor right road poster.043",
+   "centre": [
+    21723.686,
+    4.025,
+    -1259.164
+   ],
+   "size": [
+    6.4,
+    7.0,
+    3.76
+   ],
+   "normal": [
+    -0.475,
+    0.0,
+    -0.88
+   ],
+   "mats": [
+    "DefaultMaterial.005",
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[Color M07]"
+   ]
+  },
+  {
+   "name": "outdoor left road poster.048",
+   "group": "outdoor left road poster.048",
+   "label": "outdoor left road poster.048",
+   "centre": [
+    16064.807,
+    2.515,
+    -1452.135
+   ],
+   "size": [
+    6.4,
+    4.0,
+    3.76
+   ],
+   "normal": [
+    -0.88,
+    0.0,
+    0.475
+   ],
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor left road poster.001",
+   "group": "outdoor left road poster.001",
+   "label": "outdoor left road poster.001",
+   "centre": [
+    16094.344,
+    2.5,
+    -1519.651
+   ],
+   "size": [
+    6.4,
+    4.0,
+    3.76
+   ],
+   "normal": [
+    -0.88,
+    0.0,
+    0.475
+   ],
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor left road poster.002",
+   "group": "outdoor left road poster.002",
+   "label": "outdoor left road poster.002",
+   "centre": [
+    16154.873,
+    2.5,
+    -1665.351
+   ],
+   "size": [
+    6.4,
+    4.0,
+    3.76
+   ],
+   "normal": [
+    -0.88,
+    0.0,
+    0.475
+   ],
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor left road poster.003",
+   "group": "outdoor left road poster.003",
+   "label": "outdoor left road poster.003",
+   "centre": [
+    16216.295,
+    2.5,
+    -1811.051
+   ],
+   "size": [
+    6.4,
+    4.0,
+    3.76
+   ],
+   "normal": [
+    -0.88,
+    0.0,
+    0.475
+   ],
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor left road poster.004",
+   "group": "outdoor left road poster.004",
+   "label": "outdoor left road poster.004",
+   "centre": [
+    16277.85,
+    2.5,
+    -1956.751
+   ],
+   "size": [
+    6.4,
+    4.0,
+    3.76
+   ],
+   "normal": [
+    -0.88,
+    0.0,
+    0.475
+   ],
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor left road poster.005",
+   "group": "outdoor left road poster.005",
+   "label": "outdoor left road poster.005",
+   "centre": [
+    16340.139,
+    2.5,
+    -2102.451
+   ],
+   "size": [
+    6.4,
+    4.0,
+    3.76
+   ],
+   "normal": [
+    -0.88,
+    0.0,
+    0.475
+   ],
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor left road poster.006",
+   "group": "outdoor left road poster.006",
+   "label": "outdoor left road poster.006",
+   "centre": [
+    16643.703,
+    2.5,
+    -2830.952
+   ],
+   "size": [
+    6.4,
+    4.0,
+    3.76
+   ],
+   "normal": [
+    -0.88,
+    0.0,
+    0.475
+   ],
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor left road poster.007",
+   "group": "outdoor left road poster.007",
+   "label": "outdoor left road poster.007",
+   "centre": [
+    16871.801,
+    2.5,
+    -3268.052
+   ],
+   "size": [
+    6.4,
+    4.0,
+    3.76
+   ],
+   "normal": [
+    -0.88,
+    0.0,
+    0.475
+   ],
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor left road poster.008",
+   "group": "outdoor left road poster.008",
+   "label": "outdoor left road poster.008",
+   "centre": [
+    16401.613,
+    2.5,
+    -2248.151
+   ],
+   "size": [
+    6.4,
+    4.0,
+    3.76
+   ],
+   "normal": [
+    -0.88,
+    0.0,
+    0.475
+   ],
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor left road poster.009",
+   "group": "outdoor left road poster.009",
+   "label": "outdoor left road poster.009",
+   "centre": [
+    16521.258,
+    2.5,
+    -2539.552
+   ],
+   "size": [
+    6.4,
+    4.0,
+    3.76
+   ],
+   "normal": [
+    -0.88,
+    0.0,
+    0.475
+   ],
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor left road poster.010",
+   "group": "outdoor left road poster.010",
+   "label": "outdoor left road poster.010",
+   "centre": [
+    16960.016,
+    2.5,
+    -3413.752
+   ],
+   "size": [
+    6.4,
+    4.0,
+    3.76
+   ],
+   "normal": [
+    -0.88,
+    0.0,
+    0.475
+   ],
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor left road poster.011",
+   "group": "outdoor left road poster.011",
+   "label": "outdoor left road poster.011",
+   "centre": [
+    17169.844,
+    2.5,
+    -3705.152
+   ],
+   "size": [
+    6.4,
+    4.0,
+    3.76
+   ],
+   "normal": [
+    -0.88,
+    0.0,
+    0.475
+   ],
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor left road poster.012",
+   "group": "outdoor left road poster.012",
+   "label": "outdoor left road poster.012",
+   "centre": [
+    16461.684,
+    2.5,
+    -2393.852
+   ],
+   "size": [
+    6.4,
+    4.0,
+    3.76
+   ],
+   "normal": [
+    -0.88,
+    0.0,
+    0.475
+   ],
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor left road poster.013",
+   "group": "outdoor left road poster.013",
+   "label": "outdoor left road poster.013",
+   "centre": [
+    16581.422,
+    2.5,
+    -2685.252
+   ],
+   "size": [
+    6.4,
+    4.0,
+    3.76
+   ],
+   "normal": [
+    -0.88,
+    0.0,
+    0.475
+   ],
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor left road poster.014",
+   "group": "outdoor left road poster.014",
+   "label": "outdoor left road poster.014",
+   "centre": [
+    17060.133,
+    2.5,
+    -3559.452
+   ],
+   "size": [
+    6.4,
+    4.0,
+    3.76
+   ],
+   "normal": [
+    -0.88,
+    0.0,
+    0.475
+   ],
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor left road poster.015",
+   "group": "outdoor left road poster.015",
+   "label": "outdoor left road poster.015",
+   "centre": [
+    16711.695,
+    2.5,
+    -2976.652
+   ],
+   "size": [
+    6.4,
+    4.0,
+    3.76
+   ],
+   "normal": [
+    -0.88,
+    0.0,
+    0.475
+   ],
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor left road poster.016",
+   "group": "outdoor left road poster.016",
+   "label": "outdoor left road poster.016",
+   "centre": [
+    16788.672,
+    2.5,
+    -3122.352
+   ],
+   "size": [
+    6.4,
+    4.0,
+    3.76
+   ],
+   "normal": [
+    -0.88,
+    0.0,
+    0.475
+   ],
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor left road poster.017",
+   "group": "outdoor left road poster.017",
+   "label": "outdoor left road poster.017",
+   "centre": [
+    17293.523,
+    2.5,
+    -3850.852
+   ],
+   "size": [
+    6.4,
+    4.0,
+    3.76
+   ],
+   "normal": [
+    -0.88,
+    0.0,
+    0.475
+   ],
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor left road poster.018",
+   "group": "outdoor left road poster.018",
+   "label": "outdoor left road poster.018",
+   "centre": [
+    17583.691,
+    2.5,
+    -4142.252
+   ],
+   "size": [
+    6.4,
+    4.0,
+    3.76
+   ],
+   "normal": [
+    -0.88,
+    0.0,
+    0.475
+   ],
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor left road poster.019",
+   "group": "outdoor left road poster.019",
+   "label": "outdoor left road poster.019",
+   "centre": [
+    17843.891,
+    2.5,
+    -4433.652
+   ],
+   "size": [
+    6.4,
+    4.0,
+    3.76
+   ],
+   "normal": [
+    -0.88,
+    0.0,
+    0.475
+   ],
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor left road poster.020",
+   "group": "outdoor left road poster.020",
+   "label": "outdoor left road poster.020",
+   "centre": [
+    17434.559,
+    2.5,
+    -3996.552
+   ],
+   "size": [
+    6.4,
+    4.0,
+    3.76
+   ],
+   "normal": [
+    -0.88,
+    0.0,
+    0.475
+   ],
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor left road poster.021",
+   "group": "outdoor left road poster.021",
+   "label": "outdoor left road poster.021",
+   "centre": [
+    17723.566,
+    2.5,
+    -4287.953
+   ],
+   "size": [
+    6.4,
+    4.0,
+    3.76
+   ],
+   "normal": [
+    -0.88,
+    0.0,
+    0.475
+   ],
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor left road poster.022",
+   "group": "outdoor left road poster.022",
+   "label": "outdoor left road poster.022",
+   "centre": [
+    17947.938,
+    2.5,
+    -4579.353
+   ],
+   "size": [
+    6.4,
+    4.0,
+    3.76
+   ],
+   "normal": [
+    -0.88,
+    0.0,
+    0.475
+   ],
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor left road poster.023",
+   "group": "outdoor left road poster.023",
+   "label": "outdoor left road poster.023",
+   "centre": [
+    16091.105,
+    4.03,
+    -1343.102
+   ],
+   "size": [
+    6.63,
+    7.0,
+    3.22
+   ],
+   "normal": [
+    0.395,
+    0.0,
+    -0.919
+   ],
+   "mats": [
+    "DefaultMaterial.005",
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[Color M07]"
+   ]
+  },
+  {
+   "name": "outdoor left road poster.024",
+   "group": "outdoor left road poster.024",
+   "label": "outdoor left road poster.024",
+   "centre": [
+    16052.836,
+    3.9,
+    -1304.123
+   ],
+   "size": [
+    10.01,
+    7.0,
+    7.64
+   ],
+   "normal": [
+    -0.885,
+    0.0,
+    0.466
+   ],
+   "mats": [
+    "DefaultMaterial.005",
+    "Panners",
+    "[0098_DodgerBlue]"
+   ]
+  },
+  {
+   "name": "outdoor left road poster.025",
+   "group": "outdoor left road poster.025",
+   "label": "outdoor left road poster.025",
+   "centre": [
+    17980.344,
+    2.515,
+    -4508.282
+   ],
+   "size": [
+    6.4,
+    4.0,
+    3.76
+   ],
+   "normal": [
+    0.88,
+    0.0,
+    -0.475
+   ],
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor left road poster.026",
+   "group": "outdoor left road poster.026",
+   "label": "outdoor left road poster.026",
+   "centre": [
+    17872.906,
+    2.515,
+    -4362.583
+   ],
+   "size": [
+    6.4,
+    4.0,
+    3.76
+   ],
+   "normal": [
+    0.88,
+    0.0,
+    -0.475
+   ],
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor left road poster.027",
+   "group": "outdoor left road poster.027",
+   "label": "outdoor left road poster.027",
+   "centre": [
+    17750.465,
+    2.515,
+    -4216.882
+   ],
+   "size": [
+    6.4,
+    4.0,
+    3.76
+   ],
+   "normal": [
+    0.88,
+    0.0,
+    -0.475
+   ],
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor left road poster.028",
+   "group": "outdoor left road poster.028",
+   "label": "outdoor left road poster.028",
+   "centre": [
+    17606.668,
+    2.515,
+    -4071.182
+   ],
+   "size": [
+    6.4,
+    4.0,
+    3.76
+   ],
+   "normal": [
+    0.88,
+    0.0,
+    -0.475
+   ],
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor left road poster.029",
+   "group": "outdoor left road poster.029",
+   "label": "outdoor left road poster.029",
+   "centre": [
+    17458.031,
+    2.515,
+    -3925.482
+   ],
+   "size": [
+    6.4,
+    4.0,
+    3.76
+   ],
+   "normal": [
+    0.88,
+    0.0,
+    -0.475
+   ],
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor left road poster.030",
+   "group": "outdoor left road poster.030",
+   "label": "outdoor left road poster.030",
+   "centre": [
+    16912.715,
+    2.515,
+    -3196.981
+   ],
+   "size": [
+    6.4,
+    4.0,
+    3.76
+   ],
+   "normal": [
+    0.88,
+    0.0,
+    -0.475
+   ],
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor left road poster.031",
+   "group": "outdoor left road poster.031",
+   "label": "outdoor left road poster.031",
+   "centre": [
+    16685.996,
+    2.515,
+    -2759.881
+   ],
+   "size": [
+    6.4,
+    4.0,
+    3.76
+   ],
+   "normal": [
+    0.88,
+    0.0,
+    -0.475
+   ],
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor left road poster.032",
+   "group": "outdoor left road poster.032",
+   "label": "outdoor left road poster.032",
+   "centre": [
+    17320.031,
+    2.515,
+    -3779.782
+   ],
+   "size": [
+    6.4,
+    4.0,
+    3.76
+   ],
+   "normal": [
+    0.88,
+    0.0,
+    -0.475
+   ],
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor left road poster.033",
+   "group": "outdoor left road poster.033",
+   "label": "outdoor left road poster.033",
+   "centre": [
+    17094.156,
+    2.515,
+    -3488.382
+   ],
+   "size": [
+    6.4,
+    4.0,
+    3.76
+   ],
+   "normal": [
+    0.88,
+    0.0,
+    -0.475
+   ],
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor left road poster.034",
+   "group": "outdoor left road poster.034",
+   "label": "outdoor left road poster.034",
+   "centre": [
+    16621.586,
+    2.515,
+    -2614.181
+   ],
+   "size": [
+    6.4,
+    4.0,
+    3.76
+   ],
+   "normal": [
+    0.88,
+    0.0,
+    -0.475
+   ],
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor left road poster.035",
+   "group": "outdoor left road poster.035",
+   "label": "outdoor left road poster.035",
+   "centre": [
+    16504.27,
+    2.515,
+    -2322.781
+   ],
+   "size": [
+    6.4,
+    4.0,
+    3.76
+   ],
+   "normal": [
+    0.88,
+    0.0,
+    -0.475
+   ],
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor left road poster.036",
+   "group": "outdoor left road poster.036",
+   "label": "outdoor left road poster.036",
+   "centre": [
+    17198.059,
+    2.515,
+    -3634.082
+   ],
+   "size": [
+    6.4,
+    4.0,
+    3.76
+   ],
+   "normal": [
+    0.88,
+    0.0,
+    -0.475
+   ],
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor left road poster.037",
+   "group": "outdoor left road poster.037",
+   "label": "outdoor left road poster.037",
+   "centre": [
+    17000.18,
+    2.515,
+    -3342.682
+   ],
+   "size": [
+    6.4,
+    4.0,
+    3.76
+   ],
+   "normal": [
+    0.88,
+    0.0,
+    -0.475
+   ],
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor left road poster.038",
+   "group": "outdoor left road poster.038",
+   "label": "outdoor left road poster.038",
+   "centre": [
+    16561.922,
+    2.515,
+    -2468.481
+   ],
+   "size": [
+    6.4,
+    4.0,
+    3.76
+   ],
+   "normal": [
+    0.88,
+    0.0,
+    -0.475
+   ],
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor left road poster.039",
+   "group": "outdoor left road poster.039",
+   "label": "outdoor left road poster.039",
+   "centre": [
+    16831.398,
+    2.515,
+    -3051.281
+   ],
+   "size": [
+    6.4,
+    4.0,
+    3.76
+   ],
+   "normal": [
+    0.88,
+    0.0,
+    -0.475
+   ],
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor left road poster.040",
+   "group": "outdoor left road poster.040",
+   "label": "outdoor left road poster.040",
+   "centre": [
+    16755.598,
+    2.515,
+    -2905.582
+   ],
+   "size": [
+    6.4,
+    4.0,
+    3.76
+   ],
+   "normal": [
+    0.88,
+    0.0,
+    -0.475
+   ],
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor left road poster.041",
+   "group": "outdoor left road poster.041",
+   "label": "outdoor left road poster.041",
+   "centre": [
+    16443.453,
+    2.515,
+    -2177.081
+   ],
+   "size": [
+    6.4,
+    4.0,
+    3.76
+   ],
+   "normal": [
+    0.88,
+    0.0,
+    -0.475
+   ],
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor left road poster.042",
+   "group": "outdoor left road poster.042",
+   "label": "outdoor left road poster.042",
+   "centre": [
+    16318.373,
+    2.515,
+    -1885.681
+   ],
+   "size": [
+    6.4,
+    4.0,
+    3.76
+   ],
+   "normal": [
+    0.88,
+    0.0,
+    -0.475
+   ],
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor left road poster.043",
+   "group": "outdoor left road poster.043",
+   "label": "outdoor left road poster.043",
+   "centre": [
+    16197.162,
+    2.515,
+    -1594.281
+   ],
+   "size": [
+    6.4,
+    4.0,
+    3.76
+   ],
+   "normal": [
+    0.88,
+    0.0,
+    -0.475
+   ],
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor left road poster.044",
+   "group": "outdoor left road poster.044",
+   "label": "outdoor left road poster.044",
+   "centre": [
+    16380.75,
+    2.515,
+    -2031.381
+   ],
+   "size": [
+    6.4,
+    4.0,
+    3.76
+   ],
+   "normal": [
+    0.88,
+    0.0,
+    -0.475
+   ],
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor left road poster.045",
+   "group": "outdoor left road poster.045",
+   "label": "outdoor left road poster.045",
+   "centre": [
+    16256.762,
+    2.515,
+    -1739.981
+   ],
+   "size": [
+    6.4,
+    4.0,
+    3.76
+   ],
+   "normal": [
+    0.88,
+    0.0,
+    -0.475
+   ],
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor left road poster.046",
+   "group": "outdoor left road poster.046",
+   "label": "outdoor left road poster.046",
+   "centre": [
+    16135.336,
+    2.515,
+    -1448.581
+   ],
+   "size": [
+    6.4,
+    4.0,
+    3.76
+   ],
+   "normal": [
+    0.88,
+    0.0,
+    -0.475
+   ],
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor left road poster.047",
+   "group": "outdoor left road poster.047",
+   "label": "outdoor left road poster.047",
+   "centre": [
+    16036.32,
+    4.03,
+    -1364.229
+   ],
+   "size": [
+    6.63,
+    7.0,
+    3.22
+   ],
+   "normal": [
+    -0.395,
+    0.0,
+    0.919
+   ],
+   "mats": [
+    "DefaultMaterial.005",
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[Color M07]"
+   ]
+  },
+  {
+   "name": "outdoor right road poster.001",
+   "group": "outdoor right road poster.001",
+   "label": "outdoor right road poster.001",
+   "centre": [
+    19443.553,
+    2.596,
+    -4834.372
+   ],
+   "size": [
+    6.4,
+    4.0,
+    3.76
+   ],
+   "normal": [
+    0.475,
+    0.0,
+    0.88
+   ],
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor right road poster.002",
+   "group": "outdoor right road poster.002",
+   "label": "outdoor right road poster.002",
+   "centre": [
+    19557.771,
+    2.515,
+    -4617.111
+   ],
+   "size": [
+    6.4,
+    4.0,
+    3.76
+   ],
+   "normal": [
+    0.475,
+    0.0,
+    0.88
+   ],
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor right road poster.003",
+   "group": "outdoor right road poster.003",
+   "label": "outdoor right road poster.003",
+   "centre": [
+    19672.9,
+    2.515,
+    -4398.701
+   ],
+   "size": [
+    6.4,
+    4.0,
+    3.76
+   ],
+   "normal": [
+    0.475,
+    0.0,
+    0.88
+   ],
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor right road poster.004",
+   "group": "outdoor right road poster.004",
+   "label": "outdoor right road poster.004",
+   "centre": [
+    19788.006,
+    2.515,
+    -4179.995
+   ],
+   "size": [
+    6.4,
+    4.0,
+    3.76
+   ],
+   "normal": [
+    0.475,
+    0.0,
+    0.88
+   ],
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor right road poster.005",
+   "group": "outdoor right road poster.005",
+   "label": "outdoor right road poster.005",
+   "centre": [
+    19903.076,
+    2.515,
+    -3960.48
+   ],
+   "size": [
+    6.4,
+    4.0,
+    3.76
+   ],
+   "normal": [
+    0.475,
+    0.0,
+    0.88
+   ],
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor right road poster.006",
+   "group": "outdoor right road poster.006",
+   "label": "outdoor right road poster.006",
+   "centre": [
+    20018.205,
+    2.515,
+    -3752.526
+   ],
+   "size": [
+    6.4,
+    4.0,
+    3.76
+   ],
+   "normal": [
+    0.475,
+    0.0,
+    0.88
+   ],
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor right road poster.007",
+   "group": "outdoor right road poster.007",
+   "label": "outdoor right road poster.007",
+   "centre": [
+    20133.322,
+    2.515,
+    -3541.283
+   ],
+   "size": [
+    6.4,
+    4.0,
+    3.76
+   ],
+   "normal": [
+    0.475,
+    0.0,
+    0.88
+   ],
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor right road poster.008",
+   "group": "outdoor right road poster.008",
+   "label": "outdoor right road poster.008",
+   "centre": [
+    20248.49,
+    2.515,
+    -3312.937
+   ],
+   "size": [
+    6.4,
+    4.0,
+    3.76
+   ],
+   "normal": [
+    0.475,
+    0.0,
+    0.88
+   ],
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor right road poster.009",
+   "group": "outdoor right road poster.009",
+   "label": "outdoor right road poster.009",
+   "centre": [
+    20363.576,
+    2.515,
+    -3098.557
+   ],
+   "size": [
+    6.4,
+    4.0,
+    3.76
+   ],
+   "normal": [
+    0.475,
+    0.0,
+    0.88
+   ],
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor right road poster.010",
+   "group": "outdoor right road poster.010",
+   "label": "outdoor right road poster.010",
+   "centre": [
+    20478.754,
+    2.515,
+    -2886.664
+   ],
+   "size": [
+    6.4,
+    4.0,
+    3.76
+   ],
+   "normal": [
+    0.475,
+    0.0,
+    0.88
+   ],
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor right road poster.011",
+   "group": "outdoor right road poster.011",
+   "label": "outdoor right road poster.011",
+   "centre": [
+    20593.801,
+    2.515,
+    -2662.652
+   ],
+   "size": [
+    6.4,
+    4.0,
+    3.76
+   ],
+   "normal": [
+    0.475,
+    0.0,
+    0.88
+   ],
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor right road poster.012",
+   "group": "outdoor right road poster.012",
+   "label": "outdoor right road poster.012",
+   "centre": [
+    20708.891,
+    2.515,
+    -2440.43
+   ],
+   "size": [
+    6.4,
+    4.0,
+    3.76
+   ],
+   "normal": [
+    0.475,
+    0.0,
+    0.88
+   ],
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor right road poster.013",
+   "group": "outdoor right road poster.013",
+   "label": "outdoor right road poster.013",
+   "centre": [
+    20824.059,
+    2.515,
+    -2217.964
+   ],
+   "size": [
+    6.4,
+    4.0,
+    3.76
+   ],
+   "normal": [
+    0.475,
+    0.0,
+    0.88
+   ],
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor right road poster.014",
+   "group": "outdoor right road poster.014",
+   "label": "outdoor right road poster.014",
+   "centre": [
+    20939.152,
+    2.515,
+    -1996.719
+   ],
+   "size": [
+    6.4,
+    4.0,
+    3.76
+   ],
+   "normal": [
+    0.475,
+    0.0,
+    0.88
+   ],
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor right road poster.015",
+   "group": "outdoor right road poster.015",
+   "label": "outdoor right road poster.015",
+   "centre": [
+    21054.32,
+    2.515,
+    -1779.917
+   ],
+   "size": [
+    6.4,
+    4.0,
+    3.76
+   ],
+   "normal": [
+    0.475,
+    0.0,
+    0.88
+   ],
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor right road poster.016",
+   "group": "outdoor right road poster.016",
+   "label": "outdoor right road poster.016",
+   "centre": [
+    21169.297,
+    2.515,
+    -1617.418
+   ],
+   "size": [
+    6.4,
+    4.0,
+    3.76
+   ],
+   "normal": [
+    0.475,
+    0.0,
+    0.88
+   ],
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor right road poster.017",
+   "group": "outdoor right road poster.017",
+   "label": "outdoor right road poster.017",
+   "centre": [
+    21281.607,
+    2.515,
+    -1507.391
+   ],
+   "size": [
+    6.4,
+    4.0,
+    3.76
+   ],
+   "normal": [
+    0.475,
+    0.0,
+    0.88
+   ],
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor right road poster.018",
+   "group": "outdoor right road poster.018",
+   "label": "outdoor right road poster.018",
+   "centre": [
+    21394.812,
+    2.515,
+    -1423.112
+   ],
+   "size": [
+    6.4,
+    4.0,
+    3.76
+   ],
+   "normal": [
+    0.475,
+    0.0,
+    0.88
+   ],
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor right road poster.019",
+   "group": "outdoor right road poster.019",
+   "label": "outdoor right road poster.019",
+   "centre": [
+    21609.9,
+    2.515,
+    -1285.187
+   ],
+   "size": [
+    6.4,
+    4.0,
+    3.76
+   ],
+   "normal": [
+    0.475,
+    0.0,
+    0.88
+   ],
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor right road poster.020",
+   "group": "outdoor right road poster.020",
+   "label": "outdoor right road poster.020",
+   "centre": [
+    21510.158,
+    2.515,
+    -1350.666
+   ],
+   "size": [
+    6.4,
+    4.0,
+    3.76
+   ],
+   "normal": [
+    0.475,
+    0.0,
+    0.88
+   ],
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor right road poster.021",
+   "group": "outdoor right road poster.021",
+   "label": "outdoor right road poster.021",
+   "centre": [
+    21679.516,
+    4.015,
+    -1234.572
+   ],
+   "size": [
+    6.4,
+    7.0,
+    3.76
+   ],
+   "normal": [
+    0.475,
+    0.0,
+    0.88
+   ],
+   "mats": [
+    "DefaultMaterial.005",
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[Color M07]"
+   ]
+  },
+  {
+   "name": "outdoor right road poster.022",
+   "group": "outdoor right road poster.022",
+   "label": "outdoor right road poster.022",
+   "centre": [
+    21774.867,
+    3.9,
+    -1190.528
+   ],
+   "size": [
+    11.19,
+    7.0,
+    6.43
+   ],
+   "normal": [
+    0.148,
+    0.0,
+    0.989
+   ],
+   "mats": [
+    "DefaultMaterial.005",
+    "Panners",
+    "[0098_DodgerBlue]"
+   ]
+  },
+  {
+   "name": "outdoor right road poster.023",
+   "group": "outdoor right road poster.023",
+   "label": "outdoor right road poster.023",
+   "centre": [
+    19374.82,
+    2.525,
+    -5067.186
+   ],
+   "size": [
+    6.4,
+    4.0,
+    3.76
+   ],
+   "normal": [
+    -0.475,
+    0.0,
+    -0.88
+   ],
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor right road poster.024",
+   "group": "outdoor right road poster.024",
+   "label": "outdoor right road poster.024",
+   "centre": [
+    19483.824,
+    2.525,
+    -4858.964
+   ],
+   "size": [
+    6.4,
+    4.0,
+    3.76
+   ],
+   "normal": [
+    -0.475,
+    0.0,
+    -0.88
+   ],
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor right road poster.025",
+   "group": "outdoor right road poster.025",
+   "label": "outdoor right road poster.025",
+   "centre": [
+    19598.939,
+    2.525,
+    -4639.975
+   ],
+   "size": [
+    6.4,
+    4.0,
+    3.76
+   ],
+   "normal": [
+    -0.475,
+    0.0,
+    -0.88
+   ],
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor right road poster.026",
+   "group": "outdoor right road poster.026",
+   "label": "outdoor right road poster.026",
+   "centre": [
+    19714.055,
+    2.525,
+    -4421.591
+   ],
+   "size": [
+    6.4,
+    4.0,
+    3.76
+   ],
+   "normal": [
+    -0.475,
+    0.0,
+    -0.88
+   ],
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor right road poster.027",
+   "group": "outdoor right road poster.027",
+   "label": "outdoor right road poster.027",
+   "centre": [
+    19829.17,
+    2.525,
+    -4202.867
+   ],
+   "size": [
+    6.4,
+    4.0,
+    3.76
+   ],
+   "normal": [
+    -0.475,
+    0.0,
+    -0.88
+   ],
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor right road poster.028",
+   "group": "outdoor right road poster.028",
+   "label": "outdoor right road poster.028",
+   "centre": [
+    19944.285,
+    2.525,
+    -3983.272
+   ],
+   "size": [
+    6.4,
+    4.0,
+    3.76
+   ],
+   "normal": [
+    -0.475,
+    0.0,
+    -0.88
+   ],
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor right road poster.029",
+   "group": "outdoor right road poster.029",
+   "label": "outdoor right road poster.029",
+   "centre": [
+    20059.4,
+    2.525,
+    -3775.327
+   ],
+   "size": [
+    6.4,
+    4.0,
+    3.76
+   ],
+   "normal": [
+    -0.475,
+    0.0,
+    -0.88
+   ],
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor right road poster.030",
+   "group": "outdoor right road poster.030",
+   "label": "outdoor right road poster.030",
+   "centre": [
+    20174.516,
+    2.525,
+    -3564.15
+   ],
+   "size": [
+    6.4,
+    4.0,
+    3.76
+   ],
+   "normal": [
+    -0.475,
+    0.0,
+    -0.88
+   ],
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor right road poster.031",
+   "group": "outdoor right road poster.031",
+   "label": "outdoor right road poster.031",
+   "centre": [
+    20289.629,
+    2.525,
+    -3335.86
+   ],
+   "size": [
+    6.4,
+    4.0,
+    3.76
+   ],
+   "normal": [
+    -0.475,
+    0.0,
+    -0.88
+   ],
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor right road poster.032",
+   "group": "outdoor right road poster.032",
+   "label": "outdoor right road poster.032",
+   "centre": [
+    20404.744,
+    2.525,
+    -3121.396
+   ],
+   "size": [
+    6.4,
+    4.0,
+    3.76
+   ],
+   "normal": [
+    -0.475,
+    0.0,
+    -0.88
+   ],
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor right road poster.033",
+   "group": "outdoor right road poster.033",
+   "label": "outdoor right road poster.033",
+   "centre": [
+    20519.859,
+    2.525,
+    -2909.625
+   ],
+   "size": [
+    6.4,
+    4.0,
+    3.76
+   ],
+   "normal": [
+    -0.475,
+    0.0,
+    -0.88
+   ],
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor right road poster.034",
+   "group": "outdoor right road poster.034",
+   "label": "outdoor right road poster.034",
+   "centre": [
+    20634.975,
+    2.525,
+    -2685.58
+   ],
+   "size": [
+    6.4,
+    4.0,
+    3.76
+   ],
+   "normal": [
+    -0.475,
+    0.0,
+    -0.88
+   ],
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor right road poster.035",
+   "group": "outdoor right road poster.035",
+   "label": "outdoor right road poster.035",
+   "centre": [
+    20750.09,
+    2.525,
+    -2463.22
+   ],
+   "size": [
+    6.4,
+    4.0,
+    3.76
+   ],
+   "normal": [
+    -0.475,
+    0.0,
+    -0.88
+   ],
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor right road poster.036",
+   "group": "outdoor right road poster.036",
+   "label": "outdoor right road poster.036",
+   "centre": [
+    20865.205,
+    2.525,
+    -2240.891
+   ],
+   "size": [
+    6.4,
+    4.0,
+    3.76
+   ],
+   "normal": [
+    -0.475,
+    0.0,
+    -0.88
+   ],
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor right road poster.037",
+   "group": "outdoor right road poster.037",
+   "label": "outdoor right road poster.037",
+   "centre": [
+    20980.32,
+    2.525,
+    -2019.607
+   ],
+   "size": [
+    6.4,
+    4.0,
+    3.76
+   ],
+   "normal": [
+    -0.475,
+    0.0,
+    -0.88
+   ],
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor right road poster.038",
+   "group": "outdoor right road poster.038",
+   "label": "outdoor right road poster.038",
+   "centre": [
+    21095.436,
+    2.525,
+    -1802.901
+   ],
+   "size": [
+    6.4,
+    4.0,
+    3.76
+   ],
+   "normal": [
+    -0.475,
+    0.0,
+    -0.88
+   ],
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor right road poster.039",
+   "group": "outdoor right road poster.039",
+   "label": "outdoor right road poster.039",
+   "centre": [
+    21210.551,
+    2.525,
+    -1641.515
+   ],
+   "size": [
+    6.4,
+    4.0,
+    3.76
+   ],
+   "normal": [
+    -0.475,
+    0.0,
+    -0.88
+   ],
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor right road poster.040",
+   "group": "outdoor right road poster.040",
+   "label": "outdoor right road poster.040",
+   "centre": [
+    21325.666,
+    2.525,
+    -1531.754
+   ],
+   "size": [
+    6.4,
+    4.0,
+    3.76
+   ],
+   "normal": [
+    -0.475,
+    0.0,
+    -0.88
+   ],
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor right road poster.041",
+   "group": "outdoor right road poster.041",
+   "label": "outdoor right road poster.041",
+   "centre": [
+    21440.781,
+    2.525,
+    -1448.674
+   ],
+   "size": [
+    6.4,
+    4.0,
+    3.76
+   ],
+   "normal": [
+    -0.475,
+    0.0,
+    -0.88
+   ],
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  },
+  {
+   "name": "outdoor right road poster.042",
+   "group": "outdoor right road poster.042",
+   "label": "outdoor right road poster.042",
+   "centre": [
+    21555.895,
+    2.525,
+    -1376.063
+   ],
+   "size": [
+    6.4,
+    4.0,
+    3.76
+   ],
+   "normal": [
+    -0.475,
+    0.0,
+    -0.88
+   ],
+   "mats": [
+    "Panners",
+    "[0098_DodgerBlue]",
+    "[0135_DarkGray]"
+   ]
+  }
+ ]
+}

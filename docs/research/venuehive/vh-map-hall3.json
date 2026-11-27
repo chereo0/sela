@@ -1,0 +1,6191 @@
+{
+ "objects": [
+  {
+   "name": "C-Component#528.1004",
+   "group": "C-Component#528.1004",
+   "min": [
+    18685.117,
+    1.015,
+    -5612.573
+   ],
+   "max": [
+    18685.129,
+    1.08,
+    -5612.599
+   ],
+   "tris": 12,
+   "mats": [
+    "Aluminium (646XJY).001"
+   ]
+  },
+  {
+   "name": "C-Component#528.1005",
+   "group": "C-Component#528.1005",
+   "min": [
+    18685.076,
+    1.015,
+    -5612.588
+   ],
+   "max": [
+    18685.088,
+    1.08,
+    -5612.613
+   ],
+   "tris": 12,
+   "mats": [
+    "Aluminium (646XJY).001"
+   ]
+  },
+  {
+   "name": "C-Component#528.1006",
+   "group": "C-Component#528.1006",
+   "min": [
+    18685.078,
+    1.015,
+    -5612.475
+   ],
+   "max": [
+    18685.092,
+    1.08,
+    -5612.5
+   ],
+   "tris": 12,
+   "mats": [
+    "Aluminium (646XJY).001"
+   ]
+  },
+  {
+   "name": "C-Component#528.1007",
+   "group": "C-Component#528.1007",
+   "min": [
+    18685.037,
+    1.015,
+    -5612.489
+   ],
+   "max": [
+    18685.051,
+    1.08,
+    -5612.515
+   ],
+   "tris": 12,
+   "mats": [
+    "Aluminium (646XJY).001"
+   ]
+  },
+  {
+   "name": "C-Component#528.1008",
+   "group": "C-Component#528.1008",
+   "min": [
+    18684.975,
+    1.015,
+    -5612.188
+   ],
+   "max": [
+    18684.986,
+    1.08,
+    -5612.214
+   ],
+   "tris": 12,
+   "mats": [
+    "Aluminium (646XJY).001"
+   ]
+  },
+  {
+   "name": "C-Component#528.1009",
+   "group": "C-Component#528.1009",
+   "min": [
+    18684.934,
+    1.015,
+    -5612.203
+   ],
+   "max": [
+    18684.945,
+    1.08,
+    -5612.229
+   ],
+   "tris": 12,
+   "mats": [
+    "Aluminium (646XJY).001"
+   ]
+  },
+  {
+   "name": "C-Component#528.1010",
+   "group": "C-Component#528.1010",
+   "min": [
+    18684.936,
+    1.015,
+    -5612.09
+   ],
+   "max": [
+    18684.949,
+    1.08,
+    -5612.115
+   ],
+   "tris": 12,
+   "mats": [
+    "Aluminium (646XJY).001"
+   ]
+  },
+  {
+   "name": "C-Component#528.1011",
+   "group": "C-Component#528.1011",
+   "min": [
+    18684.895,
+    1.015,
+    -5612.104
+   ],
+   "max": [
+    18684.908,
+    1.08,
+    -5612.13
+   ],
+   "tris": 12,
+   "mats": [
+    "Aluminium (646XJY).001"
+   ]
+  },
+  {
+   "name": "C-Component#530.502",
+   "group": "C-Component#530.502",
+   "min": [
+    18685.045,
+    0.87,
+    -5612.472
+   ],
+   "max": [
+    18685.195,
+    1.055,
+    -5612.535
+   ],
+   "tris": 640,
+   "mats": [
+    "Aluminium (646XJY).001"
+   ]
+  },
+  {
+   "name": "C-Component#530.503",
+   "group": "C-Component#530.503",
+   "min": [
+    18685.062,
+    0.87,
+    -5612.519
+   ],
+   "max": [
+    18685.213,
+    1.055,
+    -5612.582
+   ],
+   "tris": 640,
+   "mats": [
+    "Aluminium (646XJY).001"
+   ]
+  },
+  {
+   "name": "C-Component#530.504",
+   "group": "C-Component#530.504",
+   "min": [
+    18684.902,
+    0.87,
+    -5612.087
+   ],
+   "max": [
+    18685.053,
+    1.055,
+    -5612.15
+   ],
+   "tris": 640,
+   "mats": [
+    "Aluminium (646XJY).001"
+   ]
+  },
+  {
+   "name": "C-Component#530.505",
+   "group": "C-Component#530.505",
+   "min": [
+    18684.92,
+    0.87,
+    -5612.134
+   ],
+   "max": [
+    18685.07,
+    1.055,
+    -5612.197
+   ],
+   "tris": 640,
+   "mats": [
+    "Aluminium (646XJY).001"
+   ]
+  },
+  {
+   "name": "C-Component#534.182",
+   "group": "C-Component#534.182",
+   "min": [
+    18685.051,
+    0.87,
+    -5612.48
+   ],
+   "max": [
+    18685.209,
+    1.055,
+    -5612.571
+   ],
+   "tris": 28,
+   "mats": [
+    "Aluminium (646XJY).001"
+   ]
+  },
+  {
+   "name": "C-Component#534.183",
+   "group": "C-Component#534.183",
+   "min": [
+    18684.908,
+    0.87,
+    -5612.096
+   ],
+   "max": [
+    18685.066,
+    1.055,
+    -5612.187
+   ],
+   "tris": 28,
+   "mats": [
+    "Aluminium (646XJY).001"
+   ]
+  },
+  {
+   "name": "C-Component#538.620",
+   "group": "C-Component#538.620",
+   "min": [
+    18684.98,
+    0.57,
+    -5612.917
+   ],
+   "max": [
+    18685.045,
+    0.871,
+    -5612.982
+   ],
+   "tris": 12,
+   "mats": [
+    "Aluminium (UZWZN2)"
+   ]
+  },
+  {
+   "name": "C-Component#538.621",
+   "group": "C-Component#538.621",
+   "min": [
+    18684.588,
+    0.57,
+    -5611.866
+   ],
+   "max": [
+    18684.652,
+    0.871,
+    -5611.931
+   ],
+   "tris": 12,
+   "mats": [
+    "Aluminium (UZWZN2)"
+   ]
+  },
+  {
+   "name": "C-Component#538.622",
+   "group": "C-Component#538.622",
+   "min": [
+    18685.217,
+    0.57,
+    -5611.631
+   ],
+   "max": [
+    18685.281,
+    0.871,
+    -5611.696
+   ],
+   "tris": 12,
+   "mats": [
+    "Aluminium (UZWZN2)"
+   ]
+  },
+  {
+   "name": "C-Component#538.623",
+   "group": "C-Component#538.623",
+   "min": [
+    18685.609,
+    0.57,
+    -5612.683
+   ],
+   "max": [
+    18685.674,
+    0.871,
+    -5612.747
+   ],
+   "tris": 12,
+   "mats": [
+    "Aluminium (UZWZN2)"
+   ]
+  },
+  {
+   "name": "Exterior Base Block",
+   "group": "Exterior Base Block",
+   "min": [
+    18597.896,
+    0.57,
+    -5552.138
+   ],
+   "max": [
+    18738.277,
+    0.677,
+    -5839.033
+   ],
+   "tris": 2848,
+   "mats": [
+    "Polished Concrete (UYPSCV)"
+   ]
+  },
+  {
+   "name": "Exterior Ceiling",
+   "group": "Exterior Ceiling",
+   "min": [
+    18568.104,
+    12.294,
+    -5537.567
+   ],
+   "max": [
+    18767.166,
+    13.855,
+    -5853.861
+   ],
+   "tris": 409887,
+   "mats": [
+    "Plain White Texture (ZE0KAG)",
+    "[0108_Indigo]",
+    "[0135_DarkGray]",
+    "plaintwhite"
+   ]
+  },
+  {
+   "name": "Exterior Doors metal and windows",
+   "group": "Exterior Doors metal and windows",
+   "min": [
+    18568.398,
+    4.257,
+    -5572.707
+   ],
+   "max": [
+    18719.775,
+    7.015,
+    -5839.546
+   ],
+   "tris": 304403,
+   "mats": [
+    "Material.001",
+    "Window_metal"
+   ]
+  },
+  {
+   "name": "Exterior Glass",
+   "group": "Exterior Glass",
+   "min": [
+    18579.725,
+    0.832,
+    -5537.849
+   ],
+   "max": [
+    18767.162,
+    10.105,
+    -5848.066
+   ],
+   "tris": 491,
+   "mats": [
+    "[Translucent Glass Gray]1"
+   ]
+  },
+  {
+   "name": "Exterior Wall ",
+   "group": "Exterior Wall ",
+   "min": [
+    18567.674,
+    0.57,
+    -5537.432
+   ],
+   "max": [
+    18767.342,
+    12.287,
+    -5854.213
+   ],
+   "tris": 3668,
+   "mats": [
+    "Wet concrete wall.001"
+   ]
+  },
+  {
+   "name": "exterior wall metal",
+   "group": "exterior wall metal",
+   "min": [
+    18568.111,
+    0.867,
+    -5537.574
+   ],
+   "max": [
+    18767.18,
+    11.754,
+    -5853.906
+   ],
+   "tris": 324138,
+   "mats": [
+    "Armuralia, 047 Tropical Sand (1TOL4P).001",
+    "Material.001"
+   ]
+  },
+  {
+   "name": "Exterior White spaces filler",
+   "group": "Exterior White spaces filler",
+   "min": [
+    18567.982,
+    0.87,
+    -5537.568
+   ],
+   "max": [
+    18767.189,
+    11.777,
+    -5853.929
+   ],
+   "tris": 1786,
+   "mats": [
+    "Aluminum"
+   ]
+  },
+  {
+   "name": "Exterior_Doors",
+   "group": "Exterior_Doors",
+   "min": [
+    18579.645,
+    0.62,
+    -5545.074
+   ],
+   "max": [
+    18764.752,
+    2.822,
+    -5848.139
+   ],
+   "tris": 3588,
+   "mats": [
+    "Material.001"
+   ]
+  },
+  {
+   "name": "G-Object.1179",
+   "group": "G-Object.1179",
+   "min": [
+    18685.094,
+    5.399,
+    -5612.594
+   ],
+   "max": [
+    18685.225,
+    5.609,
+    -5612.77
+   ],
+   "tris": 28,
+   "mats": [
+    "Aluminium (646XJY).001"
+   ]
+  },
+  {
+   "name": "G-Object.1186",
+   "group": "G-Object.1186",
+   "min": [
+    18684.844,
+    5.399,
+    -5611.928
+   ],
+   "max": [
+    18684.975,
+    5.609,
+    -5612.103
+   ],
+   "tris": 28,
+   "mats": [
+    "Aluminium (646XJY).001"
+   ]
+  },
+  {
+   "name": "G-Object.28385",
+   "group": "G-Object.28385",
+   "min": [
+    18684.266,
+    0.915,
+    -5609.775
+   ],
+   "max": [
+    18684.615,
+    3.915,
+    -5610.647
+   ],
+   "tris": 12,
+   "mats": [
+    "[Translucent Glass Gray]1.001"
+   ]
+  },
+  {
+   "name": "G-Object.28386",
+   "group": "G-Object.28386",
+   "min": [
+    18684.25,
+    0.87,
+    -5609.731
+   ],
+   "max": [
+    18684.635,
+    3.96,
+    -5610.69
+   ],
+   "tris": 32,
+   "mats": [
+    "Zinc (RPYNFF)"
+   ]
+  },
+  {
+   "name": "G-Object.28391",
+   "group": "G-Object.28391",
+   "min": [
+    18684.617,
+    0.915,
+    -5610.723
+   ],
+   "max": [
+    18684.967,
+    3.915,
+    -5611.595
+   ],
+   "tris": 12,
+   "mats": [
+    "[Translucent Glass Gray]1.001"
+   ]
+  },
+  {
+   "name": "G-Object.28392",
+   "group": "G-Object.28392",
+   "min": [
+    18684.602,
+    0.87,
+    -5610.679
+   ],
+   "max": [
+    18684.986,
+    3.96,
+    -5611.638
+   ],
+   "tris": 32,
+   "mats": [
+    "Zinc (RPYNFF)"
+   ]
+  },
+  {
+   "name": "G-Object.28397",
+   "group": "G-Object.28397",
+   "min": [
+    18684.971,
+    0.915,
+    -5611.67
+   ],
+   "max": [
+    18685.32,
+    3.915,
+    -5612.542
+   ],
+   "tris": 12,
+   "mats": [
+    "[Translucent Glass Gray]1.001"
+   ]
+  },
+  {
+   "name": "G-Object.28398",
+   "group": "G-Object.28398",
+   "min": [
+    18684.955,
+    0.87,
+    -5611.626
+   ],
+   "max": [
+    18685.34,
+    3.96,
+    -5612.585
+   ],
+   "tris": 32,
+   "mats": [
+    "Zinc (RPYNFF)"
+   ]
+  },
+  {
+   "name": "G-Object.28403",
+   "group": "G-Object.28403",
+   "min": [
+    18685.322,
+    0.915,
+    -5612.618
+   ],
+   "max": [
+    18685.672,
+    3.915,
+    -5613.49
+   ],
+   "tris": 12,
+   "mats": [
+    "[Translucent Glass Gray]1.001"
+   ]
+  },
+  {
+   "name": "G-Object.28404",
+   "group": "G-Object.28404",
+   "min": [
+    18685.307,
+    0.87,
+    -5612.574
+   ],
+   "max": [
+    18685.691,
+    3.96,
+    -5613.533
+   ],
+   "tris": 32,
+   "mats": [
+    "Zinc (RPYNFF)"
+   ]
+  },
+  {
+   "name": "G-Object.28409",
+   "group": "G-Object.28409",
+   "min": [
+    18685.676,
+    0.915,
+    -5613.565
+   ],
+   "max": [
+    18686.025,
+    3.915,
+    -5614.438
+   ],
+   "tris": 12,
+   "mats": [
+    "[Translucent Glass Gray]1.001"
+   ]
+  },
+  {
+   "name": "G-Object.28410",
+   "group": "G-Object.28410",
+   "min": [
+    18685.66,
+    0.87,
+    -5613.521
+   ],
+   "max": [
+    18686.045,
+    3.96,
+    -5614.48
+   ],
+   "tris": 32,
+   "mats": [
+    "Zinc (RPYNFF)"
+   ]
+  },
+  {
+   "name": "G-Object.28415",
+   "group": "G-Object.28415",
+   "min": [
+    18686.029,
+    0.915,
+    -5614.513
+   ],
+   "max": [
+    18686.379,
+    3.915,
+    -5615.385
+   ],
+   "tris": 12,
+   "mats": [
+    "[Translucent Glass Gray]1.001"
+   ]
+  },
+  {
+   "name": "G-Object.28416",
+   "group": "G-Object.28416",
+   "min": [
+    18686.014,
+    0.87,
+    -5614.469
+   ],
+   "max": [
+    18686.398,
+    3.96,
+    -5615.428
+   ],
+   "tris": 32,
+   "mats": [
+    "Zinc (RPYNFF)"
+   ]
+  },
+  {
+   "name": "G-Object.28421",
+   "group": "G-Object.28421",
+   "min": [
+    18686.381,
+    0.915,
+    -5615.46
+   ],
+   "max": [
+    18686.73,
+    3.915,
+    -5616.333
+   ],
+   "tris": 12,
+   "mats": [
+    "[Translucent Glass Gray]1.001"
+   ]
+  },
+  {
+   "name": "G-Object.28422",
+   "group": "G-Object.28422",
+   "min": [
+    18686.365,
+    0.87,
+    -5615.416
+   ],
+   "max": [
+    18686.75,
+    3.96,
+    -5616.375
+   ],
+   "tris": 32,
+   "mats": [
+    "Zinc (RPYNFF)"
+   ]
+  },
+  {
+   "name": "G-Object.29836",
+   "group": "G-Object.29836",
+   "min": [
+    18684.951,
+    1.08,
+    -5612.429
+   ],
+   "max": [
+    18685.229,
+    1.09,
+    -5612.654
+   ],
+   "tris": 12,
+   "mats": [
+    "Aluminium (646XJY).001"
+   ]
+  },
+  {
+   "name": "G-Object.29840",
+   "group": "G-Object.29840",
+   "min": [
+    18685.064,
+    0.955,
+    -5612.562
+   ],
+   "max": [
+    18685.125,
+    1.08,
+    -5612.592
+   ],
+   "tris": 56,
+   "mats": [
+    "Aluminium (646XJY).001"
+   ]
+  },
+  {
+   "name": "G-Object.29841",
+   "group": "G-Object.29841",
+   "min": [
+    18685.039,
+    0.955,
+    -5612.496
+   ],
+   "max": [
+    18685.1,
+    1.08,
+    -5612.526
+   ],
+   "tris": 56,
+   "mats": [
+    "Aluminium (646XJY).001"
+   ]
+  },
+  {
+   "name": "G-Object.29843",
+   "group": "G-Object.29843",
+   "min": [
+    18685.053,
+    0.981,
+    -5612.497
+   ],
+   "max": [
+    18685.082,
+    1.011,
+    -5612.512
+   ],
+   "tris": 92,
+   "mats": [
+    "Aluminium (646XJY).001"
+   ]
+  },
+  {
+   "name": "G-Object.29844",
+   "group": "G-Object.29844",
+   "min": [
+    18685.061,
+    0.989,
+    -5612.504
+   ],
+   "max": [
+    18685.131,
+    1.003,
+    -5612.663
+   ],
+   "tris": 92,
+   "mats": [
+    "Aluminium (646XJY).001"
+   ]
+  },
+  {
+   "name": "G-Object.29845",
+   "group": "G-Object.29845",
+   "min": [
+    18685.111,
+    0.913,
+    -5612.457
+   ],
+   "max": [
+    18685.191,
+    0.993,
+    -5612.499
+   ],
+   "tris": 12,
+   "mats": [
+    "Aluminium (646XJY).001"
+   ]
+  },
+  {
+   "name": "G-Object.29846",
+   "group": "G-Object.29846",
+   "min": [
+    18685.115,
+    0.913,
+    -5612.39
+   ],
+   "max": [
+    18685.154,
+    0.993,
+    -5612.473
+   ],
+   "tris": 228,
+   "mats": [
+    "Aluminium (646XJY).001"
+   ]
+  },
+  {
+   "name": "G-Object.29848",
+   "group": "G-Object.29848",
+   "min": [
+    18685.113,
+    0.916,
+    -5612.476
+   ],
+   "max": [
+    18685.133,
+    0.936,
+    -5612.483
+   ],
+   "tris": 92,
+   "mats": [
+    "Aluminium (646XJY).001"
+   ]
+  },
+  {
+   "name": "G-Object.29849",
+   "group": "G-Object.29849",
+   "min": [
+    18685.113,
+    0.919,
+    -5612.472
+   ],
+   "max": [
+    18685.129,
+    0.932,
+    -5612.481
+   ],
+   "tris": 20,
+   "mats": [
+    "Aluminium (646XJY).001"
+   ]
+  },
+  {
+   "name": "G-Object.29850",
+   "group": "G-Object.29850",
+   "min": [
+    18685.139,
+    0.913,
+    -5612.527
+   ],
+   "max": [
+    18685.219,
+    0.993,
+    -5612.569
+   ],
+   "tris": 12,
+   "mats": [
+    "Aluminium (646XJY).001"
+   ]
+  },
+  {
+   "name": "G-Object.29851",
+   "group": "G-Object.29851",
+   "min": [
+    18685.176,
+    0.913,
+    -5612.553
+   ],
+   "max": [
+    18685.215,
+    0.993,
+    -5612.636
+   ],
+   "tris": 228,
+   "mats": [
+    "Aluminium (646XJY).001"
+   ]
+  },
+  {
+   "name": "G-Object.29853",
+   "group": "G-Object.29853",
+   "min": [
+    18685.146,
+    0.916,
+    -5612.561
+   ],
+   "max": [
+    18685.166,
+    0.936,
+    -5612.568
+   ],
+   "tris": 92,
+   "mats": [
+    "Aluminium (646XJY).001"
+   ]
+  },
+  {
+   "name": "G-Object.29854",
+   "group": "G-Object.29854",
+   "min": [
+    18685.15,
+    0.919,
+    -5612.562
+   ],
+   "max": [
+    18685.166,
+    0.932,
+    -5612.572
+   ],
+   "tris": 20,
+   "mats": [
+    "Aluminium (646XJY).001"
+   ]
+  },
+  {
+   "name": "G-Object.29856",
+   "group": "G-Object.29856",
+   "min": [
+    18684.809,
+    1.08,
+    -5612.044
+   ],
+   "max": [
+    18685.086,
+    1.09,
+    -5612.269
+   ],
+   "tris": 12,
+   "mats": [
+    "Aluminium (646XJY).001"
+   ]
+  },
+  {
+   "name": "G-Object.29860",
+   "group": "G-Object.29860",
+   "min": [
+    18684.922,
+    0.955,
+    -5612.177
+   ],
+   "max": [
+    18684.982,
+    1.08,
+    -5612.208
+   ],
+   "tris": 56,
+   "mats": [
+    "Aluminium (646XJY).001"
+   ]
+  },
+  {
+   "name": "G-Object.29861",
+   "group": "G-Object.29861",
+   "min": [
+    18684.896,
+    0.955,
+    -5612.111
+   ],
+   "max": [
+    18684.957,
+    1.08,
+    -5612.142
+   ],
+   "tris": 56,
+   "mats": [
+    "Aluminium (646XJY).001"
+   ]
+  },
+  {
+   "name": "G-Object.29863",
+   "group": "G-Object.29863",
+   "min": [
+    18684.91,
+    0.981,
+    -5612.112
+   ],
+   "max": [
+    18684.939,
+    1.011,
+    -5612.127
+   ],
+   "tris": 92,
+   "mats": [
+    "Aluminium (646XJY).001"
+   ]
+  },
+  {
+   "name": "G-Object.29864",
+   "group": "G-Object.29864",
+   "min": [
+    18684.918,
+    0.989,
+    -5612.12
+   ],
+   "max": [
+    18684.988,
+    1.003,
+    -5612.278
+   ],
+   "tris": 92,
+   "mats": [
+    "Aluminium (646XJY).001"
+   ]
+  },
+  {
+   "name": "G-Object.29865",
+   "group": "G-Object.29865",
+   "min": [
+    18684.969,
+    0.913,
+    -5612.072
+   ],
+   "max": [
+    18685.049,
+    0.993,
+    -5612.114
+   ],
+   "tris": 12,
+   "mats": [
+    "Aluminium (646XJY).001"
+   ]
+  },
+  {
+   "name": "G-Object.29866",
+   "group": "G-Object.29866",
+   "min": [
+    18684.973,
+    0.913,
+    -5612.005
+   ],
+   "max": [
+    18685.012,
+    0.993,
+    -5612.088
+   ],
+   "tris": 228,
+   "mats": [
+    "Aluminium (646XJY).001"
+   ]
+  },
+  {
+   "name": "G-Object.29868",
+   "group": "G-Object.29868",
+   "min": [
+    18684.971,
+    0.916,
+    -5612.091
+   ],
+   "max": [
+    18684.99,
+    0.936,
+    -5612.099
+   ],
+   "tris": 92,
+   "mats": [
+    "Aluminium (646XJY).001"
+   ]
+  },
+  {
+   "name": "G-Object.29869",
+   "group": "G-Object.29869",
+   "min": [
+    18684.971,
+    0.919,
+    -5612.087
+   ],
+   "max": [
+    18684.986,
+    0.932,
+    -5612.097
+   ],
+   "tris": 20,
+   "mats": [
+    "Aluminium (646XJY).001"
+   ]
+  },
+  {
+   "name": "G-Object.29870",
+   "group": "G-Object.29870",
+   "min": [
+    18684.996,
+    0.913,
+    -5612.142
+   ],
+   "max": [
+    18685.076,
+    0.993,
+    -5612.184
+   ],
+   "tris": 12,
+   "mats": [
+    "Aluminium (646XJY).001"
+   ]
+  },
+  {
+   "name": "G-Object.29871",
+   "group": "G-Object.29871",
+   "min": [
+    18685.033,
+    0.913,
+    -5612.168
+   ],
+   "max": [
+    18685.072,
+    0.993,
+    -5612.251
+   ],
+   "tris": 228,
+   "mats": [
+    "Aluminium (646XJY).001"
+   ]
+  },
+  {
+   "name": "G-Object.29873",
+   "group": "G-Object.29873",
+   "min": [
+    18685.004,
+    0.916,
+    -5612.176
+   ],
+   "max": [
+    18685.023,
+    0.936,
+    -5612.184
+   ],
+   "tris": 92,
+   "mats": [
+    "Aluminium (646XJY).001"
+   ]
+  },
+  {
+   "name": "G-Object.29874",
+   "group": "G-Object.29874",
+   "min": [
+    18685.008,
+    0.919,
+    -5612.178
+   ],
+   "max": [
+    18685.023,
+    0.932,
+    -5612.188
+   ],
+   "tris": 20,
+   "mats": [
+    "Aluminium (646XJY).001"
+   ]
+  },
+  {
+   "name": "G-Object.29876",
+   "group": "G-Object.29876",
+   "min": [
+    18684.59,
+    0.57,
+    -5611.758
+   ],
+   "max": [
+    18685.334,
+    0.87,
+    -5612.98
+   ],
+   "tris": 48,
+   "mats": [
+    "Aluminium (UZWZN2)"
+   ]
+  },
+  {
+   "name": "G-Object.29878",
+   "group": "G-Object.29878",
+   "min": [
+    18684.928,
+    0.57,
+    -5611.633
+   ],
+   "max": [
+    18685.672,
+    0.87,
+    -5612.855
+   ],
+   "tris": 48,
+   "mats": [
+    "Aluminium (UZWZN2)"
+   ]
+  },
+  {
+   "name": "G-Object.30923",
+   "group": "G-Object.30923",
+   "min": [
+    18684.803,
+    0.57,
+    -5604.846
+   ],
+   "max": [
+    18695.201,
+    5.22,
+    -5616.144
+   ],
+   "tris": 14,
+   "mats": [
+    "H3_door_neutral",
+    "[0028_AntiqueWhite]"
+   ]
+  },
+  {
+   "name": "H3-OUT-CY-GB-HOR-01-L",
+   "group": "H3-OUT-CY-GB-HOR-01-L",
+   "min": [
+    18666.262,
+    4.006,
+    -5547.323
+   ],
+   "max": [
+    18671.52,
+    7.006,
+    -5561.45
+   ],
+   "tris": 2,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3-OUT-CY-GB-HOR-02-L",
+   "group": "H3-OUT-CY-GB-HOR-02-L",
+   "min": [
+    18673.314,
+    4.006,
+    -5566.272
+   ],
+   "max": [
+    18678.412,
+    7.007,
+    -5579.968
+   ],
+   "tris": 2,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3-OUT-CY-GB-HOR-03-S",
+   "group": "H3-OUT-CY-GB-HOR-03-S",
+   "min": [
+    18697.828,
+    4.006,
+    -5632.125
+   ],
+   "max": [
+    18701.518,
+    7.006,
+    -5642.037
+   ],
+   "tris": 2,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3-OUT-CY-GB-HOR-04-S",
+   "group": "H3-OUT-CY-GB-HOR-04-S",
+   "min": [
+    18710.205,
+    4.006,
+    -5665.377
+   ],
+   "max": [
+    18714.055,
+    7.006,
+    -5675.715
+   ],
+   "tris": 2,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3-OUT-CY-GB-HOR-05-S",
+   "group": "H3-OUT-CY-GB-HOR-05-S",
+   "min": [
+    18718.156,
+    4.006,
+    -5686.74
+   ],
+   "max": [
+    18722.006,
+    7.006,
+    -5697.078
+   ],
+   "tris": 2,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3-OUT-CY-GB-HOR-06-S",
+   "group": "H3-OUT-CY-GB-HOR-06-S",
+   "min": [
+    18727.166,
+    4.006,
+    -5710.944
+   ],
+   "max": [
+    18731.016,
+    7.006,
+    -5721.281
+   ],
+   "tris": 2,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3-OUT-CY-GB-HOR-07-S",
+   "group": "H3-OUT-CY-GB-HOR-07-S",
+   "min": [
+    18740.41,
+    4.006,
+    -5746.52
+   ],
+   "max": [
+    18744.26,
+    7.006,
+    -5756.857
+   ],
+   "tris": 2,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3-OUT-CY-GB-HOR-08-S",
+   "group": "H3-OUT-CY-GB-HOR-08-S",
+   "min": [
+    18747.463,
+    4.006,
+    -5765.47
+   ],
+   "max": [
+    18751.312,
+    7.006,
+    -5775.807
+   ],
+   "tris": 2,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3-OUT-CY-GB-HOR-09-S",
+   "group": "H3-OUT-CY-GB-HOR-09-S",
+   "min": [
+    18752.051,
+    4.006,
+    -5777.788
+   ],
+   "max": [
+    18755.545,
+    7.006,
+    -5787.178
+   ],
+   "tris": 2,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3-OUT-CY-GB-HOR-10-S",
+   "group": "H3-OUT-CY-GB-HOR-10-S",
+   "min": [
+    18756.281,
+    4.006,
+    -5789.158
+   ],
+   "max": [
+    18760.131,
+    7.006,
+    -5799.495
+   ],
+   "tris": 2,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3-OUT-CY-GB-VER-01",
+   "group": "H3-OUT-CY-GB-VER-01",
+   "min": [
+    18680.207,
+    0.915,
+    -5584.791
+   ],
+   "max": [
+    18681.779,
+    10.051,
+    -5589.012
+   ],
+   "tris": 2,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3-OUT-CY-GB-VER-02",
+   "group": "H3-OUT-CY-GB-VER-02",
+   "min": [
+    18682.164,
+    0.915,
+    -5590.045
+   ],
+   "max": [
+    18683.543,
+    10.051,
+    -5593.75
+   ],
+   "tris": 2,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3-OUT-CY-GB-VER-03",
+   "group": "H3-OUT-CY-GB-VER-03",
+   "min": [
+    18694.656,
+    0.915,
+    -5623.602
+   ],
+   "max": [
+    18696.035,
+    10.051,
+    -5627.307
+   ],
+   "tris": 2,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3-OUT-CY-GB-VER-04",
+   "group": "H3-OUT-CY-GB-VER-04",
+   "min": [
+    18696.42,
+    0.915,
+    -5628.34
+   ],
+   "max": [
+    18697.799,
+    10.051,
+    -5632.044
+   ],
+   "tris": 2,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3-OUT-CY-GB-VER-05",
+   "group": "H3-OUT-CY-GB-VER-05",
+   "min": [
+    18701.549,
+    0.915,
+    -5642.122
+   ],
+   "max": [
+    18702.928,
+    10.051,
+    -5645.826
+   ],
+   "tris": 2,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3-OUT-CY-GB-VER-06",
+   "group": "H3-OUT-CY-GB-VER-06",
+   "min": [
+    18703.312,
+    0.915,
+    -5646.859
+   ],
+   "max": [
+    18704.691,
+    10.051,
+    -5650.564
+   ],
+   "tris": 2,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3-OUT-CY-GB-VER-07",
+   "group": "H3-OUT-CY-GB-VER-07",
+   "min": [
+    18706.844,
+    0.915,
+    -5656.347
+   ],
+   "max": [
+    18708.223,
+    10.051,
+    -5660.051
+   ],
+   "tris": 2,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3-OUT-CY-GB-VER-08",
+   "group": "H3-OUT-CY-GB-VER-08",
+   "min": [
+    18708.795,
+    0.915,
+    -5661.588
+   ],
+   "max": [
+    18710.174,
+    10.051,
+    -5665.292
+   ],
+   "tris": 2,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3-OUT-CY-GB-VER-09",
+   "group": "H3-OUT-CY-GB-VER-09",
+   "min": [
+    18714.084,
+    0.915,
+    -5675.8
+   ],
+   "max": [
+    18715.463,
+    10.051,
+    -5679.505
+   ],
+   "tris": 2,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3-OUT-CY-GB-VER-10",
+   "group": "H3-OUT-CY-GB-VER-10",
+   "min": [
+    18715.848,
+    0.915,
+    -5680.537
+   ],
+   "max": [
+    18717.068,
+    10.051,
+    -5683.813
+   ],
+   "tris": 2,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3-OUT-CY-GB-VER-11",
+   "group": "H3-OUT-CY-GB-VER-11",
+   "min": [
+    18723.094,
+    0.915,
+    -5700.005
+   ],
+   "max": [
+    18724.473,
+    10.051,
+    -5703.71
+   ],
+   "tris": 2,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3-OUT-CY-GB-VER-12",
+   "group": "H3-OUT-CY-GB-VER-12",
+   "min": [
+    18724.859,
+    0.915,
+    -5704.743
+   ],
+   "max": [
+    18726.076,
+    10.051,
+    -5708.017
+   ],
+   "tris": 2,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3-OUT-CY-GB-VER-13",
+   "group": "H3-OUT-CY-GB-VER-13",
+   "min": [
+    18731.754,
+    0.915,
+    -5723.261
+   ],
+   "max": [
+    18733.133,
+    10.051,
+    -5726.966
+   ],
+   "tris": 2,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3-OUT-CY-GB-VER-14",
+   "group": "H3-OUT-CY-GB-VER-14",
+   "min": [
+    18733.518,
+    0.915,
+    -5727.999
+   ],
+   "max": [
+    18734.896,
+    10.051,
+    -5731.704
+   ],
+   "tris": 2,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3-OUT-CY-GB-VER-15",
+   "group": "H3-OUT-CY-GB-VER-15",
+   "min": [
+    18737.236,
+    0.915,
+    -5737.992
+   ],
+   "max": [
+    18738.615,
+    10.051,
+    -5741.697
+   ],
+   "tris": 2,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3-OUT-CY-GB-VER-16",
+   "group": "H3-OUT-CY-GB-VER-16",
+   "min": [
+    18739.0,
+    0.915,
+    -5742.729
+   ],
+   "max": [
+    18740.379,
+    10.051,
+    -5746.434
+   ],
+   "tris": 2,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3-OUT-CY-GB-VER-17",
+   "group": "H3-OUT-CY-GB-VER-17",
+   "min": [
+    18744.291,
+    0.915,
+    -5756.942
+   ],
+   "max": [
+    18745.67,
+    10.051,
+    -5760.647
+   ],
+   "tris": 2,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3-OUT-CY-GB-VER-18",
+   "group": "H3-OUT-CY-GB-VER-18",
+   "min": [
+    18746.055,
+    0.915,
+    -5761.68
+   ],
+   "max": [
+    18747.434,
+    10.051,
+    -5765.385
+   ],
+   "tris": 2,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3-OUT-CY-GB-VER-19",
+   "group": "H3-OUT-CY-GB-VER-19",
+   "min": [
+    18760.162,
+    0.915,
+    -5799.58
+   ],
+   "max": [
+    18761.541,
+    10.051,
+    -5803.285
+   ],
+   "tris": 2,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3-OUT-CY-GB-VER-20",
+   "group": "H3-OUT-CY-GB-VER-20",
+   "min": [
+    18761.926,
+    0.915,
+    -5804.317
+   ],
+   "max": [
+    18763.305,
+    10.051,
+    -5808.022
+   ],
+   "tris": 2,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3-OUT-CY-GB-VER-21",
+   "group": "H3-OUT-CY-GB-VER-21",
+   "min": [
+    18763.689,
+    0.915,
+    -5809.055
+   ],
+   "max": [
+    18765.068,
+    10.051,
+    -5812.76
+   ],
+   "tris": 2,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3-OUT-SUB.ST-WB-01-left",
+   "group": "H3-OUT-SUB.ST-WB-01-left",
+   "min": [
+    18684.803,
+    0.57,
+    -5604.846
+   ],
+   "max": [
+    18691.99,
+    5.22,
+    -5607.522
+   ],
+   "tris": 2,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3-OUT-SUB.ST-WB-02-front",
+   "group": "H3-OUT-SUB.ST-WB-02-front",
+   "min": [
+    18691.99,
+    0.57,
+    -5604.846
+   ],
+   "max": [
+    18695.201,
+    5.221,
+    -5613.468
+   ],
+   "tris": 6,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3-OUT-SUB.ST-WB-03-right",
+   "group": "H3-OUT-SUB.ST-WB-03-right",
+   "min": [
+    18688.012,
+    0.57,
+    -5613.468
+   ],
+   "max": [
+    18695.201,
+    5.22,
+    -5616.144
+   ],
+   "tris": 6,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3_divider_body",
+   "group": "H3_divider_body",
+   "min": [
+    18640.76,
+    0.57,
+    -5566.231
+   ],
+   "max": [
+    18646.139,
+    4.07,
+    -5577.275
+   ],
+   "tris": 72,
+   "mats": [
+    "DefaultMaterial.001"
+   ]
+  },
+  {
+   "name": "H3_divider_body.001",
+   "group": "H3_divider_body.001",
+   "min": [
+    18641.248,
+    0.57,
+    -5567.543
+   ],
+   "max": [
+    18643.939,
+    2.22,
+    -5571.372
+   ],
+   "tris": 28,
+   "mats": [
+    "DefaultMaterial.001"
+   ]
+  },
+  {
+   "name": "H3_divider_body.002",
+   "group": "H3_divider_body.002",
+   "min": [
+    18642.957,
+    0.57,
+    -5572.136
+   ],
+   "max": [
+    18645.648,
+    2.07,
+    -5575.964
+   ],
+   "tris": 28,
+   "mats": [
+    "DefaultMaterial.001"
+   ]
+  },
+  {
+   "name": "H3_divider_body.003",
+   "group": "H3_divider_body.003",
+   "min": [
+    18649.631,
+    0.57,
+    -5590.062
+   ],
+   "max": [
+    18655.01,
+    4.07,
+    -5601.105
+   ],
+   "tris": 72,
+   "mats": [
+    "DefaultMaterial.001"
+   ]
+  },
+  {
+   "name": "H3_divider_body.004",
+   "group": "H3_divider_body.004",
+   "min": [
+    18650.119,
+    0.57,
+    -5591.374
+   ],
+   "max": [
+    18652.811,
+    2.22,
+    -5595.202
+   ],
+   "tris": 28,
+   "mats": [
+    "DefaultMaterial.001"
+   ]
+  },
+  {
+   "name": "H3_divider_body.005",
+   "group": "H3_divider_body.005",
+   "min": [
+    18651.828,
+    0.57,
+    -5595.966
+   ],
+   "max": [
+    18654.52,
+    2.07,
+    -5599.794
+   ],
+   "tris": 28,
+   "mats": [
+    "DefaultMaterial.001"
+   ]
+  },
+  {
+   "name": "H3_divider_body.006",
+   "group": "H3_divider_body.006",
+   "min": [
+    18658.502,
+    0.57,
+    -5613.891
+   ],
+   "max": [
+    18663.881,
+    4.07,
+    -5624.935
+   ],
+   "tris": 72,
+   "mats": [
+    "DefaultMaterial.001"
+   ]
+  },
+  {
+   "name": "H3_divider_body.007",
+   "group": "H3_divider_body.007",
+   "min": [
+    18658.99,
+    0.57,
+    -5615.203
+   ],
+   "max": [
+    18661.682,
+    2.22,
+    -5619.031
+   ],
+   "tris": 28,
+   "mats": [
+    "DefaultMaterial.001"
+   ]
+  },
+  {
+   "name": "H3_divider_body.008",
+   "group": "H3_divider_body.008",
+   "min": [
+    18660.699,
+    0.57,
+    -5619.795
+   ],
+   "max": [
+    18663.391,
+    2.07,
+    -5623.624
+   ],
+   "tris": 28,
+   "mats": [
+    "DefaultMaterial.001"
+   ]
+  },
+  {
+   "name": "H3_divider_body.009",
+   "group": "H3_divider_body.009",
+   "min": [
+    18667.371,
+    0.57,
+    -5637.721
+   ],
+   "max": [
+    18672.75,
+    4.07,
+    -5648.765
+   ],
+   "tris": 72,
+   "mats": [
+    "DefaultMaterial.001"
+   ]
+  },
+  {
+   "name": "H3_divider_body.010",
+   "group": "H3_divider_body.010",
+   "min": [
+    18667.859,
+    0.57,
+    -5639.033
+   ],
+   "max": [
+    18670.551,
+    2.22,
+    -5642.861
+   ],
+   "tris": 28,
+   "mats": [
+    "DefaultMaterial.001"
+   ]
+  },
+  {
+   "name": "H3_divider_body.011",
+   "group": "H3_divider_body.011",
+   "min": [
+    18669.568,
+    0.57,
+    -5643.625
+   ],
+   "max": [
+    18672.26,
+    2.07,
+    -5647.454
+   ],
+   "tris": 28,
+   "mats": [
+    "DefaultMaterial.001"
+   ]
+  },
+  {
+   "name": "H3_divider_body.012",
+   "group": "H3_divider_body.012",
+   "min": [
+    18676.242,
+    0.57,
+    -5661.551
+   ],
+   "max": [
+    18681.621,
+    4.07,
+    -5672.595
+   ],
+   "tris": 72,
+   "mats": [
+    "DefaultMaterial.001"
+   ]
+  },
+  {
+   "name": "H3_divider_body.013",
+   "group": "H3_divider_body.013",
+   "min": [
+    18676.73,
+    0.57,
+    -5662.863
+   ],
+   "max": [
+    18679.422,
+    2.22,
+    -5666.691
+   ],
+   "tris": 28,
+   "mats": [
+    "DefaultMaterial.001"
+   ]
+  },
+  {
+   "name": "H3_divider_body.014",
+   "group": "H3_divider_body.014",
+   "min": [
+    18678.439,
+    0.57,
+    -5667.456
+   ],
+   "max": [
+    18681.131,
+    2.07,
+    -5671.284
+   ],
+   "tris": 28,
+   "mats": [
+    "DefaultMaterial.001"
+   ]
+  },
+  {
+   "name": "H3_divider_body.015",
+   "group": "H3_divider_body.015",
+   "min": [
+    18685.115,
+    0.57,
+    -5685.385
+   ],
+   "max": [
+    18690.494,
+    4.07,
+    -5696.429
+   ],
+   "tris": 72,
+   "mats": [
+    "DefaultMaterial.001"
+   ]
+  },
+  {
+   "name": "H3_divider_body.016",
+   "group": "H3_divider_body.016",
+   "min": [
+    18685.604,
+    0.57,
+    -5686.697
+   ],
+   "max": [
+    18688.295,
+    2.22,
+    -5690.525
+   ],
+   "tris": 28,
+   "mats": [
+    "DefaultMaterial.001"
+   ]
+  },
+  {
+   "name": "H3_divider_body.017",
+   "group": "H3_divider_body.017",
+   "min": [
+    18687.312,
+    0.57,
+    -5691.289
+   ],
+   "max": [
+    18690.004,
+    2.07,
+    -5695.117
+   ],
+   "tris": 28,
+   "mats": [
+    "DefaultMaterial.001"
+   ]
+  },
+  {
+   "name": "H3_divider_body.018",
+   "group": "H3_divider_body.018",
+   "min": [
+    18693.986,
+    0.57,
+    -5709.219
+   ],
+   "max": [
+    18699.365,
+    4.07,
+    -5720.263
+   ],
+   "tris": 72,
+   "mats": [
+    "DefaultMaterial.001"
+   ]
+  },
+  {
+   "name": "H3_divider_body.019",
+   "group": "H3_divider_body.019",
+   "min": [
+    18694.475,
+    0.57,
+    -5710.531
+   ],
+   "max": [
+    18697.166,
+    2.22,
+    -5714.359
+   ],
+   "tris": 28,
+   "mats": [
+    "DefaultMaterial.001"
+   ]
+  },
+  {
+   "name": "H3_divider_body.020",
+   "group": "H3_divider_body.020",
+   "min": [
+    18696.184,
+    0.57,
+    -5715.123
+   ],
+   "max": [
+    18698.875,
+    2.07,
+    -5718.951
+   ],
+   "tris": 28,
+   "mats": [
+    "DefaultMaterial.001"
+   ]
+  },
+  {
+   "name": "H3_divider_body.021",
+   "group": "H3_divider_body.021",
+   "min": [
+    18702.857,
+    0.57,
+    -5733.052
+   ],
+   "max": [
+    18708.236,
+    4.07,
+    -5744.096
+   ],
+   "tris": 72,
+   "mats": [
+    "DefaultMaterial.001"
+   ]
+  },
+  {
+   "name": "H3_divider_body.022",
+   "group": "H3_divider_body.022",
+   "min": [
+    18703.346,
+    0.57,
+    -5734.364
+   ],
+   "max": [
+    18706.037,
+    2.22,
+    -5738.192
+   ],
+   "tris": 28,
+   "mats": [
+    "DefaultMaterial.001"
+   ]
+  },
+  {
+   "name": "H3_divider_body.023",
+   "group": "H3_divider_body.023",
+   "min": [
+    18705.055,
+    0.57,
+    -5738.957
+   ],
+   "max": [
+    18707.746,
+    2.07,
+    -5742.785
+   ],
+   "tris": 28,
+   "mats": [
+    "DefaultMaterial.001"
+   ]
+  },
+  {
+   "name": "H3_divider_body.024",
+   "group": "H3_divider_body.024",
+   "min": [
+    18711.73,
+    0.57,
+    -5756.886
+   ],
+   "max": [
+    18717.109,
+    4.07,
+    -5767.93
+   ],
+   "tris": 72,
+   "mats": [
+    "DefaultMaterial.001"
+   ]
+  },
+  {
+   "name": "H3_divider_body.025",
+   "group": "H3_divider_body.025",
+   "min": [
+    18712.219,
+    0.57,
+    -5758.198
+   ],
+   "max": [
+    18714.91,
+    2.22,
+    -5762.026
+   ],
+   "tris": 28,
+   "mats": [
+    "DefaultMaterial.001"
+   ]
+  },
+  {
+   "name": "H3_divider_body.026",
+   "group": "H3_divider_body.026",
+   "min": [
+    18713.928,
+    0.57,
+    -5762.791
+   ],
+   "max": [
+    18716.619,
+    2.07,
+    -5766.619
+   ],
+   "tris": 28,
+   "mats": [
+    "DefaultMaterial.001"
+   ]
+  },
+  {
+   "name": "H3_divider_body.027",
+   "group": "H3_divider_body.027",
+   "min": [
+    18720.602,
+    0.57,
+    -5780.72
+   ],
+   "max": [
+    18725.98,
+    4.07,
+    -5791.764
+   ],
+   "tris": 72,
+   "mats": [
+    "DefaultMaterial.001"
+   ]
+  },
+  {
+   "name": "H3_divider_body.028",
+   "group": "H3_divider_body.028",
+   "min": [
+    18721.09,
+    0.57,
+    -5782.032
+   ],
+   "max": [
+    18723.781,
+    2.22,
+    -5785.86
+   ],
+   "tris": 28,
+   "mats": [
+    "DefaultMaterial.001"
+   ]
+  },
+  {
+   "name": "H3_divider_body.029",
+   "group": "H3_divider_body.029",
+   "min": [
+    18722.799,
+    0.57,
+    -5786.624
+   ],
+   "max": [
+    18725.49,
+    2.07,
+    -5790.452
+   ],
+   "tris": 28,
+   "mats": [
+    "DefaultMaterial.001"
+   ]
+  },
+  {
+   "name": "H3_divider_body.030",
+   "group": "H3_divider_body.030",
+   "min": [
+    18729.473,
+    0.57,
+    -5804.552
+   ],
+   "max": [
+    18734.852,
+    4.07,
+    -5815.596
+   ],
+   "tris": 72,
+   "mats": [
+    "DefaultMaterial.001"
+   ]
+  },
+  {
+   "name": "H3_divider_body.031",
+   "group": "H3_divider_body.031",
+   "min": [
+    18729.961,
+    0.57,
+    -5805.864
+   ],
+   "max": [
+    18732.652,
+    2.22,
+    -5809.692
+   ],
+   "tris": 28,
+   "mats": [
+    "DefaultMaterial.001"
+   ]
+  },
+  {
+   "name": "H3_divider_body.032",
+   "group": "H3_divider_body.032",
+   "min": [
+    18731.67,
+    0.57,
+    -5810.456
+   ],
+   "max": [
+    18734.361,
+    2.07,
+    -5814.284
+   ],
+   "tris": 28,
+   "mats": [
+    "DefaultMaterial.001"
+   ]
+  },
+  {
+   "name": "H3_divider_D01_frame",
+   "group": "H3_divider_D01_frame",
+   "min": [
+    18633.928,
+    0.57,
+    -5548.364
+   ],
+   "max": [
+    18637.109,
+    4.07,
+    -5553.503
+   ],
+   "tris": 46,
+   "mats": [
+    "DefaultMaterial.001"
+   ]
+  },
+  {
+   "name": "H3A-IN-ARF-HB-01",
+   "group": "H3A-IN-ARF-HB-01",
+   "min": [
+    18622.404,
+    3.74,
+    -5578.198
+   ],
+   "max": [
+    18626.271,
+    5.84,
+    -5579.694
+   ],
+   "tris": 36,
+   "mats": [
+    "Blue",
+    "Carbon Steel"
+   ]
+  },
+  {
+   "name": "H3A-IN-ARF-HB-02",
+   "group": "H3A-IN-ARF-HB-02",
+   "min": [
+    18640.148,
+    3.74,
+    -5625.862
+   ],
+   "max": [
+    18644.016,
+    5.84,
+    -5627.358
+   ],
+   "tris": 36,
+   "mats": [
+    "Blue",
+    "Carbon Steel"
+   ]
+  },
+  {
+   "name": "H3A-IN-CRP-HSC-01-Single Sided",
+   "group": "H3A-IN-CRP-HSC-01-Single Sided",
+   "min": [
+    18622.381,
+    3.74,
+    -5578.133
+   ],
+   "max": [
+    18626.248,
+    5.84,
+    -5579.629
+   ],
+   "tris": 36,
+   "mats": [
+    "Blue",
+    "Carbon Steel"
+   ]
+  },
+  {
+   "name": "H3A-IN-CRP-HSC-02-Single Sided",
+   "group": "H3A-IN-CRP-HSC-02-Single Sided",
+   "min": [
+    18640.125,
+    3.74,
+    -5625.797
+   ],
+   "max": [
+    18643.992,
+    5.84,
+    -5627.293
+   ],
+   "tris": 36,
+   "mats": [
+    "Blue",
+    "Carbon Steel"
+   ]
+  },
+  {
+   "name": "H3A-IN-CY-CC-01",
+   "group": "H3A-IN-CY-CC-01",
+   "min": [
+    18637.348,
+    0.57,
+    -5556.883
+   ],
+   "max": [
+    18638.936,
+    3.553,
+    -5558.11
+   ],
+   "tris": 32,
+   "mats": [
+    "DefaultMaterial",
+    "Posteer"
+   ]
+  },
+  {
+   "name": "H3A-IN-CY-CC-02",
+   "group": "H3A-IN-CY-CC-02",
+   "min": [
+    18639.123,
+    0.57,
+    -5561.649
+   ],
+   "max": [
+    18640.711,
+    3.553,
+    -5562.877
+   ],
+   "tris": 32,
+   "mats": [
+    "DefaultMaterial",
+    "Posteer"
+   ]
+  },
+  {
+   "name": "H3A-IN-CY-CC-03",
+   "group": "H3A-IN-CY-CC-03",
+   "min": [
+    18646.219,
+    0.57,
+    -5580.713
+   ],
+   "max": [
+    18647.807,
+    3.553,
+    -5581.94
+   ],
+   "tris": 32,
+   "mats": [
+    "DefaultMaterial",
+    "Posteer"
+   ]
+  },
+  {
+   "name": "H3A-IN-CY-CC-04",
+   "group": "H3A-IN-CY-CC-04",
+   "min": [
+    18647.994,
+    0.57,
+    -5585.479
+   ],
+   "max": [
+    18649.582,
+    3.553,
+    -5586.707
+   ],
+   "tris": 32,
+   "mats": [
+    "DefaultMaterial",
+    "Posteer"
+   ]
+  },
+  {
+   "name": "H3A-IN-CY-CC-05",
+   "group": "H3A-IN-CY-CC-05",
+   "min": [
+    18655.09,
+    0.57,
+    -5604.543
+   ],
+   "max": [
+    18656.678,
+    3.553,
+    -5605.771
+   ],
+   "tris": 32,
+   "mats": [
+    "DefaultMaterial",
+    "Posteer"
+   ]
+  },
+  {
+   "name": "H3A-IN-CY-CC-06",
+   "group": "H3A-IN-CY-CC-06",
+   "min": [
+    18656.863,
+    0.57,
+    -5609.309
+   ],
+   "max": [
+    18658.451,
+    3.553,
+    -5610.537
+   ],
+   "tris": 32,
+   "mats": [
+    "DefaultMaterial",
+    "Posteer"
+   ]
+  },
+  {
+   "name": "H3A-IN-CY-CC-07",
+   "group": "H3A-IN-CY-CC-07",
+   "min": [
+    18663.961,
+    0.57,
+    -5628.375
+   ],
+   "max": [
+    18665.549,
+    3.553,
+    -5629.602
+   ],
+   "tris": 32,
+   "mats": [
+    "DefaultMaterial",
+    "Posteer"
+   ]
+  },
+  {
+   "name": "H3A-IN-CY-CC-08",
+   "group": "H3A-IN-CY-CC-08",
+   "min": [
+    18665.734,
+    0.57,
+    -5633.141
+   ],
+   "max": [
+    18667.322,
+    3.553,
+    -5634.369
+   ],
+   "tris": 32,
+   "mats": [
+    "DefaultMaterial",
+    "Posteer"
+   ]
+  },
+  {
+   "name": "H3A-IN-CY-CC-D 01-c",
+   "group": "H3A-IN-CY-CC-D 01-c",
+   "min": [
+    18635.148,
+    0.57,
+    -5551.644
+   ],
+   "max": [
+    18637.109,
+    4.07,
+    -5553.503
+   ],
+   "tris": 6,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3A-IN-CY-CC-D 01-e-cy",
+   "group": "H3A-IN-CY-CC-D 01-e-cy",
+   "min": [
+    18635.398,
+    0.57,
+    -5548.364
+   ],
+   "max": [
+    18636.619,
+    2.07,
+    -5551.644
+   ],
+   "tris": 2,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3A-IN-CY-CC-D 01-e-fld",
+   "group": "H3A-IN-CY-CC-D 01-e-fld",
+   "min": [
+    18633.928,
+    0.57,
+    -5548.912
+   ],
+   "max": [
+    18635.148,
+    2.07,
+    -5552.192
+   ],
+   "tris": 2,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3A-IN-CY-CC-D 02-a",
+   "group": "H3A-IN-CY-CC-D 02-a",
+   "min": [
+    18640.76,
+    0.57,
+    -5566.231
+   ],
+   "max": [
+    18642.719,
+    4.07,
+    -5568.091
+   ],
+   "tris": 6,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3A-IN-CY-CC-D 02-b",
+   "group": "H3A-IN-CY-CC-D 02-b",
+   "min": [
+    18642.469,
+    0.57,
+    -5570.824
+   ],
+   "max": [
+    18644.43,
+    4.07,
+    -5572.684
+   ],
+   "tris": 4,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3A-IN-CY-CC-D 02-c",
+   "group": "H3A-IN-CY-CC-D 02-c",
+   "min": [
+    18644.178,
+    0.57,
+    -5575.416
+   ],
+   "max": [
+    18646.139,
+    4.07,
+    -5577.275
+   ],
+   "tris": 6,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3A-IN-CY-CC-D 02-d-cy",
+   "group": "H3A-IN-CY-CC-D 02-d-cy",
+   "min": [
+    18642.719,
+    0.57,
+    -5567.543
+   ],
+   "max": [
+    18643.939,
+    2.22,
+    -5570.824
+   ],
+   "tris": 2,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3A-IN-CY-CC-D 02-d-fld",
+   "group": "H3A-IN-CY-CC-D 02-d-fld",
+   "min": [
+    18641.248,
+    0.57,
+    -5568.091
+   ],
+   "max": [
+    18642.469,
+    2.22,
+    -5571.372
+   ],
+   "tris": 2,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3A-IN-CY-CC-D 02-e-cy",
+   "group": "H3A-IN-CY-CC-D 02-e-cy",
+   "min": [
+    18644.428,
+    0.57,
+    -5572.136
+   ],
+   "max": [
+    18645.648,
+    2.07,
+    -5575.416
+   ],
+   "tris": 2,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3A-IN-CY-CC-D 02-e-fld",
+   "group": "H3A-IN-CY-CC-D 02-e-fld",
+   "min": [
+    18642.957,
+    0.57,
+    -5572.684
+   ],
+   "max": [
+    18644.178,
+    2.07,
+    -5575.964
+   ],
+   "tris": 2,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3A-IN-CY-CC-D 03-a",
+   "group": "H3A-IN-CY-CC-D 03-a",
+   "min": [
+    18649.631,
+    0.57,
+    -5590.062
+   ],
+   "max": [
+    18651.59,
+    4.07,
+    -5591.921
+   ],
+   "tris": 6,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3A-IN-CY-CC-D 03-b",
+   "group": "H3A-IN-CY-CC-D 03-b",
+   "min": [
+    18651.34,
+    0.57,
+    -5594.654
+   ],
+   "max": [
+    18653.301,
+    4.07,
+    -5596.514
+   ],
+   "tris": 4,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3A-IN-CY-CC-D 03-c",
+   "group": "H3A-IN-CY-CC-D 03-c",
+   "min": [
+    18653.049,
+    0.57,
+    -5599.246
+   ],
+   "max": [
+    18655.01,
+    4.07,
+    -5601.105
+   ],
+   "tris": 6,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3A-IN-CY-CC-D 03-d-cy",
+   "group": "H3A-IN-CY-CC-D 03-d-cy",
+   "min": [
+    18651.59,
+    0.57,
+    -5591.374
+   ],
+   "max": [
+    18652.811,
+    2.22,
+    -5594.654
+   ],
+   "tris": 2,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3A-IN-CY-CC-D 03-d-fld",
+   "group": "H3A-IN-CY-CC-D 03-d-fld",
+   "min": [
+    18650.119,
+    0.57,
+    -5591.921
+   ],
+   "max": [
+    18651.34,
+    2.22,
+    -5595.202
+   ],
+   "tris": 2,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3A-IN-CY-CC-D 03-e-cy",
+   "group": "H3A-IN-CY-CC-D 03-e-cy",
+   "min": [
+    18653.299,
+    0.57,
+    -5595.966
+   ],
+   "max": [
+    18654.52,
+    2.07,
+    -5599.246
+   ],
+   "tris": 2,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3A-IN-CY-CC-D 03-e-fld",
+   "group": "H3A-IN-CY-CC-D 03-e-fld",
+   "min": [
+    18651.828,
+    0.57,
+    -5596.514
+   ],
+   "max": [
+    18653.049,
+    2.07,
+    -5599.794
+   ],
+   "tris": 2,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3A-IN-CY-CC-D 04-a",
+   "group": "H3A-IN-CY-CC-D 04-a",
+   "min": [
+    18658.502,
+    0.57,
+    -5613.891
+   ],
+   "max": [
+    18660.461,
+    4.07,
+    -5615.751
+   ],
+   "tris": 6,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3A-IN-CY-CC-D 04-b",
+   "group": "H3A-IN-CY-CC-D 04-b",
+   "min": [
+    18660.211,
+    0.57,
+    -5618.483
+   ],
+   "max": [
+    18662.172,
+    4.07,
+    -5620.343
+   ],
+   "tris": 4,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3A-IN-CY-CC-D 04-c",
+   "group": "H3A-IN-CY-CC-D 04-c",
+   "min": [
+    18661.92,
+    0.57,
+    -5623.075
+   ],
+   "max": [
+    18663.881,
+    4.07,
+    -5624.935
+   ],
+   "tris": 6,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3A-IN-CY-CC-D 04-d-cy",
+   "group": "H3A-IN-CY-CC-D 04-d-cy",
+   "min": [
+    18660.461,
+    0.57,
+    -5615.203
+   ],
+   "max": [
+    18661.682,
+    2.22,
+    -5618.483
+   ],
+   "tris": 2,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3A-IN-CY-CC-D 04-d-fld",
+   "group": "H3A-IN-CY-CC-D 04-d-fld",
+   "min": [
+    18658.99,
+    0.57,
+    -5615.751
+   ],
+   "max": [
+    18660.211,
+    2.22,
+    -5619.031
+   ],
+   "tris": 2,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3A-IN-CY-CC-D 04-e-cy",
+   "group": "H3A-IN-CY-CC-D 04-e-cy",
+   "min": [
+    18662.17,
+    0.57,
+    -5619.795
+   ],
+   "max": [
+    18663.391,
+    2.07,
+    -5623.076
+   ],
+   "tris": 2,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3A-IN-CY-CC-D 04-e-fld",
+   "group": "H3A-IN-CY-CC-D 04-e-fld",
+   "min": [
+    18660.699,
+    0.57,
+    -5620.343
+   ],
+   "max": [
+    18661.92,
+    2.07,
+    -5623.624
+   ],
+   "tris": 2,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3A-IN-CY-CC-D 05-a",
+   "group": "H3A-IN-CY-CC-D 05-a",
+   "min": [
+    18667.371,
+    0.57,
+    -5637.721
+   ],
+   "max": [
+    18669.33,
+    4.07,
+    -5639.581
+   ],
+   "tris": 6,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3A-IN-CY-CC-D 05-b",
+   "group": "H3A-IN-CY-CC-D 05-b",
+   "min": [
+    18669.08,
+    0.57,
+    -5642.313
+   ],
+   "max": [
+    18671.041,
+    4.07,
+    -5644.173
+   ],
+   "tris": 4,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3A-IN-CY-CC-D 05-c",
+   "group": "H3A-IN-CY-CC-D 05-c",
+   "min": [
+    18670.789,
+    0.57,
+    -5646.905
+   ],
+   "max": [
+    18672.75,
+    4.07,
+    -5648.765
+   ],
+   "tris": 6,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3A-IN-CY-CC-D 05-d-cy",
+   "group": "H3A-IN-CY-CC-D 05-d-cy",
+   "min": [
+    18669.33,
+    0.57,
+    -5639.033
+   ],
+   "max": [
+    18670.551,
+    2.22,
+    -5642.313
+   ],
+   "tris": 2,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3A-IN-CY-CC-D 05-d-fld",
+   "group": "H3A-IN-CY-CC-D 05-d-fld",
+   "min": [
+    18667.859,
+    0.57,
+    -5639.581
+   ],
+   "max": [
+    18669.08,
+    2.22,
+    -5642.861
+   ],
+   "tris": 2,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3A-IN-CY-CC-D 05-e-cy",
+   "group": "H3A-IN-CY-CC-D 05-e-cy",
+   "min": [
+    18671.039,
+    0.57,
+    -5643.625
+   ],
+   "max": [
+    18672.26,
+    2.07,
+    -5646.906
+   ],
+   "tris": 2,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3A-IN-CY-CC-D 05-e-fld",
+   "group": "H3A-IN-CY-CC-D 05-e-fld",
+   "min": [
+    18669.568,
+    0.57,
+    -5644.173
+   ],
+   "max": [
+    18670.789,
+    2.07,
+    -5647.454
+   ],
+   "tris": 2,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3A-IN-FS-CC-01-S",
+   "group": "H3A-IN-FS-CC-01-S",
+   "min": [
+    18597.873,
+    0.57,
+    -5566.36
+   ],
+   "max": [
+    18598.898,
+    3.553,
+    -5567.377
+   ],
+   "tris": 32,
+   "mats": [
+    "Aluminium (646XJY)",
+    "Posteer"
+   ]
+  },
+  {
+   "name": "H3A-IN-FS-CC-02-S",
+   "group": "H3A-IN-FS-CC-02-S",
+   "min": [
+    18599.646,
+    0.57,
+    -5571.126
+   ],
+   "max": [
+    18600.672,
+    3.553,
+    -5572.144
+   ],
+   "tris": 32,
+   "mats": [
+    "Aluminium (646XJY)",
+    "Posteer"
+   ]
+  },
+  {
+   "name": "H3A-IN-FS-CC-03-S",
+   "group": "H3A-IN-FS-CC-03-S",
+   "min": [
+    18601.422,
+    0.57,
+    -5575.893
+   ],
+   "max": [
+    18602.447,
+    3.553,
+    -5576.91
+   ],
+   "tris": 32,
+   "mats": [
+    "Aluminium (646XJY)",
+    "Posteer"
+   ]
+  },
+  {
+   "name": "H3A-IN-FS-CC-04-S",
+   "group": "H3A-IN-FS-CC-04-S",
+   "min": [
+    18603.195,
+    0.57,
+    -5580.659
+   ],
+   "max": [
+    18604.221,
+    3.553,
+    -5581.677
+   ],
+   "tris": 32,
+   "mats": [
+    "Aluminium (646XJY)",
+    "Posteer"
+   ]
+  },
+  {
+   "name": "H3A-IN-FS-CC-05-L",
+   "group": "H3A-IN-FS-CC-05-L",
+   "min": [
+    18604.865,
+    0.57,
+    -5585.132
+   ],
+   "max": [
+    18606.092,
+    3.553,
+    -5586.721
+   ],
+   "tris": 32,
+   "mats": [
+    "Aluminium (646XJY)",
+    "Posteer"
+   ]
+  },
+  {
+   "name": "H3A-IN-FS-CC-06-S",
+   "group": "H3A-IN-FS-CC-06-S",
+   "min": [
+    18606.744,
+    0.57,
+    -5590.19
+   ],
+   "max": [
+    18607.77,
+    3.553,
+    -5591.208
+   ],
+   "tris": 32,
+   "mats": [
+    "Aluminium (646XJY)",
+    "Posteer"
+   ]
+  },
+  {
+   "name": "H3A-IN-FS-CC-07-S",
+   "group": "H3A-IN-FS-CC-07-S",
+   "min": [
+    18608.518,
+    0.57,
+    -5594.956
+   ],
+   "max": [
+    18609.543,
+    3.553,
+    -5595.974
+   ],
+   "tris": 32,
+   "mats": [
+    "Aluminium (646XJY)",
+    "Posteer"
+   ]
+  },
+  {
+   "name": "H3A-IN-FS-CC-08-S",
+   "group": "H3A-IN-FS-CC-08-S",
+   "min": [
+    18610.291,
+    0.57,
+    -5599.723
+   ],
+   "max": [
+    18611.316,
+    3.553,
+    -5600.74
+   ],
+   "tris": 32,
+   "mats": [
+    "Aluminium (646XJY)",
+    "Posteer"
+   ]
+  },
+  {
+   "name": "H3A-IN-FS-CC-09-S",
+   "group": "H3A-IN-FS-CC-09-S",
+   "min": [
+    18612.066,
+    0.57,
+    -5604.489
+   ],
+   "max": [
+    18613.092,
+    3.553,
+    -5605.506
+   ],
+   "tris": 32,
+   "mats": [
+    "Aluminium (646XJY)",
+    "Posteer"
+   ]
+  },
+  {
+   "name": "H3A-IN-FS-CC-10-L",
+   "group": "H3A-IN-FS-CC-10-L",
+   "min": [
+    18613.736,
+    0.57,
+    -5608.962
+   ],
+   "max": [
+    18614.963,
+    3.553,
+    -5610.551
+   ],
+   "tris": 32,
+   "mats": [
+    "Aluminium (646XJY)",
+    "Posteer"
+   ]
+  },
+  {
+   "name": "H3A-IN-FS-CC-11-S",
+   "group": "H3A-IN-FS-CC-11-S",
+   "min": [
+    18615.613,
+    0.57,
+    -5614.02
+   ],
+   "max": [
+    18616.639,
+    3.553,
+    -5615.037
+   ],
+   "tris": 32,
+   "mats": [
+    "Aluminium (646XJY)",
+    "Posteer"
+   ]
+  },
+  {
+   "name": "H3A-IN-FS-CC-12-S",
+   "group": "H3A-IN-FS-CC-12-S",
+   "min": [
+    18617.389,
+    0.57,
+    -5618.786
+   ],
+   "max": [
+    18618.414,
+    3.553,
+    -5619.804
+   ],
+   "tris": 32,
+   "mats": [
+    "Aluminium (646XJY)",
+    "Posteer"
+   ]
+  },
+  {
+   "name": "H3A-IN-FS-CC-13-S",
+   "group": "H3A-IN-FS-CC-13-S",
+   "min": [
+    18619.162,
+    0.57,
+    -5623.552
+   ],
+   "max": [
+    18620.188,
+    3.553,
+    -5624.57
+   ],
+   "tris": 32,
+   "mats": [
+    "Aluminium (646XJY)",
+    "Posteer"
+   ]
+  },
+  {
+   "name": "H3A-IN-FS-CC-14-S",
+   "group": "H3A-IN-FS-CC-14-S",
+   "min": [
+    18620.938,
+    0.57,
+    -5628.319
+   ],
+   "max": [
+    18621.963,
+    3.553,
+    -5629.336
+   ],
+   "tris": 32,
+   "mats": [
+    "Aluminium (646XJY)",
+    "Posteer"
+   ]
+  },
+  {
+   "name": "H3A-IN-FS-CC-15-L",
+   "group": "H3A-IN-FS-CC-15-L",
+   "min": [
+    18622.607,
+    0.57,
+    -5632.792
+   ],
+   "max": [
+    18623.834,
+    3.553,
+    -5634.381
+   ],
+   "tris": 32,
+   "mats": [
+    "Aluminium (646XJY)",
+    "Posteer"
+   ]
+  },
+  {
+   "name": "H3A-IN-FS-CC-16-S",
+   "group": "H3A-IN-FS-CC-16-S",
+   "min": [
+    18624.484,
+    0.57,
+    -5637.852
+   ],
+   "max": [
+    18625.51,
+    3.553,
+    -5638.869
+   ],
+   "tris": 32,
+   "mats": [
+    "Aluminium (646XJY)",
+    "Posteer"
+   ]
+  },
+  {
+   "name": "H3A-IN-FS-CC-17-S",
+   "group": "H3A-IN-FS-CC-17-S",
+   "min": [
+    18626.26,
+    0.57,
+    -5642.618
+   ],
+   "max": [
+    18627.285,
+    3.553,
+    -5643.636
+   ],
+   "tris": 32,
+   "mats": [
+    "Aluminium (646XJY)",
+    "Posteer"
+   ]
+  },
+  {
+   "name": "H3A-IN-FS-CC-18-S",
+   "group": "H3A-IN-FS-CC-18-S",
+   "min": [
+    18628.033,
+    0.57,
+    -5647.384
+   ],
+   "max": [
+    18629.059,
+    3.553,
+    -5648.402
+   ],
+   "tris": 32,
+   "mats": [
+    "Aluminium (646XJY)",
+    "Posteer"
+   ]
+  },
+  {
+   "name": "H3A-IN-FS-CC-19-S",
+   "group": "H3A-IN-FS-CC-19-S",
+   "min": [
+    18629.809,
+    0.57,
+    -5652.151
+   ],
+   "max": [
+    18630.834,
+    3.553,
+    -5653.168
+   ],
+   "tris": 32,
+   "mats": [
+    "Aluminium (646XJY)",
+    "Posteer"
+   ]
+  },
+  {
+   "name": "H3A-IN-FS-CC-20-L",
+   "group": "H3A-IN-FS-CC-20-L",
+   "min": [
+    18631.477,
+    0.57,
+    -5656.622
+   ],
+   "max": [
+    18632.703,
+    3.553,
+    -5658.211
+   ],
+   "tris": 32,
+   "mats": [
+    "Aluminium (646XJY)",
+    "Posteer"
+   ]
+  },
+  {
+   "name": "H3A-IN-FS-CC-21-S",
+   "group": "H3A-IN-FS-CC-21-S",
+   "min": [
+    18633.355,
+    0.57,
+    -5661.684
+   ],
+   "max": [
+    18634.381,
+    3.553,
+    -5662.701
+   ],
+   "tris": 32,
+   "mats": [
+    "Aluminium (646XJY)",
+    "Posteer"
+   ]
+  },
+  {
+   "name": "H3A-IN-L-HWB-01",
+   "group": "H3A-IN-L-HWB-01",
+   "min": [
+    18653.689,
+    5.604,
+    -5538.297
+   ],
+   "max": [
+    18662.578,
+    10.104,
+    -5541.618
+   ],
+   "tris": 3,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3A-IN-L-HWB-02",
+   "group": "H3A-IN-L-HWB-02",
+   "min": [
+    18644.805,
+    5.604,
+    -5541.618
+   ],
+   "max": [
+    18653.689,
+    10.104,
+    -5544.937
+   ],
+   "tris": 4,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3A-IN-L-HWB-03",
+   "group": "H3A-IN-L-HWB-03",
+   "min": [
+    18635.92,
+    5.604,
+    -5544.938
+   ],
+   "max": [
+    18644.805,
+    10.104,
+    -5548.257
+   ],
+   "tris": 3,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3A-IN-M-HWB-01",
+   "group": "H3A-IN-M-HWB-01",
+   "min": [
+    18625.023,
+    5.604,
+    -5548.909
+   ],
+   "max": [
+    18634.176,
+    10.104,
+    -5552.329
+   ],
+   "tris": 3,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3A-IN-M-HWB-02",
+   "group": "H3A-IN-M-HWB-02",
+   "min": [
+    18615.869,
+    5.604,
+    -5552.33
+   ],
+   "max": [
+    18625.023,
+    10.104,
+    -5555.749
+   ],
+   "tris": 4,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3A-IN-M-HWB-03",
+   "group": "H3A-IN-M-HWB-03",
+   "min": [
+    18606.717,
+    5.604,
+    -5555.749
+   ],
+   "max": [
+    18615.869,
+    10.104,
+    -5559.168
+   ],
+   "tris": 4,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3A-IN-M-HWB-04",
+   "group": "H3A-IN-M-HWB-04",
+   "min": [
+    18597.562,
+    5.604,
+    -5559.169
+   ],
+   "max": [
+    18606.717,
+    10.104,
+    -5562.588
+   ],
+   "tris": 3,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3A-IN-R-HWB-01",
+   "group": "H3A-IN-R-HWB-01",
+   "min": [
+    18586.695,
+    5.604,
+    -5563.24
+   ],
+   "max": [
+    18595.818,
+    10.104,
+    -5566.648
+   ],
+   "tris": 3,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3A-IN-R-HWB-02",
+   "group": "H3A-IN-R-HWB-02",
+   "min": [
+    18577.568,
+    5.604,
+    -5566.649
+   ],
+   "max": [
+    18586.695,
+    10.105,
+    -5570.059
+   ],
+   "tris": 4,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3A-IN-R-HWB-03",
+   "group": "H3A-IN-R-HWB-03",
+   "min": [
+    18568.445,
+    5.604,
+    -5570.059
+   ],
+   "max": [
+    18577.568,
+    10.104,
+    -5573.467
+   ],
+   "tris": 3,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3B-IN-ARF-HB-01",
+   "group": "H3B-IN-ARF-HB-01",
+   "min": [
+    18657.891,
+    3.74,
+    -5673.526
+   ],
+   "max": [
+    18661.758,
+    5.84,
+    -5675.022
+   ],
+   "tris": 36,
+   "mats": [
+    "Blue",
+    "Carbon Steel"
+   ]
+  },
+  {
+   "name": "H3B-IN-ARF-HB-02",
+   "group": "H3B-IN-ARF-HB-02",
+   "min": [
+    18675.633,
+    3.74,
+    -5721.19
+   ],
+   "max": [
+    18679.5,
+    5.84,
+    -5722.687
+   ],
+   "tris": 36,
+   "mats": [
+    "Blue",
+    "Carbon Steel"
+   ]
+  },
+  {
+   "name": "H3B-IN-CRP-HSC-01-Single Sided",
+   "group": "H3B-IN-CRP-HSC-01-Single Sided",
+   "min": [
+    18657.867,
+    3.74,
+    -5673.461
+   ],
+   "max": [
+    18661.734,
+    5.84,
+    -5674.957
+   ],
+   "tris": 36,
+   "mats": [
+    "Blue",
+    "Carbon Steel"
+   ]
+  },
+  {
+   "name": "H3B-IN-CRP-HSC-02-Single Sided",
+   "group": "H3B-IN-CRP-HSC-02-Single Sided",
+   "min": [
+    18675.609,
+    3.74,
+    -5721.125
+   ],
+   "max": [
+    18679.477,
+    5.84,
+    -5722.621
+   ],
+   "tris": 36,
+   "mats": [
+    "Blue",
+    "Carbon Steel"
+   ]
+  },
+  {
+   "name": "H3B-IN-CY-CC-09",
+   "group": "H3B-IN-CY-CC-09",
+   "min": [
+    18672.832,
+    0.57,
+    -5652.207
+   ],
+   "max": [
+    18674.42,
+    3.553,
+    -5653.434
+   ],
+   "tris": 32,
+   "mats": [
+    "DefaultMaterial",
+    "Posteer"
+   ]
+  },
+  {
+   "name": "H3B-IN-CY-CC-10",
+   "group": "H3B-IN-CY-CC-10",
+   "min": [
+    18674.605,
+    0.57,
+    -5656.973
+   ],
+   "max": [
+    18676.193,
+    3.553,
+    -5658.201
+   ],
+   "tris": 32,
+   "mats": [
+    "DefaultMaterial",
+    "Posteer"
+   ]
+  },
+  {
+   "name": "H3B-IN-CY-CC-11",
+   "group": "H3B-IN-CY-CC-11",
+   "min": [
+    18681.703,
+    0.57,
+    -5676.039
+   ],
+   "max": [
+    18683.291,
+    3.553,
+    -5677.266
+   ],
+   "tris": 32,
+   "mats": [
+    "DefaultMaterial",
+    "Posteer"
+   ]
+  },
+  {
+   "name": "H3B-IN-CY-CC-12",
+   "group": "H3B-IN-CY-CC-12",
+   "min": [
+    18683.479,
+    0.57,
+    -5680.805
+   ],
+   "max": [
+    18685.066,
+    3.553,
+    -5682.032
+   ],
+   "tris": 32,
+   "mats": [
+    "DefaultMaterial",
+    "Posteer"
+   ]
+  },
+  {
+   "name": "H3B-IN-CY-CC-13",
+   "group": "H3B-IN-CY-CC-13",
+   "min": [
+    18690.574,
+    0.57,
+    -5699.87
+   ],
+   "max": [
+    18692.162,
+    3.553,
+    -5701.098
+   ],
+   "tris": 32,
+   "mats": [
+    "DefaultMaterial",
+    "Posteer"
+   ]
+  },
+  {
+   "name": "H3B-IN-CY-CC-14",
+   "group": "H3B-IN-CY-CC-14",
+   "min": [
+    18692.35,
+    0.57,
+    -5704.637
+   ],
+   "max": [
+    18693.938,
+    3.553,
+    -5705.864
+   ],
+   "tris": 32,
+   "mats": [
+    "DefaultMaterial",
+    "Posteer"
+   ]
+  },
+  {
+   "name": "H3B-IN-CY-CC-15",
+   "group": "H3B-IN-CY-CC-15",
+   "min": [
+    18699.445,
+    0.57,
+    -5723.702
+   ],
+   "max": [
+    18701.033,
+    3.553,
+    -5724.93
+   ],
+   "tris": 32,
+   "mats": [
+    "DefaultMaterial",
+    "Posteer"
+   ]
+  },
+  {
+   "name": "H3B-IN-CY-CC-16",
+   "group": "H3B-IN-CY-CC-16",
+   "min": [
+    18701.221,
+    0.57,
+    -5728.468
+   ],
+   "max": [
+    18702.809,
+    3.553,
+    -5729.696
+   ],
+   "tris": 32,
+   "mats": [
+    "DefaultMaterial",
+    "Posteer"
+   ]
+  },
+  {
+   "name": "H3B-IN-CY-CC-D 06-a",
+   "group": "H3B-IN-CY-CC-D 06-a",
+   "min": [
+    18676.242,
+    0.57,
+    -5661.551
+   ],
+   "max": [
+    18678.201,
+    4.07,
+    -5663.411
+   ],
+   "tris": 6,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3B-IN-CY-CC-D 06-b",
+   "group": "H3B-IN-CY-CC-D 06-b",
+   "min": [
+    18677.951,
+    0.57,
+    -5666.144
+   ],
+   "max": [
+    18679.912,
+    4.07,
+    -5668.003
+   ],
+   "tris": 4,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3B-IN-CY-CC-D 06-c",
+   "group": "H3B-IN-CY-CC-D 06-c",
+   "min": [
+    18679.66,
+    0.57,
+    -5670.735
+   ],
+   "max": [
+    18681.621,
+    4.07,
+    -5672.595
+   ],
+   "tris": 6,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3B-IN-CY-CC-D 06-d-cy",
+   "group": "H3B-IN-CY-CC-D 06-d-cy",
+   "min": [
+    18678.201,
+    0.57,
+    -5662.863
+   ],
+   "max": [
+    18679.422,
+    2.22,
+    -5666.144
+   ],
+   "tris": 2,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3B-IN-CY-CC-D 06-d-fld",
+   "group": "H3B-IN-CY-CC-D 06-d-fld",
+   "min": [
+    18676.73,
+    0.57,
+    -5663.411
+   ],
+   "max": [
+    18677.951,
+    2.22,
+    -5666.691
+   ],
+   "tris": 2,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3B-IN-CY-CC-D 06-e-cy",
+   "group": "H3B-IN-CY-CC-D 06-e-cy",
+   "min": [
+    18679.91,
+    0.57,
+    -5667.456
+   ],
+   "max": [
+    18681.131,
+    2.07,
+    -5670.736
+   ],
+   "tris": 2,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3B-IN-CY-CC-D 06-e-fld",
+   "group": "H3B-IN-CY-CC-D 06-e-fld",
+   "min": [
+    18678.439,
+    0.57,
+    -5668.003
+   ],
+   "max": [
+    18679.66,
+    2.07,
+    -5671.284
+   ],
+   "tris": 2,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3B-IN-CY-CC-D 07-a",
+   "group": "H3B-IN-CY-CC-D 07-a",
+   "min": [
+    18685.115,
+    0.57,
+    -5685.385
+   ],
+   "max": [
+    18687.074,
+    4.07,
+    -5687.245
+   ],
+   "tris": 6,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3B-IN-CY-CC-D 07-b",
+   "group": "H3B-IN-CY-CC-D 07-b",
+   "min": [
+    18686.824,
+    0.57,
+    -5689.977
+   ],
+   "max": [
+    18688.785,
+    4.07,
+    -5691.837
+   ],
+   "tris": 4,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3B-IN-CY-CC-D 07-c",
+   "group": "H3B-IN-CY-CC-D 07-c",
+   "min": [
+    18688.533,
+    0.57,
+    -5694.569
+   ],
+   "max": [
+    18690.494,
+    4.07,
+    -5696.429
+   ],
+   "tris": 6,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3B-IN-CY-CC-D 07-d-cy",
+   "group": "H3B-IN-CY-CC-D 07-d-cy",
+   "min": [
+    18687.074,
+    0.57,
+    -5686.697
+   ],
+   "max": [
+    18688.295,
+    2.22,
+    -5689.977
+   ],
+   "tris": 2,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3B-IN-CY-CC-D 07-d-fld",
+   "group": "H3B-IN-CY-CC-D 07-d-fld",
+   "min": [
+    18685.604,
+    0.57,
+    -5687.245
+   ],
+   "max": [
+    18686.824,
+    2.22,
+    -5690.525
+   ],
+   "tris": 2,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3B-IN-CY-CC-D 07-e-cy",
+   "group": "H3B-IN-CY-CC-D 07-e-cy",
+   "min": [
+    18688.783,
+    0.57,
+    -5691.289
+   ],
+   "max": [
+    18690.004,
+    2.07,
+    -5694.569
+   ],
+   "tris": 2,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3B-IN-CY-CC-D 07-e-fld",
+   "group": "H3B-IN-CY-CC-D 07-e-fld",
+   "min": [
+    18687.312,
+    0.57,
+    -5691.837
+   ],
+   "max": [
+    18688.533,
+    2.07,
+    -5695.117
+   ],
+   "tris": 2,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3B-IN-CY-CC-D 08-a",
+   "group": "H3B-IN-CY-CC-D 08-a",
+   "min": [
+    18693.986,
+    0.57,
+    -5709.219
+   ],
+   "max": [
+    18695.945,
+    4.07,
+    -5711.079
+   ],
+   "tris": 6,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3B-IN-CY-CC-D 08-b",
+   "group": "H3B-IN-CY-CC-D 08-b",
+   "min": [
+    18695.695,
+    0.57,
+    -5713.811
+   ],
+   "max": [
+    18697.656,
+    4.07,
+    -5715.671
+   ],
+   "tris": 4,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3B-IN-CY-CC-D 08-c",
+   "group": "H3B-IN-CY-CC-D 08-c",
+   "min": [
+    18697.404,
+    0.57,
+    -5718.403
+   ],
+   "max": [
+    18699.365,
+    4.07,
+    -5720.263
+   ],
+   "tris": 6,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3B-IN-CY-CC-D 08-d-cy",
+   "group": "H3B-IN-CY-CC-D 08-d-cy",
+   "min": [
+    18695.945,
+    0.57,
+    -5710.531
+   ],
+   "max": [
+    18697.166,
+    2.22,
+    -5713.811
+   ],
+   "tris": 2,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3B-IN-CY-CC-D 08-d-fld",
+   "group": "H3B-IN-CY-CC-D 08-d-fld",
+   "min": [
+    18694.475,
+    0.57,
+    -5711.079
+   ],
+   "max": [
+    18695.695,
+    2.22,
+    -5714.359
+   ],
+   "tris": 2,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3B-IN-CY-CC-D 08-e-cy",
+   "group": "H3B-IN-CY-CC-D 08-e-cy",
+   "min": [
+    18697.654,
+    0.57,
+    -5715.123
+   ],
+   "max": [
+    18698.875,
+    2.07,
+    -5718.403
+   ],
+   "tris": 2,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3B-IN-CY-CC-D 08-e-fld",
+   "group": "H3B-IN-CY-CC-D 08-e-fld",
+   "min": [
+    18696.184,
+    0.57,
+    -5715.671
+   ],
+   "max": [
+    18697.404,
+    2.07,
+    -5718.951
+   ],
+   "tris": 2,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3B-IN-CY-CC-D 09-a",
+   "group": "H3B-IN-CY-CC-D 09-a",
+   "min": [
+    18702.857,
+    0.57,
+    -5733.052
+   ],
+   "max": [
+    18704.816,
+    4.07,
+    -5734.912
+   ],
+   "tris": 6,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3B-IN-CY-CC-D 09-b",
+   "group": "H3B-IN-CY-CC-D 09-b",
+   "min": [
+    18704.566,
+    0.57,
+    -5737.645
+   ],
+   "max": [
+    18706.527,
+    4.07,
+    -5739.504
+   ],
+   "tris": 4,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3B-IN-CY-CC-D 09-c",
+   "group": "H3B-IN-CY-CC-D 09-c",
+   "min": [
+    18706.275,
+    0.57,
+    -5742.236
+   ],
+   "max": [
+    18708.236,
+    4.07,
+    -5744.096
+   ],
+   "tris": 6,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3B-IN-CY-CC-D 09-d-cy",
+   "group": "H3B-IN-CY-CC-D 09-d-cy",
+   "min": [
+    18704.816,
+    0.57,
+    -5734.364
+   ],
+   "max": [
+    18706.037,
+    2.22,
+    -5737.645
+   ],
+   "tris": 2,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3B-IN-CY-CC-D 09-d-fld",
+   "group": "H3B-IN-CY-CC-D 09-d-fld",
+   "min": [
+    18703.346,
+    0.57,
+    -5734.912
+   ],
+   "max": [
+    18704.566,
+    2.22,
+    -5738.192
+   ],
+   "tris": 2,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3B-IN-CY-CC-D 09-e-cy",
+   "group": "H3B-IN-CY-CC-D 09-e-cy",
+   "min": [
+    18706.525,
+    0.57,
+    -5738.957
+   ],
+   "max": [
+    18707.746,
+    2.07,
+    -5742.237
+   ],
+   "tris": 2,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3B-IN-CY-CC-D 09-e-fld",
+   "group": "H3B-IN-CY-CC-D 09-e-fld",
+   "min": [
+    18705.055,
+    0.57,
+    -5739.504
+   ],
+   "max": [
+    18706.275,
+    2.07,
+    -5742.785
+   ],
+   "tris": 2,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3B-IN-FS-CC-22-S",
+   "group": "H3B-IN-FS-CC-22-S",
+   "min": [
+    18635.131,
+    0.57,
+    -5666.45
+   ],
+   "max": [
+    18636.156,
+    3.553,
+    -5667.467
+   ],
+   "tris": 32,
+   "mats": [
+    "Aluminium (646XJY)",
+    "Posteer"
+   ]
+  },
+  {
+   "name": "H3B-IN-FS-CC-23-S",
+   "group": "H3B-IN-FS-CC-23-S",
+   "min": [
+    18636.904,
+    0.57,
+    -5671.216
+   ],
+   "max": [
+    18637.93,
+    3.553,
+    -5672.234
+   ],
+   "tris": 32,
+   "mats": [
+    "Aluminium (646XJY)",
+    "Posteer"
+   ]
+  },
+  {
+   "name": "H3B-IN-FS-CC-24-S",
+   "group": "H3B-IN-FS-CC-24-S",
+   "min": [
+    18638.68,
+    0.57,
+    -5675.982
+   ],
+   "max": [
+    18639.705,
+    3.553,
+    -5677.0
+   ],
+   "tris": 32,
+   "mats": [
+    "Aluminium (646XJY)",
+    "Posteer"
+   ]
+  },
+  {
+   "name": "H3B-IN-FS-CC-25-L",
+   "group": "H3B-IN-FS-CC-25-L",
+   "min": [
+    18640.348,
+    0.57,
+    -5680.452
+   ],
+   "max": [
+    18641.574,
+    3.553,
+    -5682.041
+   ],
+   "tris": 32,
+   "mats": [
+    "Aluminium (646XJY)",
+    "Posteer"
+   ]
+  },
+  {
+   "name": "H3B-IN-FS-CC-26-S",
+   "group": "H3B-IN-FS-CC-26-S",
+   "min": [
+    18642.229,
+    0.57,
+    -5685.515
+   ],
+   "max": [
+    18643.254,
+    3.553,
+    -5686.533
+   ],
+   "tris": 32,
+   "mats": [
+    "Aluminium (646XJY)",
+    "Posteer"
+   ]
+  },
+  {
+   "name": "H3B-IN-FS-CC-27-S",
+   "group": "H3B-IN-FS-CC-27-S",
+   "min": [
+    18644.002,
+    0.57,
+    -5690.282
+   ],
+   "max": [
+    18645.027,
+    3.553,
+    -5691.299
+   ],
+   "tris": 32,
+   "mats": [
+    "Aluminium (646XJY)",
+    "Posteer"
+   ]
+  },
+  {
+   "name": "H3B-IN-FS-CC-28-S",
+   "group": "H3B-IN-FS-CC-28-S",
+   "min": [
+    18645.775,
+    0.57,
+    -5695.048
+   ],
+   "max": [
+    18646.801,
+    3.553,
+    -5696.065
+   ],
+   "tris": 32,
+   "mats": [
+    "Aluminium (646XJY)",
+    "Posteer"
+   ]
+  },
+  {
+   "name": "H3B-IN-FS-CC-29-S",
+   "group": "H3B-IN-FS-CC-29-S",
+   "min": [
+    18647.551,
+    0.57,
+    -5699.814
+   ],
+   "max": [
+    18648.576,
+    3.553,
+    -5700.832
+   ],
+   "tris": 32,
+   "mats": [
+    "Aluminium (646XJY)",
+    "Posteer"
+   ]
+  },
+  {
+   "name": "H3B-IN-FS-CC-30-L",
+   "group": "H3B-IN-FS-CC-30-L",
+   "min": [
+    18649.219,
+    0.57,
+    -5704.286
+   ],
+   "max": [
+    18650.445,
+    3.553,
+    -5705.875
+   ],
+   "tris": 32,
+   "mats": [
+    "Aluminium (646XJY)",
+    "Posteer"
+   ]
+  },
+  {
+   "name": "H3B-IN-FS-CC-31-S",
+   "group": "H3B-IN-FS-CC-31-S",
+   "min": [
+    18651.1,
+    0.57,
+    -5709.347
+   ],
+   "max": [
+    18652.125,
+    3.553,
+    -5710.365
+   ],
+   "tris": 32,
+   "mats": [
+    "Aluminium (646XJY)",
+    "Posteer"
+   ]
+  },
+  {
+   "name": "H3B-IN-FS-CC-32-S",
+   "group": "H3B-IN-FS-CC-32-S",
+   "min": [
+    18652.873,
+    0.57,
+    -5714.113
+   ],
+   "max": [
+    18653.898,
+    3.553,
+    -5715.131
+   ],
+   "tris": 32,
+   "mats": [
+    "Aluminium (646XJY)",
+    "Posteer"
+   ]
+  },
+  {
+   "name": "H3B-IN-FS-CC-33-S",
+   "group": "H3B-IN-FS-CC-33-S",
+   "min": [
+    18654.646,
+    0.57,
+    -5718.88
+   ],
+   "max": [
+    18655.672,
+    3.553,
+    -5719.897
+   ],
+   "tris": 32,
+   "mats": [
+    "Aluminium (646XJY)",
+    "Posteer"
+   ]
+  },
+  {
+   "name": "H3B-IN-FS-CC-34-S",
+   "group": "H3B-IN-FS-CC-34-S",
+   "min": [
+    18656.422,
+    0.57,
+    -5723.646
+   ],
+   "max": [
+    18657.447,
+    3.553,
+    -5724.664
+   ],
+   "tris": 32,
+   "mats": [
+    "Aluminium (646XJY)",
+    "Posteer"
+   ]
+  },
+  {
+   "name": "H3B-IN-FS-CC-35-L",
+   "group": "H3B-IN-FS-CC-35-L",
+   "min": [
+    18658.092,
+    0.57,
+    -5728.12
+   ],
+   "max": [
+    18659.318,
+    3.553,
+    -5729.708
+   ],
+   "tris": 32,
+   "mats": [
+    "Aluminium (646XJY)",
+    "Posteer"
+   ]
+  },
+  {
+   "name": "H3B-IN-FS-CC-36-S",
+   "group": "H3B-IN-FS-CC-36-S",
+   "min": [
+    18659.971,
+    0.57,
+    -5733.179
+   ],
+   "max": [
+    18660.996,
+    3.553,
+    -5734.196
+   ],
+   "tris": 32,
+   "mats": [
+    "Aluminium (646XJY)",
+    "Posteer"
+   ]
+  },
+  {
+   "name": "H3B-IN-FS-CC-37-S",
+   "group": "H3B-IN-FS-CC-37-S",
+   "min": [
+    18661.744,
+    0.57,
+    -5737.945
+   ],
+   "max": [
+    18662.77,
+    3.553,
+    -5738.963
+   ],
+   "tris": 32,
+   "mats": [
+    "Aluminium (646XJY)",
+    "Posteer"
+   ]
+  },
+  {
+   "name": "H3B-IN-FS-CC-38-S",
+   "group": "H3B-IN-FS-CC-38-S",
+   "min": [
+    18663.52,
+    0.57,
+    -5742.711
+   ],
+   "max": [
+    18664.545,
+    3.553,
+    -5743.729
+   ],
+   "tris": 32,
+   "mats": [
+    "Aluminium (646XJY)",
+    "Posteer"
+   ]
+  },
+  {
+   "name": "H3B-IN-FS-CC-39-S",
+   "group": "H3B-IN-FS-CC-39-S",
+   "min": [
+    18665.293,
+    0.57,
+    -5747.478
+   ],
+   "max": [
+    18666.318,
+    3.553,
+    -5748.496
+   ],
+   "tris": 32,
+   "mats": [
+    "Aluminium (646XJY)",
+    "Posteer"
+   ]
+  },
+  {
+   "name": "H3B-IN-FS-CC-40-L",
+   "group": "H3B-IN-FS-CC-40-L",
+   "min": [
+    18666.963,
+    0.57,
+    -5751.953
+   ],
+   "max": [
+    18668.189,
+    3.553,
+    -5753.542
+   ],
+   "tris": 32,
+   "mats": [
+    "Aluminium (646XJY)",
+    "Posteer"
+   ]
+  },
+  {
+   "name": "H3B-IN-FS-CC-41-S",
+   "group": "H3B-IN-FS-CC-41-S",
+   "min": [
+    18668.842,
+    0.57,
+    -5757.011
+   ],
+   "max": [
+    18669.867,
+    3.553,
+    -5758.028
+   ],
+   "tris": 32,
+   "mats": [
+    "Aluminium (646XJY)",
+    "Posteer"
+   ]
+  },
+  {
+   "name": "H3C-IN-ARF-HB-01",
+   "group": "H3C-IN-ARF-HB-01",
+   "min": [
+    18693.375,
+    3.74,
+    -5768.854
+   ],
+   "max": [
+    18697.242,
+    5.84,
+    -5770.351
+   ],
+   "tris": 36,
+   "mats": [
+    "Blue",
+    "Carbon Steel"
+   ]
+  },
+  {
+   "name": "H3C-IN-ARF-HB-02",
+   "group": "H3C-IN-ARF-HB-02",
+   "min": [
+    18711.117,
+    3.74,
+    -5816.519
+   ],
+   "max": [
+    18714.984,
+    5.84,
+    -5818.015
+   ],
+   "tris": 36,
+   "mats": [
+    "Blue",
+    "Carbon Steel"
+   ]
+  },
+  {
+   "name": "H3C-IN-CRP-HSC-01-Single Sided",
+   "group": "H3C-IN-CRP-HSC-01-Single Sided",
+   "min": [
+    18693.352,
+    3.74,
+    -5768.789
+   ],
+   "max": [
+    18697.219,
+    5.84,
+    -5770.285
+   ],
+   "tris": 36,
+   "mats": [
+    "Blue",
+    "Carbon Steel"
+   ]
+  },
+  {
+   "name": "H3C-IN-CRP-HSC-02-Single Sided",
+   "group": "H3C-IN-CRP-HSC-02-Single Sided",
+   "min": [
+    18711.094,
+    3.74,
+    -5816.453
+   ],
+   "max": [
+    18714.961,
+    5.84,
+    -5817.949
+   ],
+   "tris": 36,
+   "mats": [
+    "Blue",
+    "Carbon Steel"
+   ]
+  },
+  {
+   "name": "H3C-IN-CY-CC-17",
+   "group": "H3C-IN-CY-CC-17",
+   "min": [
+    18708.316,
+    0.57,
+    -5747.534
+   ],
+   "max": [
+    18709.904,
+    3.553,
+    -5748.761
+   ],
+   "tris": 32,
+   "mats": [
+    "DefaultMaterial",
+    "Posteer"
+   ]
+  },
+  {
+   "name": "H3C-IN-CY-CC-18",
+   "group": "H3C-IN-CY-CC-18",
+   "min": [
+    18710.092,
+    0.57,
+    -5752.3
+   ],
+   "max": [
+    18711.68,
+    3.553,
+    -5753.528
+   ],
+   "tris": 32,
+   "mats": [
+    "DefaultMaterial",
+    "Posteer"
+   ]
+  },
+  {
+   "name": "H3C-IN-CY-CC-19",
+   "group": "H3C-IN-CY-CC-19",
+   "min": [
+    18717.188,
+    0.57,
+    -5771.366
+   ],
+   "max": [
+    18718.775,
+    3.553,
+    -5772.593
+   ],
+   "tris": 32,
+   "mats": [
+    "DefaultMaterial",
+    "Posteer"
+   ]
+  },
+  {
+   "name": "H3C-IN-CY-CC-20",
+   "group": "H3C-IN-CY-CC-20",
+   "min": [
+    18718.963,
+    0.57,
+    -5776.132
+   ],
+   "max": [
+    18720.551,
+    3.553,
+    -5777.36
+   ],
+   "tris": 32,
+   "mats": [
+    "DefaultMaterial",
+    "Posteer"
+   ]
+  },
+  {
+   "name": "H3C-IN-CY-CC-21",
+   "group": "H3C-IN-CY-CC-21",
+   "min": [
+    18726.059,
+    0.57,
+    -5795.198
+   ],
+   "max": [
+    18727.646,
+    3.553,
+    -5796.425
+   ],
+   "tris": 32,
+   "mats": [
+    "DefaultMaterial",
+    "Posteer"
+   ]
+  },
+  {
+   "name": "H3C-IN-CY-CC-22",
+   "group": "H3C-IN-CY-CC-22",
+   "min": [
+    18727.834,
+    0.57,
+    -5799.964
+   ],
+   "max": [
+    18729.422,
+    3.553,
+    -5801.191
+   ],
+   "tris": 32,
+   "mats": [
+    "DefaultMaterial",
+    "Posteer"
+   ]
+  },
+  {
+   "name": "H3C-IN-CY-CC-23",
+   "group": "H3C-IN-CY-CC-23",
+   "min": [
+    18734.932,
+    0.57,
+    -5819.029
+   ],
+   "max": [
+    18736.52,
+    3.553,
+    -5820.257
+   ],
+   "tris": 32,
+   "mats": [
+    "DefaultMaterial",
+    "Posteer"
+   ]
+  },
+  {
+   "name": "H3C-IN-CY-CC-24",
+   "group": "H3C-IN-CY-CC-24",
+   "min": [
+    18736.705,
+    0.57,
+    -5823.796
+   ],
+   "max": [
+    18738.293,
+    3.553,
+    -5825.023
+   ],
+   "tris": 32,
+   "mats": [
+    "DefaultMaterial",
+    "Posteer"
+   ]
+  },
+  {
+   "name": "H3C-IN-CY-CC-D 10-a",
+   "group": "H3C-IN-CY-CC-D 10-a",
+   "min": [
+    18711.73,
+    0.57,
+    -5756.886
+   ],
+   "max": [
+    18713.689,
+    4.07,
+    -5758.746
+   ],
+   "tris": 6,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3C-IN-CY-CC-D 10-b",
+   "group": "H3C-IN-CY-CC-D 10-b",
+   "min": [
+    18713.439,
+    0.57,
+    -5761.479
+   ],
+   "max": [
+    18715.4,
+    4.07,
+    -5763.338
+   ],
+   "tris": 4,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3C-IN-CY-CC-D 10-c",
+   "group": "H3C-IN-CY-CC-D 10-c",
+   "min": [
+    18715.148,
+    0.57,
+    -5766.07
+   ],
+   "max": [
+    18717.109,
+    4.07,
+    -5767.93
+   ],
+   "tris": 6,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3C-IN-CY-CC-D 10-d-cy",
+   "group": "H3C-IN-CY-CC-D 10-d-cy",
+   "min": [
+    18713.689,
+    0.57,
+    -5758.198
+   ],
+   "max": [
+    18714.91,
+    2.22,
+    -5761.479
+   ],
+   "tris": 2,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3C-IN-CY-CC-D 10-d-fld",
+   "group": "H3C-IN-CY-CC-D 10-d-fld",
+   "min": [
+    18712.219,
+    0.57,
+    -5758.746
+   ],
+   "max": [
+    18713.439,
+    2.22,
+    -5762.026
+   ],
+   "tris": 2,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3C-IN-CY-CC-D 10-e-cy",
+   "group": "H3C-IN-CY-CC-D 10-e-cy",
+   "min": [
+    18715.398,
+    0.57,
+    -5762.791
+   ],
+   "max": [
+    18716.619,
+    2.07,
+    -5766.071
+   ],
+   "tris": 2,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3C-IN-CY-CC-D 10-e-fld",
+   "group": "H3C-IN-CY-CC-D 10-e-fld",
+   "min": [
+    18713.928,
+    0.57,
+    -5763.338
+   ],
+   "max": [
+    18715.148,
+    2.07,
+    -5766.619
+   ],
+   "tris": 2,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3C-IN-CY-CC-D 11-a",
+   "group": "H3C-IN-CY-CC-D 11-a",
+   "min": [
+    18720.602,
+    0.57,
+    -5780.72
+   ],
+   "max": [
+    18722.561,
+    4.07,
+    -5782.58
+   ],
+   "tris": 6,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3C-IN-CY-CC-D 11-b",
+   "group": "H3C-IN-CY-CC-D 11-b",
+   "min": [
+    18722.311,
+    0.57,
+    -5785.312
+   ],
+   "max": [
+    18724.271,
+    4.07,
+    -5787.172
+   ],
+   "tris": 4,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3C-IN-CY-CC-D 11-c",
+   "group": "H3C-IN-CY-CC-D 11-c",
+   "min": [
+    18724.02,
+    0.57,
+    -5789.904
+   ],
+   "max": [
+    18725.98,
+    4.07,
+    -5791.764
+   ],
+   "tris": 6,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3C-IN-CY-CC-D 11-d-cy",
+   "group": "H3C-IN-CY-CC-D 11-d-cy",
+   "min": [
+    18722.561,
+    0.57,
+    -5782.032
+   ],
+   "max": [
+    18723.781,
+    2.22,
+    -5785.312
+   ],
+   "tris": 2,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3C-IN-CY-CC-D 11-d-fld",
+   "group": "H3C-IN-CY-CC-D 11-d-fld",
+   "min": [
+    18721.09,
+    0.57,
+    -5782.58
+   ],
+   "max": [
+    18722.311,
+    2.22,
+    -5785.86
+   ],
+   "tris": 2,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3C-IN-CY-CC-D 11-e-cy",
+   "group": "H3C-IN-CY-CC-D 11-e-cy",
+   "min": [
+    18724.27,
+    0.57,
+    -5786.624
+   ],
+   "max": [
+    18725.49,
+    2.07,
+    -5789.904
+   ],
+   "tris": 2,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3C-IN-CY-CC-D 11-e-fld",
+   "group": "H3C-IN-CY-CC-D 11-e-fld",
+   "min": [
+    18722.799,
+    0.57,
+    -5787.172
+   ],
+   "max": [
+    18724.02,
+    2.07,
+    -5790.452
+   ],
+   "tris": 2,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3C-IN-CY-CC-D 12-a",
+   "group": "H3C-IN-CY-CC-D 12-a",
+   "min": [
+    18729.473,
+    0.57,
+    -5804.552
+   ],
+   "max": [
+    18731.432,
+    4.07,
+    -5806.412
+   ],
+   "tris": 6,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3C-IN-CY-CC-D 12-b",
+   "group": "H3C-IN-CY-CC-D 12-b",
+   "min": [
+    18731.182,
+    0.57,
+    -5809.144
+   ],
+   "max": [
+    18733.143,
+    4.07,
+    -5811.004
+   ],
+   "tris": 4,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3C-IN-CY-CC-D 12-c",
+   "group": "H3C-IN-CY-CC-D 12-c",
+   "min": [
+    18732.891,
+    0.57,
+    -5813.736
+   ],
+   "max": [
+    18734.852,
+    4.07,
+    -5815.596
+   ],
+   "tris": 6,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3C-IN-CY-CC-D 12-d-cy",
+   "group": "H3C-IN-CY-CC-D 12-d-cy",
+   "min": [
+    18731.432,
+    0.57,
+    -5805.864
+   ],
+   "max": [
+    18732.652,
+    2.22,
+    -5809.144
+   ],
+   "tris": 2,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3C-IN-CY-CC-D 12-d-fld",
+   "group": "H3C-IN-CY-CC-D 12-d-fld",
+   "min": [
+    18729.961,
+    0.57,
+    -5806.412
+   ],
+   "max": [
+    18731.182,
+    2.22,
+    -5809.692
+   ],
+   "tris": 2,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3C-IN-CY-CC-D 12-e-cy",
+   "group": "H3C-IN-CY-CC-D 12-e-cy",
+   "min": [
+    18733.141,
+    0.57,
+    -5810.456
+   ],
+   "max": [
+    18734.361,
+    2.07,
+    -5813.736
+   ],
+   "tris": 2,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3C-IN-CY-CC-D 12-e-fld",
+   "group": "H3C-IN-CY-CC-D 12-e-fld",
+   "min": [
+    18731.67,
+    0.57,
+    -5811.004
+   ],
+   "max": [
+    18732.891,
+    2.07,
+    -5814.284
+   ],
+   "tris": 2,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3C-IN-FS-CC-42-S",
+   "group": "H3C-IN-FS-CC-42-S",
+   "min": [
+    18670.615,
+    0.57,
+    -5761.777
+   ],
+   "max": [
+    18671.641,
+    3.553,
+    -5762.795
+   ],
+   "tris": 32,
+   "mats": [
+    "Aluminium (646XJY)",
+    "Posteer"
+   ]
+  },
+  {
+   "name": "H3C-IN-FS-CC-43-S",
+   "group": "H3C-IN-FS-CC-43-S",
+   "min": [
+    18672.391,
+    0.57,
+    -5766.543
+   ],
+   "max": [
+    18673.416,
+    3.553,
+    -5767.561
+   ],
+   "tris": 32,
+   "mats": [
+    "Aluminium (646XJY)",
+    "Posteer"
+   ]
+  },
+  {
+   "name": "H3C-IN-FS-CC-44-S",
+   "group": "H3C-IN-FS-CC-44-S",
+   "min": [
+    18674.164,
+    0.57,
+    -5771.31
+   ],
+   "max": [
+    18675.189,
+    3.553,
+    -5772.328
+   ],
+   "tris": 32,
+   "mats": [
+    "Aluminium (646XJY)",
+    "Posteer"
+   ]
+  },
+  {
+   "name": "H3C-IN-FS-CC-45-L",
+   "group": "H3C-IN-FS-CC-45-L",
+   "min": [
+    18675.836,
+    0.57,
+    -5775.787
+   ],
+   "max": [
+    18677.062,
+    3.553,
+    -5777.376
+   ],
+   "tris": 32,
+   "mats": [
+    "Aluminium (646XJY)",
+    "Posteer"
+   ]
+  },
+  {
+   "name": "H3C-IN-FS-CC-46-S",
+   "group": "H3C-IN-FS-CC-46-S",
+   "min": [
+    18677.713,
+    0.57,
+    -5780.843
+   ],
+   "max": [
+    18678.738,
+    3.553,
+    -5781.86
+   ],
+   "tris": 32,
+   "mats": [
+    "Aluminium (646XJY)",
+    "Posteer"
+   ]
+  },
+  {
+   "name": "H3C-IN-FS-CC-47-S",
+   "group": "H3C-IN-FS-CC-47-S",
+   "min": [
+    18679.486,
+    0.57,
+    -5785.609
+   ],
+   "max": [
+    18680.512,
+    3.553,
+    -5786.626
+   ],
+   "tris": 32,
+   "mats": [
+    "Aluminium (646XJY)",
+    "Posteer"
+   ]
+  },
+  {
+   "name": "H3C-IN-FS-CC-48-S",
+   "group": "H3C-IN-FS-CC-48-S",
+   "min": [
+    18681.262,
+    0.57,
+    -5790.375
+   ],
+   "max": [
+    18682.287,
+    3.553,
+    -5791.393
+   ],
+   "tris": 32,
+   "mats": [
+    "Aluminium (646XJY)",
+    "Posteer"
+   ]
+  },
+  {
+   "name": "H3C-IN-FS-CC-49-S",
+   "group": "H3C-IN-FS-CC-49-S",
+   "min": [
+    18683.035,
+    0.57,
+    -5795.142
+   ],
+   "max": [
+    18684.061,
+    3.553,
+    -5796.159
+   ],
+   "tris": 32,
+   "mats": [
+    "Aluminium (646XJY)",
+    "Posteer"
+   ]
+  },
+  {
+   "name": "H3C-IN-FS-CC-50-L",
+   "group": "H3C-IN-FS-CC-50-L",
+   "min": [
+    18684.707,
+    0.57,
+    -5799.621
+   ],
+   "max": [
+    18685.934,
+    3.553,
+    -5801.209
+   ],
+   "tris": 32,
+   "mats": [
+    "Aluminium (646XJY)",
+    "Posteer"
+   ]
+  },
+  {
+   "name": "H3C-IN-FS-CC-51-S",
+   "group": "H3C-IN-FS-CC-51-S",
+   "min": [
+    18686.584,
+    0.57,
+    -5804.674
+   ],
+   "max": [
+    18687.609,
+    3.553,
+    -5805.692
+   ],
+   "tris": 32,
+   "mats": [
+    "Aluminium (646XJY)",
+    "Posteer"
+   ]
+  },
+  {
+   "name": "H3C-IN-FS-CC-52-S",
+   "group": "H3C-IN-FS-CC-52-S",
+   "min": [
+    18688.357,
+    0.57,
+    -5809.441
+   ],
+   "max": [
+    18689.383,
+    3.553,
+    -5810.458
+   ],
+   "tris": 32,
+   "mats": [
+    "Aluminium (646XJY)",
+    "Posteer"
+   ]
+  },
+  {
+   "name": "H3C-IN-FS-CC-53-S",
+   "group": "H3C-IN-FS-CC-53-S",
+   "min": [
+    18690.133,
+    0.57,
+    -5814.207
+   ],
+   "max": [
+    18691.158,
+    3.553,
+    -5815.225
+   ],
+   "tris": 32,
+   "mats": [
+    "Aluminium (646XJY)",
+    "Posteer"
+   ]
+  },
+  {
+   "name": "H3C-IN-FS-CC-54-S",
+   "group": "H3C-IN-FS-CC-54-S",
+   "min": [
+    18691.906,
+    0.57,
+    -5818.974
+   ],
+   "max": [
+    18692.932,
+    3.553,
+    -5819.991
+   ],
+   "tris": 32,
+   "mats": [
+    "Aluminium (646XJY)",
+    "Posteer"
+   ]
+  },
+  {
+   "name": "H3C-IN-FS-CC-55-L",
+   "group": "H3C-IN-FS-CC-55-L",
+   "min": [
+    18693.578,
+    0.57,
+    -5823.453
+   ],
+   "max": [
+    18694.805,
+    3.553,
+    -5825.042
+   ],
+   "tris": 32,
+   "mats": [
+    "Aluminium (646XJY)",
+    "Posteer"
+   ]
+  },
+  {
+   "name": "H3C-IN-FS-CC-56-S",
+   "group": "H3C-IN-FS-CC-56-S",
+   "min": [
+    18695.455,
+    0.57,
+    -5828.506
+   ],
+   "max": [
+    18696.48,
+    3.553,
+    -5829.524
+   ],
+   "tris": 32,
+   "mats": [
+    "Aluminium (646XJY)",
+    "Posteer"
+   ]
+  },
+  {
+   "name": "H3C-IN-FS-CC-57-S",
+   "group": "H3C-IN-FS-CC-57-S",
+   "min": [
+    18697.229,
+    0.57,
+    -5833.272
+   ],
+   "max": [
+    18698.254,
+    3.553,
+    -5834.29
+   ],
+   "tris": 32,
+   "mats": [
+    "Aluminium (646XJY)",
+    "Posteer"
+   ]
+  },
+  {
+   "name": "H3C-IN-FS-CC-58-S",
+   "group": "H3C-IN-FS-CC-58-S",
+   "min": [
+    18699.004,
+    0.57,
+    -5838.039
+   ],
+   "max": [
+    18700.029,
+    3.553,
+    -5839.057
+   ],
+   "tris": 32,
+   "mats": [
+    "Aluminium (646XJY)",
+    "Posteer"
+   ]
+  },
+  {
+   "name": "H3C-IN-L-HWB-01",
+   "group": "H3C-IN-L-HWB-01",
+   "min": [
+    18672.547,
+    5.604,
+    -5849.738
+   ],
+   "max": [
+    18681.678,
+    10.104,
+    -5853.125
+   ],
+   "tris": 3,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3C-IN-L-HWB-02",
+   "group": "H3C-IN-L-HWB-02",
+   "min": [
+    18681.68,
+    5.604,
+    -5846.351
+   ],
+   "max": [
+    18690.812,
+    10.104,
+    -5849.738
+   ],
+   "tris": 4,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3C-IN-L-HWB-03",
+   "group": "H3C-IN-L-HWB-03",
+   "min": [
+    18690.814,
+    5.604,
+    -5842.964
+   ],
+   "max": [
+    18699.945,
+    10.104,
+    -5846.35
+   ],
+   "tris": 3,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3C-IN-M-HWB-01",
+   "group": "H3C-IN-M-HWB-01",
+   "min": [
+    18701.689,
+    5.604,
+    -5838.919
+   ],
+   "max": [
+    18710.852,
+    10.105,
+    -5842.316
+   ],
+   "tris": 3,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3C-IN-M-HWB-02",
+   "group": "H3C-IN-M-HWB-02",
+   "min": [
+    18710.852,
+    5.604,
+    -5835.521
+   ],
+   "max": [
+    18720.012,
+    10.104,
+    -5838.919
+   ],
+   "tris": 4,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3C-IN-M-HWB-03",
+   "group": "H3C-IN-M-HWB-03",
+   "min": [
+    18720.012,
+    5.604,
+    -5832.124
+   ],
+   "max": [
+    18729.174,
+    10.105,
+    -5835.521
+   ],
+   "tris": 4,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3C-IN-M-HWB-04",
+   "group": "H3C-IN-M-HWB-04",
+   "min": [
+    18729.174,
+    5.604,
+    -5828.726
+   ],
+   "max": [
+    18738.336,
+    10.105,
+    -5832.123
+   ],
+   "tris": 3,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3C-IN-R-HWB-01",
+   "group": "H3C-IN-R-HWB-01",
+   "min": [
+    18740.082,
+    5.604,
+    -5824.779
+   ],
+   "max": [
+    18748.979,
+    10.104,
+    -5828.078
+   ],
+   "tris": 3,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3C-IN-R-HWB-02",
+   "group": "H3C-IN-R-HWB-02",
+   "min": [
+    18748.979,
+    5.604,
+    -5821.481
+   ],
+   "max": [
+    18757.871,
+    10.104,
+    -5824.779
+   ],
+   "tris": 4,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "H3C-IN-R-HWB-03",
+   "group": "H3C-IN-R-HWB-03",
+   "min": [
+    18757.871,
+    5.604,
+    -5818.183
+   ],
+   "max": [
+    18766.766,
+    10.104,
+    -5821.481
+   ],
+   "tris": 3,
+   "mats": [
+    "[0003_DeepPink]"
+   ]
+  },
+  {
+   "name": "Indoor Hall Floor",
+   "group": "Indoor Hall Floor",
+   "min": [
+    18567.598,
+    0.07,
+    -5537.087
+   ],
+   "max": [
+    18767.697,
+    0.57,
+    -5854.404
+   ],
+   "tris": 492,
+   "mats": [
+    "Metal Plate",
+    "Polished Concrete (UYPSCV)"
+   ]
+  },
+  {
+   "name": "Interio wall metal",
+   "group": "Interio wall metal",
+   "min": [
+    18568.18,
+    0.867,
+    -5537.647
+   ],
+   "max": [
+    18767.137,
+    11.766,
+    -5853.833
+   ],
+   "tris": 307790,
+   "mats": [
+    "Armuralia, 047 Tropical Sand (1TOL4P).001",
+    "Material.001"
+   ]
+  },
+  {
+   "name": "Interior Door Accs",
+   "group": "Interior Door Accs",
+   "min": [
+    18579.756,
+    1.566,
+    -5545.187
+   ],
+   "max": [
+    18764.631,
+    1.794,
+    -5848.028
+   ],
+   "tris": 18421,
+   "mats": [
+    "Material.001"
+   ]
+  },
+  {
+   "name": "Interior Metal Frames",
+   "group": "Interior Metal Frames",
+   "min": [
+    18567.6,
+    0.57,
+    -5537.082
+   ],
+   "max": [
+    18767.701,
+    12.302,
+    -5854.057
+   ],
+   "tris": 302274,
+   "mats": [
+    "Aluminum"
+   ]
+  },
+  {
+   "name": "Interior Steel Frames ",
+   "group": "Interior Steel Frames ",
+   "min": [
+    18568.268,
+    7.379,
+    -5537.761
+   ],
+   "max": [
+    18766.957,
+    9.105,
+    -5853.691
+   ],
+   "tris": 5362,
+   "mats": [
+    "Aluminum.001"
+   ]
+  }
+ ],
+ "signs": []
+}

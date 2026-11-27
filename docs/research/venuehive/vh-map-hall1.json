@@ -1,0 +1,3916 @@
+{
+ "objects": [
+  {
+   "name": "Exterior_ceiling",
+   "group": "Exterior_ceiling",
+   "min": [
+    18664.406,
+    16.491,
+    -5255.355
+   ],
+   "max": [
+    19005.479,
+    16.692,
+    -5522.905
+   ],
+   "tris": 22,
+   "mats": [
+    "Metal.003"
+   ]
+  },
+  {
+   "name": "Exterior_Wall",
+   "group": "Exterior_Wall",
+   "min": [
+    18646.627,
+    0.5,
+    -5237.368
+   ],
+   "max": [
+    19005.732,
+    17.756,
+    -5523.18
+   ],
+   "tris": 3049,
+   "mats": [
+    "Beige Painted Plaster Wall",
+    "Even Drag Brick Stretcher (XTREO5)",
+    "Finnish Grey Brick Stretcher (8SZRF0)",
+    "In Situ Concrete Stack (6B8IQT)"
+   ]
+  },
+  {
+   "name": "interior_Halll_floor",
+   "group": "interior_Halll_floor",
+   "min": [
+    18664.143,
+    0.55,
+    -5255.09
+   ],
+   "max": [
+    19005.734,
+    0.759,
+    -5523.163
+   ],
+   "tris": 128,
+   "mats": [
+    "Polished Concrete (UYPSCV)"
+   ]
+  },
+  {
+   "name": "Exterior Gates",
+   "group": "Exterior Gates",
+   "min": [
+    18669.201,
+    0.75,
+    -5253.456
+   ],
+   "max": [
+    18920.129,
+    17.962,
+    -5357.162
+   ],
+   "tris": 26316,
+   "mats": [
+    "Metal",
+    "Spatulata, 007 Taj Mahal (QKJQ0K)",
+    "[Fencing Chain Link]"
+   ]
+  },
+  {
+   "name": "interior coulmn",
+   "group": "interior coulmn",
+   "min": [
+    18664.195,
+    0.75,
+    -5255.264
+   ],
+   "max": [
+    19005.479,
+    16.553,
+    -5522.98
+   ],
+   "tris": 48942,
+   "mats": [
+    "Aluminium (DIOCH4)"
+   ]
+  },
+  {
+   "name": "Interior Floor_holes",
+   "group": "Interior Floor_holes",
+   "min": [
+    18666.328,
+    0.75,
+    -5257.282
+   ],
+   "max": [
+    19003.547,
+    0.78,
+    -5520.977
+   ],
+   "tris": 928,
+   "mats": [
+    "Metal",
+    "Metal Plate"
+   ]
+  },
+  {
+   "name": "Exterior Glass",
+   "group": "Exterior Glass",
+   "min": [
+    18664.17,
+    0.81,
+    -5255.178
+   ],
+   "max": [
+    18944.611,
+    13.443,
+    -5505.375
+   ],
+   "tris": 4,
+   "mats": [
+    "[Translucent Glass Gray]"
+   ]
+  },
+  {
+   "name": "Interior_ceiling",
+   "group": "Interior_ceiling",
+   "min": [
+    18664.406,
+    16.32,
+    -5255.355
+   ],
+   "max": [
+    19005.479,
+    16.32,
+    -5522.905
+   ],
+   "tris": 6,
+   "mats": [
+    "Metal roof sheets"
+   ]
+  },
+  {
+   "name": "Interior_Wall",
+   "group": "Interior_Wall",
+   "min": [
+    18664.096,
+    0.75,
+    -5255.091
+   ],
+   "max": [
+    19005.732,
+    17.755,
+    -5523.097
+   ],
+   "tris": 2963,
+   "mats": [
+    "Spatulata, 007 Taj Mahal (QKJQ0K).001"
+   ]
+  },
+  {
+   "name": "Interior_Place",
+   "group": "Interior_Place",
+   "min": [
+    18664.658,
+    0.64,
+    -5353.603
+   ],
+   "max": [
+    18694.877,
+    7.109,
+    -5392.778
+   ],
+   "tris": 29985,
+   "mats": [
+    "Brushed Brass (PJP9E8)",
+    "Dereli Calacatta Marble (RERE44)",
+    "Green Marble (RZDEZE)",
+    "Spatulata, 007 Taj Mahal (QKJQ0K)"
+   ]
+  },
+  {
+   "name": "Interior acssesories",
+   "group": "Interior acssesories",
+   "min": [
+    18664.141,
+    0.724,
+    -5255.165
+   ],
+   "max": [
+    18998.785,
+    15.999,
+    -5521.983
+   ],
+   "tris": 626275,
+   "mats": [
+    "01-max_KR-07-02",
+    "Beige Painted Plaster Wall",
+    "Black Interior Plastic",
+    "Brushed Brass (PJP9E8)"
+   ]
+  },
+  {
+   "name": "indoor Right_enterance_Poster_2",
+   "group": "indoor Right_enterance_Poster_2",
+   "min": [
+    18943.645,
+    0.75,
+    -5255.457
+   ],
+   "max": [
+    18945.432,
+    3.15,
+    -5257.656
+   ],
+   "tris": 28,
+   "mats": [
+    "Posters"
+   ]
+  },
+  {
+   "name": "indoor left_enterance_Poster_14",
+   "group": "indoor left_enterance_Poster_14",
+   "min": [
+    18718.457,
+    0.755,
+    -5503.967
+   ],
+   "max": [
+    18720.516,
+    3.155,
+    -5506.024
+   ],
+   "tris": 28,
+   "mats": [
+    "Posters"
+   ]
+  },
+  {
+   "name": "indoor Mid_enterance_Poster_2",
+   "group": "indoor Mid_enterance_Poster_2",
+   "min": [
+    18878.57,
+    0.755,
+    -5328.118
+   ],
+   "max": [
+    18887.049,
+    3.155,
+    -5332.243
+   ],
+   "tris": 28,
+   "mats": [
+    "Posters"
+   ]
+  },
+  {
+   "name": "indoor Mid_enterance_Poster_9",
+   "group": "indoor Mid_enterance_Poster_9",
+   "min": [
+    18797.008,
+    0.755,
+    -5360.224
+   ],
+   "max": [
+    18800.801,
+    3.155,
+    -5362.604
+   ],
+   "tris": 28,
+   "mats": [
+    "Posters"
+   ]
+  },
+  {
+   "name": "indoor Right_enterance_Poster_16",
+   "group": "indoor Right_enterance_Poster_16",
+   "min": [
+    18985.766,
+    0.75,
+    -5368.628
+   ],
+   "max": [
+    18988.809,
+    3.15,
+    -5374.201
+   ],
+   "tris": 28,
+   "mats": [
+    "Posters"
+   ]
+  },
+  {
+   "name": "indoor Right_enterance_Poster_14",
+   "group": "indoor Right_enterance_Poster_14",
+   "min": [
+    18975.887,
+    0.75,
+    -5342.072
+   ],
+   "max": [
+    18977.674,
+    3.15,
+    -5344.271
+   ],
+   "tris": 28,
+   "mats": [
+    "Posters"
+   ]
+  },
+  {
+   "name": "indoor left_enterance_Poster_10",
+   "group": "indoor left_enterance_Poster_10",
+   "min": [
+    18690.166,
+    0.755,
+    -5427.965
+   ],
+   "max": [
+    18692.504,
+    3.155,
+    -5430.772
+   ],
+   "tris": 28,
+   "mats": [
+    "Painted Plaster (PGNP2V)",
+    "Posters"
+   ]
+  },
+  {
+   "name": "indoor Right_enterance_Poster_12",
+   "group": "indoor Right_enterance_Poster_12",
+   "min": [
+    18964.459,
+    0.75,
+    -5311.393
+   ],
+   "max": [
+    18966.988,
+    3.15,
+    -5315.588
+   ],
+   "tris": 28,
+   "mats": [
+    "Posters"
+   ]
+  },
+  {
+   "name": "indoor Right_enterance_Poster_11",
+   "group": "indoor Right_enterance_Poster_11",
+   "min": [
+    18918.982,
+    0.75,
+    -5326.933
+   ],
+   "max": [
+    18921.688,
+    3.15,
+    -5331.597
+   ],
+   "tris": 28,
+   "mats": [
+    "Posters"
+   ]
+  },
+  {
+   "name": "indoor Mid_enterance_Poster_3",
+   "group": "indoor Mid_enterance_Poster_3",
+   "min": [
+    18833.58,
+    0.755,
+    -5346.609
+   ],
+   "max": [
+    18837.373,
+    3.155,
+    -5348.99
+   ],
+   "tris": 28,
+   "mats": [
+    "Posters"
+   ]
+  },
+  {
+   "name": "indoor Right_enterance_Poster_15",
+   "group": "indoor Right_enterance_Poster_15",
+   "min": [
+    18938.924,
+    0.75,
+    -5380.502
+   ],
+   "max": [
+    18941.443,
+    3.15,
+    -5384.669
+   ],
+   "tris": 28,
+   "mats": [
+    "Posters"
+   ]
+  },
+  {
+   "name": "indoor Right_enterance_Poster_17",
+   "group": "indoor Right_enterance_Poster_17",
+   "min": [
+    18991.18,
+    0.75,
+    -5383.176
+   ],
+   "max": [
+    18992.967,
+    3.15,
+    -5385.375
+   ],
+   "tris": 28,
+   "mats": [
+    "Posters"
+   ]
+  },
+  {
+   "name": "indoor Right_enterance_Poster_18",
+   "group": "indoor Right_enterance_Poster_18",
+   "min": [
+    18954.852,
+    0.75,
+    -5423.292
+   ],
+   "max": [
+    18956.709,
+    3.15,
+    -5425.678
+   ],
+   "tris": 28,
+   "mats": [
+    "Posters"
+   ]
+  },
+  {
+   "name": "indoor left_enterance_Poster_8",
+   "group": "indoor left_enterance_Poster_8",
+   "min": [
+    18680.334,
+    0.755,
+    -5401.547
+   ],
+   "max": [
+    18682.393,
+    3.155,
+    -5403.605
+   ],
+   "tris": 28,
+   "mats": [
+    "Posters"
+   ]
+  },
+  {
+   "name": "indoor left_enterance_Poster_12",
+   "group": "indoor left_enterance_Poster_12",
+   "min": [
+    18743.316,
+    0.755,
+    -5434.584
+   ],
+   "max": [
+    18745.375,
+    3.155,
+    -5436.642
+   ],
+   "tris": 28,
+   "mats": [
+    "Posters"
+   ]
+  },
+  {
+   "name": "indoor Mid_enterance_Poster_10",
+   "group": "indoor Mid_enterance_Poster_10",
+   "min": [
+    18761.613,
+    0.755,
+    -5371.73
+   ],
+   "max": [
+    18769.902,
+    3.155,
+    -5375.78
+   ],
+   "tris": 28,
+   "mats": [
+    "Posters"
+   ]
+  },
+  {
+   "name": "indoor left_enterance_Poster_7",
+   "group": "indoor left_enterance_Poster_7",
+   "min": [
+    18726.221,
+    0.755,
+    -5388.657
+   ],
+   "max": [
+    18728.279,
+    3.155,
+    -5390.714
+   ],
+   "tris": 28,
+   "mats": [
+    "Posters"
+   ]
+  },
+  {
+   "name": "indoor Right_enterance_Poster_13",
+   "group": "indoor Right_enterance_Poster_13",
+   "min": [
+    18927.523,
+    0.75,
+    -5349.874
+   ],
+   "max": [
+    18929.285,
+    3.15,
+    -5352.007
+   ],
+   "tris": 28,
+   "mats": [
+    "Posters"
+   ]
+  },
+  {
+   "name": "indoor Right_enterance_Poster_10",
+   "group": "indoor Right_enterance_Poster_10",
+   "min": [
+    18915.895,
+    0.75,
+    -5318.01
+   ],
+   "max": [
+    18917.656,
+    3.15,
+    -5320.144
+   ],
+   "tris": 28,
+   "mats": [
+    "Posters"
+   ]
+  },
+  {
+   "name": "indoor left_enterance_Poster_9",
+   "group": "indoor left_enterance_Poster_9",
+   "min": [
+    18729.609,
+    0.755,
+    -5397.761
+   ],
+   "max": [
+    18733.482,
+    3.155,
+    -5404.692
+   ],
+   "tris": 28,
+   "mats": [
+    "Posters"
+   ]
+  },
+  {
+   "name": "indoor left_enterance_Poster_13",
+   "group": "indoor left_enterance_Poster_13",
+   "min": [
+    18754.707,
+    0.755,
+    -5465.184
+   ],
+   "max": [
+    18757.613,
+    3.155,
+    -5469.519
+   ],
+   "tris": 28,
+   "mats": [
+    "Posters"
+   ]
+  },
+  {
+   "name": "indoor Right_enterance_Poster_19",
+   "group": "indoor Right_enterance_Poster_19",
+   "min": [
+    19000.506,
+    0.75,
+    -5408.23
+   ],
+   "max": [
+    19002.293,
+    3.15,
+    -5410.429
+   ],
+   "tris": 28,
+   "mats": [
+    "Posters"
+   ]
+  },
+  {
+   "name": "indoor left_enterance_Poster_11",
+   "group": "indoor left_enterance_Poster_11",
+   "min": [
+    18740.523,
+    0.755,
+    -5427.081
+   ],
+   "max": [
+    18742.582,
+    3.155,
+    -5429.139
+   ],
+   "tris": 28,
+   "mats": [
+    "Posters"
+   ]
+  },
+  {
+   "name": "Outdoor Pink_Poster_Between_Right&Mid_Enterence",
+   "group": "Outdoor Pink_Poster_Between_Right&Mid_Enterence",
+   "min": [
+    18810.719,
+    0.75,
+    -5273.325
+   ],
+   "max": [
+    18895.502,
+    13.478,
+    -5304.885
+   ],
+   "tris": 4,
+   "mats": [
+    "Posters"
+   ]
+  },
+  {
+   "name": "outdoor Pink_Poster_Between_Mid&left_Enterence",
+   "group": "outdoor Pink_Poster_Between_Mid&left_Enterence",
+   "min": [
+    18711.367,
+    0.75,
+    -5314.143
+   ],
+   "max": [
+    18785.85,
+    13.479,
+    -5341.868
+   ],
+   "tris": 4,
+   "mats": [
+    "Posters"
+   ]
+  },
+  {
+   "name": "indoor left_enterance_Poster_5",
+   "group": "indoor left_enterance_Poster_5",
+   "min": [
+    18726.137,
+    0.75,
+    -5382.881
+   ],
+   "max": [
+    18727.68,
+    4.25,
+    -5384.424
+   ],
+   "tris": 32,
+   "mats": [
+    "DefaultMaterial",
+    "Posters"
+   ]
+  },
+  {
+   "name": "indoor left_enterance_Poster_2",
+   "group": "indoor left_enterance_Poster_2",
+   "min": [
+    18716.885,
+    0.75,
+    -5358.026
+   ],
+   "max": [
+    18718.428,
+    4.25,
+    -5359.569
+   ],
+   "tris": 32,
+   "mats": [
+    "DefaultMaterial",
+    "Posters"
+   ]
+  },
+  {
+   "name": "indoor Right_enterance_Poster_3",
+   "group": "indoor Right_enterance_Poster_3",
+   "min": [
+    18920.053,
+    0.75,
+    -5315.771
+   ],
+   "max": [
+    18921.596,
+    4.25,
+    -5317.314
+   ],
+   "tris": 32,
+   "mats": [
+    "DefaultMaterial",
+    "Posters"
+   ]
+  },
+  {
+   "name": "indoor left_enterance_Poster_3",
+   "group": "indoor left_enterance_Poster_3",
+   "min": [
+    18719.969,
+    0.75,
+    -5366.311
+   ],
+   "max": [
+    18721.512,
+    4.25,
+    -5367.854
+   ],
+   "tris": 32,
+   "mats": [
+    "DefaultMaterial",
+    "Posters"
+   ]
+  },
+  {
+   "name": "indoor left_enterance_Poster_4",
+   "group": "indoor left_enterance_Poster_4",
+   "min": [
+    18723.053,
+    0.75,
+    -5374.596
+   ],
+   "max": [
+    18724.596,
+    4.25,
+    -5376.139
+   ],
+   "tris": 32,
+   "mats": [
+    "DefaultMaterial",
+    "Posters"
+   ]
+  },
+  {
+   "name": "indoor Right_enterance_poster_5",
+   "group": "indoor Right_enterance_poster_5",
+   "min": [
+    18936.703,
+    0.75,
+    -5309.573
+   ],
+   "max": [
+    18938.246,
+    4.25,
+    -5311.116
+   ],
+   "tris": 32,
+   "mats": [
+    "DefaultMaterial",
+    "Posters"
+   ]
+  },
+  {
+   "name": "indoor left_enterance_Poster_1",
+   "group": "indoor left_enterance_Poster_1",
+   "min": [
+    18713.801,
+    0.75,
+    -5349.741
+   ],
+   "max": [
+    18715.344,
+    4.25,
+    -5351.284
+   ],
+   "tris": 32,
+   "mats": [
+    "DefaultMaterial",
+    "Posters"
+   ]
+  },
+  {
+   "name": "indoor Right_enterance_Poster_4",
+   "group": "indoor Right_enterance_Poster_4",
+   "min": [
+    18928.379,
+    0.75,
+    -5312.672
+   ],
+   "max": [
+    18929.922,
+    4.25,
+    -5314.215
+   ],
+   "tris": 32,
+   "mats": [
+    "DefaultMaterial",
+    "Posters"
+   ]
+  },
+  {
+   "name": "Outdoor Mid_enterance_Poster_5",
+   "group": "Outdoor Mid_enterance_Poster_5",
+   "min": [
+    18821.76,
+    0.8,
+    -5351.577
+   ],
+   "max": [
+    18828.4,
+    5.6,
+    -5354.084
+   ],
+   "tris": 2,
+   "mats": [
+    "Posters"
+   ]
+  },
+  {
+   "name": "indoor Right_enterance_Poster_6",
+   "group": "indoor Right_enterance_Poster_6",
+   "min": [
+    18921.291,
+    8.09,
+    -5313.736
+   ],
+   "max": [
+    18928.875,
+    12.09,
+    -5316.761
+   ],
+   "tris": 12,
+   "mats": [
+    "DefaultMaterial",
+    "Posters"
+   ]
+  },
+  {
+   "name": "Outdoor Right_enterance_Poster_1",
+   "group": "Outdoor Right_enterance_Poster_1",
+   "min": [
+    18905.498,
+    3.795,
+    -5267.976
+   ],
+   "max": [
+    18910.184,
+    11.295,
+    -5269.72
+   ],
+   "tris": 2,
+   "mats": [
+    "Posters"
+   ]
+  },
+  {
+   "name": "Outdoor Mid_enterance_Poster_7",
+   "group": "Outdoor Mid_enterance_Poster_7",
+   "min": [
+    18804.891,
+    0.8,
+    -5357.856
+   ],
+   "max": [
+    18811.531,
+    5.6,
+    -5360.364
+   ],
+   "tris": 2,
+   "mats": [
+    "Posters"
+   ]
+  },
+  {
+   "name": "indoor left_enterance_Poster_17",
+   "group": "indoor left_enterance_Poster_17",
+   "min": [
+    18748.295,
+    3.837,
+    -5511.437
+   ],
+   "max": [
+    18755.805,
+    7.837,
+    -5514.259
+   ],
+   "tris": 12,
+   "mats": [
+    "Posters"
+   ]
+  },
+  {
+   "name": "Outdoor Mid_enterance_Poster_4",
+   "group": "Outdoor Mid_enterance_Poster_4",
+   "min": [
+    18830.195,
+    0.8,
+    -5348.437
+   ],
+   "max": [
+    18836.836,
+    5.6,
+    -5350.945
+   ],
+   "tris": 2,
+   "mats": [
+    "Posters"
+   ]
+  },
+  {
+   "name": "Outdoor Mid_enterance_Poster_6",
+   "group": "Outdoor Mid_enterance_Poster_6",
+   "min": [
+    18813.326,
+    0.8,
+    -5354.716
+   ],
+   "max": [
+    18819.967,
+    5.6,
+    -5357.224
+   ],
+   "tris": 2,
+   "mats": [
+    "Posters"
+   ]
+  },
+  {
+   "name": "Outdoor Mid_enterance_Poster_1",
+   "group": "Outdoor Mid_enterance_Poster_1",
+   "min": [
+    18796.004,
+    3.795,
+    -5308.735
+   ],
+   "max": [
+    18800.689,
+    11.295,
+    -5310.479
+   ],
+   "tris": 2,
+   "mats": [
+    "Posters"
+   ]
+  },
+  {
+   "name": "indoor left_enterance_Poster_18",
+   "group": "indoor left_enterance_Poster_18",
+   "min": [
+    18755.984,
+    3.837,
+    -5508.575
+   ],
+   "max": [
+    18763.494,
+    7.837,
+    -5511.396
+   ],
+   "tris": 12,
+   "mats": [
+    "Posters"
+   ]
+  },
+  {
+   "name": "indoor left_enterance_Poster_16",
+   "group": "indoor left_enterance_Poster_16",
+   "min": [
+    18740.605,
+    3.837,
+    -5514.299
+   ],
+   "max": [
+    18748.115,
+    7.837,
+    -5517.121
+   ],
+   "tris": 12,
+   "mats": [
+    "Posters"
+   ]
+  },
+  {
+   "name": "indoor Right_enterance_Poster_8",
+   "group": "indoor Right_enterance_Poster_8",
+   "min": [
+    18937.941,
+    8.09,
+    -5307.538
+   ],
+   "max": [
+    18945.525,
+    12.09,
+    -5310.563
+   ],
+   "tris": 12,
+   "mats": [
+    "DefaultMaterial",
+    "Posters"
+   ]
+  },
+  {
+   "name": "indoor Right_enterance_Poster_7",
+   "group": "indoor Right_enterance_Poster_7",
+   "min": [
+    18929.615,
+    8.09,
+    -5310.637
+   ],
+   "max": [
+    18937.199,
+    12.09,
+    -5313.662
+   ],
+   "tris": 12,
+   "mats": [
+    "DefaultMaterial",
+    "Posters"
+   ]
+  },
+  {
+   "name": "indoor Right_enterance_Poster_23",
+   "group": "indoor Right_enterance_Poster_23",
+   "min": [
+    18990.166,
+    3.837,
+    -5421.402
+   ],
+   "max": [
+    18997.676,
+    7.837,
+    -5424.224
+   ],
+   "tris": 12,
+   "mats": [
+    "Posters"
+   ]
+  },
+  {
+   "name": "Outdoor Mid_enterance_Poster_8",
+   "group": "Outdoor Mid_enterance_Poster_8",
+   "min": [
+    18796.457,
+    0.8,
+    -5360.996
+   ],
+   "max": [
+    18803.098,
+    5.6,
+    -5363.503
+   ],
+   "tris": 2,
+   "mats": [
+    "Posters"
+   ]
+  },
+  {
+   "name": "indoor Right_enterance_Poster_9",
+   "group": "indoor Right_enterance_Poster_9",
+   "min": [
+    18946.266,
+    8.09,
+    -5304.439
+   ],
+   "max": [
+    18953.85,
+    12.09,
+    -5307.464
+   ],
+   "tris": 12,
+   "mats": [
+    "DefaultMaterial",
+    "Posters"
+   ]
+  },
+  {
+   "name": "indoor Right_enterance_Poster_21",
+   "group": "indoor Right_enterance_Poster_21",
+   "min": [
+    18974.789,
+    3.837,
+    -5427.126
+   ],
+   "max": [
+    18982.299,
+    7.837,
+    -5429.948
+   ],
+   "tris": 12,
+   "mats": [
+    "Posters"
+   ]
+  },
+  {
+   "name": "indoor Right_enterance_Poster_22",
+   "group": "indoor Right_enterance_Poster_22",
+   "min": [
+    18982.477,
+    3.837,
+    -5424.264
+   ],
+   "max": [
+    18989.986,
+    7.837,
+    -5427.086
+   ],
+   "tris": 12,
+   "mats": [
+    "Posters"
+   ]
+  },
+  {
+   "name": "indoor Right_enterance_Poster_20",
+   "group": "indoor Right_enterance_Poster_20",
+   "min": [
+    18967.1,
+    3.837,
+    -5429.989
+   ],
+   "max": [
+    18974.609,
+    7.837,
+    -5432.811
+   ],
+   "tris": 12,
+   "mats": [
+    "Posters"
+   ]
+  },
+  {
+   "name": "Outdoor left_enterance_Poster_0",
+   "group": "Outdoor left_enterance_Poster_0",
+   "min": [
+    18696.773,
+    3.795,
+    -5345.673
+   ],
+   "max": [
+    18701.459,
+    11.295,
+    -5347.417
+   ],
+   "tris": 2,
+   "mats": [
+    "Posters"
+   ]
+  },
+  {
+   "name": "indoor left_enterance_Poster_15",
+   "group": "indoor left_enterance_Poster_15",
+   "min": [
+    18732.916,
+    3.837,
+    -5517.162
+   ],
+   "max": [
+    18740.426,
+    7.837,
+    -5519.983
+   ],
+   "tris": 12,
+   "mats": [
+    "Posters"
+   ]
+  },
+  {
+   "name": "indoor left_enterance_Poster_6",
+   "group": "indoor left_enterance_Poster_6",
+   "min": [
+    18677.068,
+    0.75,
+    -5369.669
+   ],
+   "max": [
+    18692.725,
+    7.11,
+    -5392.778
+   ],
+   "tris": 8,
+   "mats": [
+    "Posters"
+   ]
+  },
+  {
+   "name": "indoor left_Screen_3",
+   "group": "indoor left_Screen_3",
+   "min": [
+    18714.826,
+    9.256,
+    -5429.072
+   ],
+   "max": [
+    18718.693,
+    11.356,
+    -5430.568
+   ],
+   "tris": 44,
+   "mats": [
+    "Blue",
+    "[0136_Charcoal]"
+   ]
+  },
+  {
+   "name": "indoor left_Screen_4",
+   "group": "indoor left_Screen_4",
+   "min": [
+    18714.85,
+    9.256,
+    -5429.138
+   ],
+   "max": [
+    18718.717,
+    11.356,
+    -5430.634
+   ],
+   "tris": 44,
+   "mats": [
+    "Blue",
+    "[0136_Charcoal]"
+   ]
+  },
+  {
+   "name": "indoor left_Screen_7",
+   "group": "indoor left_Screen_7",
+   "min": [
+    18732.57,
+    9.256,
+    -5476.741
+   ],
+   "max": [
+    18736.438,
+    11.356,
+    -5478.237
+   ],
+   "tris": 44,
+   "mats": [
+    "Blue",
+    "[0136_Charcoal]"
+   ]
+  },
+  {
+   "name": "indoor left_Screen_8",
+   "group": "indoor left_Screen_8",
+   "min": [
+    18732.594,
+    9.256,
+    -5476.806
+   ],
+   "max": [
+    18736.461,
+    11.356,
+    -5478.302
+   ],
+   "tris": 44,
+   "mats": [
+    "Blue",
+    "[0136_Charcoal]"
+   ]
+  },
+  {
+   "name": "indoor Mid_Screen_10",
+   "group": "indoor Mid_Screen_10",
+   "min": [
+    18764.871,
+    9.256,
+    -5343.726
+   ],
+   "max": [
+    18766.367,
+    11.356,
+    -5347.592
+   ],
+   "tris": 44,
+   "mats": [
+    "Blue",
+    "[0136_Charcoal]"
+   ]
+  },
+  {
+   "name": "indoor Mid_Screen_9",
+   "group": "indoor Mid_Screen_9",
+   "min": [
+    18764.938,
+    9.256,
+    -5343.701
+   ],
+   "max": [
+    18766.434,
+    11.356,
+    -5347.568
+   ],
+   "tris": 44,
+   "mats": [
+    "Blue",
+    "[0136_Charcoal]"
+   ]
+  },
+  {
+   "name": "indoor left_Screen_1",
+   "group": "indoor left_Screen_1",
+   "min": [
+    18705.955,
+    9.256,
+    -5405.238
+   ],
+   "max": [
+    18709.822,
+    11.356,
+    -5406.734
+   ],
+   "tris": 44,
+   "mats": [
+    "Blue",
+    "[0136_Charcoal]"
+   ]
+  },
+  {
+   "name": "indoor left_Screen_2",
+   "group": "indoor left_Screen_2",
+   "min": [
+    18705.979,
+    9.256,
+    -5405.303
+   ],
+   "max": [
+    18709.846,
+    11.356,
+    -5406.799
+   ],
+   "tris": 44,
+   "mats": [
+    "Blue",
+    "[0136_Charcoal]"
+   ]
+  },
+  {
+   "name": "indoor left_Screen_5",
+   "group": "indoor left_Screen_5",
+   "min": [
+    18723.699,
+    9.256,
+    -5452.906
+   ],
+   "max": [
+    18727.566,
+    11.356,
+    -5454.402
+   ],
+   "tris": 44,
+   "mats": [
+    "Blue",
+    "[0136_Charcoal]"
+   ]
+  },
+  {
+   "name": "indoor left_Screen_6",
+   "group": "indoor left_Screen_6",
+   "min": [
+    18723.723,
+    9.256,
+    -5452.972
+   ],
+   "max": [
+    18727.59,
+    11.356,
+    -5454.468
+   ],
+   "tris": 44,
+   "mats": [
+    "Blue",
+    "[0136_Charcoal]"
+   ]
+  },
+  {
+   "name": "indoor Right_Screen_3",
+   "group": "indoor Right_Screen_3",
+   "min": [
+    18949.004,
+    9.256,
+    -5341.901
+   ],
+   "max": [
+    18952.871,
+    11.356,
+    -5343.397
+   ],
+   "tris": 44,
+   "mats": [
+    "Blue",
+    "[0136_Charcoal]"
+   ]
+  },
+  {
+   "name": "indoor Right_Screen_4",
+   "group": "indoor Right_Screen_4",
+   "min": [
+    18949.027,
+    9.256,
+    -5341.967
+   ],
+   "max": [
+    18952.895,
+    11.356,
+    -5343.463
+   ],
+   "tris": 44,
+   "mats": [
+    "Blue",
+    "[0136_Charcoal]"
+   ]
+  },
+  {
+   "name": "indoor Mid_Screen_8",
+   "group": "indoor Mid_Screen_8",
+   "min": [
+    18800.305,
+    9.256,
+    -5330.536
+   ],
+   "max": [
+    18801.801,
+    11.356,
+    -5334.403
+   ],
+   "tris": 44,
+   "mats": [
+    "Blue",
+    "[0136_Charcoal]"
+   ]
+  },
+  {
+   "name": "indoor Mid_Screen_7",
+   "group": "indoor Mid_Screen_7",
+   "min": [
+    18800.371,
+    9.256,
+    -5330.512
+   ],
+   "max": [
+    18801.867,
+    11.356,
+    -5334.378
+   ],
+   "tris": 44,
+   "mats": [
+    "Blue",
+    "[0136_Charcoal]"
+   ]
+  },
+  {
+   "name": "indoor Mid_Screen_12",
+   "group": "indoor Mid_Screen_12",
+   "min": [
+    18729.439,
+    9.256,
+    -5356.915
+   ],
+   "max": [
+    18730.936,
+    11.356,
+    -5360.782
+   ],
+   "tris": 44,
+   "mats": [
+    "Blue",
+    "[0136_Charcoal]"
+   ]
+  },
+  {
+   "name": "indoor Mid_Screen_11",
+   "group": "indoor Mid_Screen_11",
+   "min": [
+    18729.506,
+    9.256,
+    -5356.891
+   ],
+   "max": [
+    18731.002,
+    11.356,
+    -5360.757
+   ],
+   "tris": 44,
+   "mats": [
+    "Blue",
+    "[0136_Charcoal]"
+   ]
+  },
+  {
+   "name": "indoor Mid_Screen_6",
+   "group": "indoor Mid_Screen_6",
+   "min": [
+    18835.736,
+    9.256,
+    -5317.347
+   ],
+   "max": [
+    18837.232,
+    11.356,
+    -5321.214
+   ],
+   "tris": 44,
+   "mats": [
+    "Blue",
+    "[0136_Charcoal]"
+   ]
+  },
+  {
+   "name": "indoor Mid_Screen_5",
+   "group": "indoor Mid_Screen_5",
+   "min": [
+    18835.803,
+    9.256,
+    -5317.323
+   ],
+   "max": [
+    18837.299,
+    11.356,
+    -5321.189
+   ],
+   "tris": 44,
+   "mats": [
+    "Blue",
+    "[0136_Charcoal]"
+   ]
+  },
+  {
+   "name": "indoor Mid_Screen_2",
+   "group": "indoor Mid_Screen_2",
+   "min": [
+    18906.6,
+    9.256,
+    -5290.968
+   ],
+   "max": [
+    18908.096,
+    11.356,
+    -5294.835
+   ],
+   "tris": 44,
+   "mats": [
+    "Blue",
+    "[0136_Charcoal]"
+   ]
+  },
+  {
+   "name": "indoor Mid_Screen_1",
+   "group": "indoor Mid_Screen_1",
+   "min": [
+    18906.666,
+    9.256,
+    -5290.944
+   ],
+   "max": [
+    18908.162,
+    11.356,
+    -5294.811
+   ],
+   "tris": 44,
+   "mats": [
+    "Blue",
+    "[0136_Charcoal]"
+   ]
+  },
+  {
+   "name": "indoor Mid_Screen_4",
+   "group": "indoor Mid_Screen_4",
+   "min": [
+    18871.168,
+    9.256,
+    -5304.158
+   ],
+   "max": [
+    18872.664,
+    11.356,
+    -5308.024
+   ],
+   "tris": 44,
+   "mats": [
+    "Blue",
+    "[0136_Charcoal]"
+   ]
+  },
+  {
+   "name": "indoor Mid_Screen_3",
+   "group": "indoor Mid_Screen_3",
+   "min": [
+    18871.234,
+    9.256,
+    -5304.133
+   ],
+   "max": [
+    18872.73,
+    11.356,
+    -5308.0
+   ],
+   "tris": 44,
+   "mats": [
+    "Blue",
+    "[0136_Charcoal]"
+   ]
+  },
+  {
+   "name": "indoor Right_Screen_7",
+   "group": "indoor Right_Screen_7",
+   "min": [
+    18966.748,
+    9.256,
+    -5389.57
+   ],
+   "max": [
+    18970.615,
+    11.356,
+    -5391.066
+   ],
+   "tris": 44,
+   "mats": [
+    "Blue",
+    "[0136_Charcoal]"
+   ]
+  },
+  {
+   "name": "indoor Right_Screen_8",
+   "group": "indoor Right_Screen_8",
+   "min": [
+    18966.771,
+    9.256,
+    -5389.635
+   ],
+   "max": [
+    18970.639,
+    11.356,
+    -5391.131
+   ],
+   "tris": 44,
+   "mats": [
+    "Blue",
+    "[0136_Charcoal]"
+   ]
+  },
+  {
+   "name": "indoor Right_Screen_1",
+   "group": "indoor Right_Screen_1",
+   "min": [
+    18940.131,
+    9.256,
+    -5318.067
+   ],
+   "max": [
+    18943.998,
+    11.356,
+    -5319.563
+   ],
+   "tris": 44,
+   "mats": [
+    "Blue",
+    "[0136_Charcoal]"
+   ]
+  },
+  {
+   "name": "indoor Right_Screen_2",
+   "group": "indoor Right_Screen_2",
+   "min": [
+    18940.154,
+    9.256,
+    -5318.133
+   ],
+   "max": [
+    18944.021,
+    11.356,
+    -5319.629
+   ],
+   "tris": 44,
+   "mats": [
+    "Blue",
+    "[0136_Charcoal]"
+   ]
+  },
+  {
+   "name": "indoor Right_Screen_5",
+   "group": "indoor Right_Screen_5",
+   "min": [
+    18957.875,
+    9.256,
+    -5365.736
+   ],
+   "max": [
+    18961.742,
+    11.356,
+    -5367.232
+   ],
+   "tris": 44,
+   "mats": [
+    "Blue",
+    "[0136_Charcoal]"
+   ]
+  },
+  {
+   "name": "indoor Right_Screen_6",
+   "group": "indoor Right_Screen_6",
+   "min": [
+    18957.898,
+    9.256,
+    -5365.801
+   ],
+   "max": [
+    18961.766,
+    11.356,
+    -5367.297
+   ],
+   "tris": 44,
+   "mats": [
+    "Blue",
+    "[0136_Charcoal]"
+   ]
+  },
+  {
+   "name": "Outdoor long screen enterance",
+   "group": "Outdoor long screen enterance",
+   "min": [
+    18664.059,
+    13.5,
+    -5254.993
+   ],
+   "max": [
+    18944.822,
+    17.742,
+    -5359.549
+   ],
+   "tris": 12,
+   "mats": [
+    "Blue.003"
+   ]
+  },
+  {
+   "name": "Outdoor Mid_Screen_enterance",
+   "group": "Outdoor Mid_Screen_enterance",
+   "min": [
+    18780.658,
+    0.75,
+    -5292.393
+   ],
+   "max": [
+    18807.205,
+    17.57,
+    -5303.485
+   ],
+   "tris": 44,
+   "mats": [
+    "Blue.002",
+    "Metal.001"
+   ]
+  },
+  {
+   "name": "Outdoor Right_Screen_enterance",
+   "group": "Outdoor Right_Screen_enterance",
+   "min": [
+    18890.209,
+    0.75,
+    -5251.613
+   ],
+   "max": [
+    18916.756,
+    17.57,
+    -5262.706
+   ],
+   "tris": 44,
+   "mats": [
+    "Blue.001",
+    "Metal.001"
+   ]
+  },
+  {
+   "name": "Outdoor left_Screen_enterance",
+   "group": "Outdoor left_Screen_enterance",
+   "min": [
+    18681.484,
+    0.75,
+    -5329.31
+   ],
+   "max": [
+    18708.031,
+    17.57,
+    -5340.402
+   ],
+   "tris": 44,
+   "mats": [
+    "Blue.001",
+    "Metal.001"
+   ]
+  },
+  {
+   "name": "Outdoor outdoor_left_screen",
+   "group": "Outdoor outdoor_left_screen",
+   "min": [
+    18742.211,
+    0.75,
+    -5325.389
+   ],
+   "max": [
+    18754.568,
+    13.25,
+    -5330.393
+   ],
+   "tris": 12,
+   "mats": [
+    "Blue.003",
+    "[0135_DarkGray].001"
+   ]
+  },
+  {
+   "name": "Outdoor outdoor_right_screen",
+   "group": "Outdoor outdoor_right_screen",
+   "min": [
+    18846.574,
+    0.75,
+    -5286.604
+   ],
+   "max": [
+    18858.932,
+    13.25,
+    -5291.607
+   ],
+   "tris": 12,
+   "mats": [
+    "Blue.003",
+    "[0135_DarkGray].001"
+   ]
+  }
+ ],
+ "signs": [
+  {
+   "name": "indoor Right_enterance_Poster_2",
+   "group": "indoor Right_enterance_Poster_2",
+   "label": "indoor Right_enterance_Poster_2",
+   "centre": [
+    18944.539,
+    1.95,
+    -5256.556
+   ],
+   "size": [
+    2.2,
+    2.4,
+    1.79
+   ],
+   "normal": [
+    0.937,
+    0.0,
+    0.349
+   ],
+   "mats": [
+    "Posters"
+   ]
+  },
+  {
+   "name": "indoor left_enterance_Poster_14",
+   "group": "indoor left_enterance_Poster_14",
+   "label": "indoor left_enterance_Poster_14",
+   "centre": [
+    18719.486,
+    1.955,
+    -5504.996
+   ],
+   "size": [
+    2.06,
+    2.4,
+    2.06
+   ],
+   "normal": [
+    -0.349,
+    0.0,
+    0.937
+   ],
+   "mats": [
+    "Posters"
+   ]
+  },
+  {
+   "name": "indoor Mid_enterance_Poster_2",
+   "group": "indoor Mid_enterance_Poster_2",
+   "label": "indoor Mid_enterance_Poster_2",
+   "centre": [
+    18882.809,
+    1.955,
+    -5330.181
+   ],
+   "size": [
+    8.48,
+    2.4,
+    4.12
+   ],
+   "normal": [
+    0.349,
+    0.0,
+    -0.937
+   ],
+   "mats": [
+    "Posters"
+   ]
+  },
+  {
+   "name": "indoor Mid_enterance_Poster_9",
+   "group": "indoor Mid_enterance_Poster_9",
+   "label": "indoor Mid_enterance_Poster_9",
+   "centre": [
+    18798.904,
+    1.955,
+    -5361.414
+   ],
+   "size": [
+    3.79,
+    2.4,
+    2.38
+   ],
+   "normal": [
+    0.349,
+    0.0,
+    -0.937
+   ],
+   "mats": [
+    "Posters"
+   ]
+  },
+  {
+   "name": "indoor Right_enterance_Poster_16",
+   "group": "indoor Right_enterance_Poster_16",
+   "label": "indoor Right_enterance_Poster_16",
+   "centre": [
+    18987.287,
+    1.95,
+    -5371.414
+   ],
+   "size": [
+    5.57,
+    2.4,
+    3.04
+   ],
+   "normal": [
+    0.937,
+    0.0,
+    0.349
+   ],
+   "mats": [
+    "Posters"
+   ]
+  },
+  {
+   "name": "indoor Right_enterance_Poster_14",
+   "group": "indoor Right_enterance_Poster_14",
+   "label": "indoor Right_enterance_Poster_14",
+   "centre": [
+    18976.781,
+    1.95,
+    -5343.172
+   ],
+   "size": [
+    2.2,
+    2.4,
+    1.79
+   ],
+   "normal": [
+    0.937,
+    0.0,
+    0.349
+   ],
+   "mats": [
+    "Posters"
+   ]
+  },
+  {
+   "name": "indoor left_enterance_Poster_10",
+   "group": "indoor left_enterance_Poster_10",
+   "label": "indoor left_enterance_Poster_10",
+   "centre": [
+    18691.336,
+    1.955,
+    -5429.368
+   ],
+   "size": [
+    2.81,
+    2.4,
+    2.34
+   ],
+   "normal": [
+    -0.937,
+    0.0,
+    -0.349
+   ],
+   "mats": [
+    "Painted Plaster (PGNP2V)",
+    "Posters"
+   ]
+  },
+  {
+   "name": "indoor Right_enterance_Poster_12",
+   "group": "indoor Right_enterance_Poster_12",
+   "label": "indoor Right_enterance_Poster_12",
+   "centre": [
+    18965.723,
+    1.95,
+    -5313.491
+   ],
+   "size": [
+    4.2,
+    2.4,
+    2.53
+   ],
+   "normal": [
+    0.937,
+    0.0,
+    0.349
+   ],
+   "mats": [
+    "Posters"
+   ]
+  },
+  {
+   "name": "indoor Right_enterance_Poster_11",
+   "group": "indoor Right_enterance_Poster_11",
+   "label": "indoor Right_enterance_Poster_11",
+   "centre": [
+    18920.336,
+    1.95,
+    -5329.265
+   ],
+   "size": [
+    4.66,
+    2.4,
+    2.71
+   ],
+   "normal": [
+    -0.937,
+    0.0,
+    -0.349
+   ],
+   "mats": [
+    "Posters"
+   ]
+  },
+  {
+   "name": "indoor Mid_enterance_Poster_3",
+   "group": "indoor Mid_enterance_Poster_3",
+   "label": "indoor Mid_enterance_Poster_3",
+   "centre": [
+    18835.477,
+    1.955,
+    -5347.8
+   ],
+   "size": [
+    3.79,
+    2.4,
+    2.38
+   ],
+   "normal": [
+    0.349,
+    0.0,
+    -0.937
+   ],
+   "mats": [
+    "Posters"
+   ]
+  },
+  {
+   "name": "indoor Right_enterance_Poster_15",
+   "group": "indoor Right_enterance_Poster_15",
+   "label": "indoor Right_enterance_Poster_15",
+   "centre": [
+    18940.184,
+    1.95,
+    -5382.586
+   ],
+   "size": [
+    4.17,
+    2.4,
+    2.52
+   ],
+   "normal": [
+    -0.937,
+    0.0,
+    -0.349
+   ],
+   "mats": [
+    "Posters"
+   ]
+  },
+  {
+   "name": "indoor Right_enterance_Poster_17",
+   "group": "indoor Right_enterance_Poster_17",
+   "label": "indoor Right_enterance_Poster_17",
+   "centre": [
+    18992.074,
+    1.95,
+    -5384.275
+   ],
+   "size": [
+    2.2,
+    2.4,
+    1.79
+   ],
+   "normal": [
+    0.937,
+    0.0,
+    0.349
+   ],
+   "mats": [
+    "Posters"
+   ]
+  },
+  {
+   "name": "indoor Right_enterance_Poster_18",
+   "group": "indoor Right_enterance_Poster_18",
+   "label": "indoor Right_enterance_Poster_18",
+   "centre": [
+    18955.781,
+    1.95,
+    -5424.485
+   ],
+   "size": [
+    2.39,
+    2.4,
+    1.86
+   ],
+   "normal": [
+    -0.937,
+    0.0,
+    -0.349
+   ],
+   "mats": [
+    "Posters"
+   ]
+  },
+  {
+   "name": "indoor left_enterance_Poster_8",
+   "group": "indoor left_enterance_Poster_8",
+   "label": "indoor left_enterance_Poster_8",
+   "centre": [
+    18681.363,
+    1.955,
+    -5402.576
+   ],
+   "size": [
+    2.06,
+    2.4,
+    2.06
+   ],
+   "normal": [
+    -0.349,
+    0.0,
+    0.937
+   ],
+   "mats": [
+    "Posters"
+   ]
+  },
+  {
+   "name": "indoor left_enterance_Poster_12",
+   "group": "indoor left_enterance_Poster_12",
+   "label": "indoor left_enterance_Poster_12",
+   "centre": [
+    18744.346,
+    1.955,
+    -5435.613
+   ],
+   "size": [
+    2.06,
+    2.4,
+    2.06
+   ],
+   "normal": [
+    0.937,
+    0.0,
+    0.349
+   ],
+   "mats": [
+    "Posters"
+   ]
+  },
+  {
+   "name": "indoor Mid_enterance_Poster_10",
+   "group": "indoor Mid_enterance_Poster_10",
+   "label": "indoor Mid_enterance_Poster_10",
+   "centre": [
+    18765.758,
+    1.955,
+    -5373.755
+   ],
+   "size": [
+    8.29,
+    2.4,
+    4.05
+   ],
+   "normal": [
+    0.349,
+    0.0,
+    -0.937
+   ],
+   "mats": [
+    "Posters"
+   ]
+  },
+  {
+   "name": "indoor left_enterance_Poster_7",
+   "group": "indoor left_enterance_Poster_7",
+   "label": "indoor left_enterance_Poster_7",
+   "centre": [
+    18727.25,
+    1.955,
+    -5389.686
+   ],
+   "size": [
+    2.06,
+    2.4,
+    2.06
+   ],
+   "normal": [
+    0.937,
+    0.0,
+    0.349
+   ],
+   "mats": [
+    "Posters"
+   ]
+  },
+  {
+   "name": "indoor Right_enterance_Poster_13",
+   "group": "indoor Right_enterance_Poster_13",
+   "label": "indoor Right_enterance_Poster_13",
+   "centre": [
+    18928.404,
+    1.95,
+    -5350.94
+   ],
+   "size": [
+    2.13,
+    2.4,
+    1.76
+   ],
+   "normal": [
+    -0.937,
+    0.0,
+    -0.349
+   ],
+   "mats": [
+    "Posters"
+   ]
+  },
+  {
+   "name": "indoor Right_enterance_Poster_10",
+   "group": "indoor Right_enterance_Poster_10",
+   "label": "indoor Right_enterance_Poster_10",
+   "centre": [
+    18916.775,
+    1.95,
+    -5319.077
+   ],
+   "size": [
+    2.13,
+    2.4,
+    1.76
+   ],
+   "normal": [
+    -0.937,
+    0.0,
+    -0.349
+   ],
+   "mats": [
+    "Posters"
+   ]
+  },
+  {
+   "name": "indoor left_enterance_Poster_9",
+   "group": "indoor left_enterance_Poster_9",
+   "label": "indoor left_enterance_Poster_9",
+   "centre": [
+    18731.547,
+    1.955,
+    -5401.227
+   ],
+   "size": [
+    6.93,
+    2.4,
+    3.87
+   ],
+   "normal": [
+    0.937,
+    0.0,
+    0.349
+   ],
+   "mats": [
+    "Posters"
+   ]
+  },
+  {
+   "name": "indoor left_enterance_Poster_13",
+   "group": "indoor left_enterance_Poster_13",
+   "label": "indoor left_enterance_Poster_13",
+   "centre": [
+    18756.16,
+    1.955,
+    -5467.352
+   ],
+   "size": [
+    4.33,
+    2.4,
+    2.91
+   ],
+   "normal": [
+    0.937,
+    0.0,
+    0.349
+   ],
+   "mats": [
+    "Posters"
+   ]
+  },
+  {
+   "name": "indoor Right_enterance_Poster_19",
+   "group": "indoor Right_enterance_Poster_19",
+   "label": "indoor Right_enterance_Poster_19",
+   "centre": [
+    19001.398,
+    1.95,
+    -5409.33
+   ],
+   "size": [
+    2.2,
+    2.4,
+    1.79
+   ],
+   "normal": [
+    0.937,
+    0.0,
+    0.349
+   ],
+   "mats": [
+    "Posters"
+   ]
+  },
+  {
+   "name": "indoor left_enterance_Poster_11",
+   "group": "indoor left_enterance_Poster_11",
+   "label": "indoor left_enterance_Poster_11",
+   "centre": [
+    18741.553,
+    1.955,
+    -5428.11
+   ],
+   "size": [
+    2.06,
+    2.4,
+    2.06
+   ],
+   "normal": [
+    0.937,
+    0.0,
+    0.349
+   ],
+   "mats": [
+    "Posters"
+   ]
+  },
+  {
+   "name": "Outdoor Pink_Poster_Between_Right&Mid_Enterence",
+   "group": "Outdoor Pink_Poster_Between_Right&Mid_Enterence",
+   "label": "Outdoor Pink_Poster_Between_Right&Mid_Enterence",
+   "centre": [
+    18853.109,
+    7.114,
+    -5289.105
+   ],
+   "size": [
+    84.78,
+    12.73,
+    31.56
+   ],
+   "normal": [
+    -0.349,
+    0.0,
+    0.937
+   ],
+   "mats": [
+    "Posters"
+   ]
+  },
+  {
+   "name": "outdoor Pink_Poster_Between_Mid&left_Enterence",
+   "group": "outdoor Pink_Poster_Between_Mid&left_Enterence",
+   "label": "outdoor Pink_Poster_Between_Mid&left_Enterence",
+   "centre": [
+    18748.609,
+    7.115,
+    -5328.005
+   ],
+   "size": [
+    74.48,
+    12.73,
+    27.73
+   ],
+   "normal": [
+    -0.349,
+    0.0,
+    0.937
+   ],
+   "mats": [
+    "Posters"
+   ]
+  },
+  {
+   "name": "indoor left_enterance_Poster_5",
+   "group": "indoor left_enterance_Poster_5",
+   "label": "indoor left_enterance_Poster_5",
+   "centre": [
+    18726.908,
+    2.5,
+    -5383.652
+   ],
+   "size": [
+    1.54,
+    3.5,
+    1.54
+   ],
+   "normal": [
+    -0.349,
+    0.0,
+    0.937
+   ],
+   "mats": [
+    "DefaultMaterial",
+    "Posters"
+   ]
+  },
+  {
+   "name": "indoor left_enterance_Poster_2",
+   "group": "indoor left_enterance_Poster_2",
+   "label": "indoor left_enterance_Poster_2",
+   "centre": [
+    18717.656,
+    2.5,
+    -5358.797
+   ],
+   "size": [
+    1.54,
+    3.5,
+    1.54
+   ],
+   "normal": [
+    -0.349,
+    0.0,
+    0.937
+   ],
+   "mats": [
+    "DefaultMaterial",
+    "Posters"
+   ]
+  },
+  {
+   "name": "indoor Right_enterance_Poster_3",
+   "group": "indoor Right_enterance_Poster_3",
+   "label": "indoor Right_enterance_Poster_3",
+   "centre": [
+    18920.824,
+    2.5,
+    -5316.543
+   ],
+   "size": [
+    1.54,
+    3.5,
+    1.54
+   ],
+   "normal": [
+    -0.349,
+    0.0,
+    0.937
+   ],
+   "mats": [
+    "DefaultMaterial",
+    "Posters"
+   ]
+  },
+  {
+   "name": "indoor left_enterance_Poster_3",
+   "group": "indoor left_enterance_Poster_3",
+   "label": "indoor left_enterance_Poster_3",
+   "centre": [
+    18720.74,
+    2.5,
+    -5367.083
+   ],
+   "size": [
+    1.54,
+    3.5,
+    1.54
+   ],
+   "normal": [
+    -0.349,
+    0.0,
+    0.937
+   ],
+   "mats": [
+    "DefaultMaterial",
+    "Posters"
+   ]
+  },
+  {
+   "name": "indoor left_enterance_Poster_4",
+   "group": "indoor left_enterance_Poster_4",
+   "label": "indoor left_enterance_Poster_4",
+   "centre": [
+    18723.824,
+    2.5,
+    -5375.367
+   ],
+   "size": [
+    1.54,
+    3.5,
+    1.54
+   ],
+   "normal": [
+    -0.349,
+    0.0,
+    0.937
+   ],
+   "mats": [
+    "DefaultMaterial",
+    "Posters"
+   ]
+  },
+  {
+   "name": "indoor Right_enterance_poster_5",
+   "group": "indoor Right_enterance_poster_5",
+   "label": "indoor Right_enterance_poster_5",
+   "centre": [
+    18937.475,
+    2.5,
+    -5310.345
+   ],
+   "size": [
+    1.54,
+    3.5,
+    1.54
+   ],
+   "normal": [
+    -0.349,
+    0.0,
+    0.937
+   ],
+   "mats": [
+    "DefaultMaterial",
+    "Posters"
+   ]
+  },
+  {
+   "name": "indoor left_enterance_Poster_1",
+   "group": "indoor left_enterance_Poster_1",
+   "label": "indoor left_enterance_Poster_1",
+   "centre": [
+    18714.572,
+    2.5,
+    -5350.512
+   ],
+   "size": [
+    1.54,
+    3.5,
+    1.54
+   ],
+   "normal": [
+    -0.349,
+    0.0,
+    0.937
+   ],
+   "mats": [
+    "DefaultMaterial",
+    "Posters"
+   ]
+  },
+  {
+   "name": "indoor Right_enterance_Poster_4",
+   "group": "indoor Right_enterance_Poster_4",
+   "label": "indoor Right_enterance_Poster_4",
+   "centre": [
+    18929.15,
+    2.5,
+    -5313.444
+   ],
+   "size": [
+    1.54,
+    3.5,
+    1.54
+   ],
+   "normal": [
+    -0.349,
+    0.0,
+    0.937
+   ],
+   "mats": [
+    "DefaultMaterial",
+    "Posters"
+   ]
+  },
+  {
+   "name": "Outdoor Mid_enterance_Poster_5",
+   "group": "Outdoor Mid_enterance_Poster_5",
+   "label": "Outdoor Mid_enterance_Poster_5",
+   "centre": [
+    18825.08,
+    3.2,
+    -5352.831
+   ],
+   "size": [
+    6.64,
+    4.8,
+    2.51
+   ],
+   "normal": [
+    -0.353,
+    0.0,
+    0.936
+   ],
+   "mats": [
+    "Posters"
+   ]
+  },
+  {
+   "name": "indoor Right_enterance_Poster_6",
+   "group": "indoor Right_enterance_Poster_6",
+   "label": "indoor Right_enterance_Poster_6",
+   "centre": [
+    18925.082,
+    10.09,
+    -5315.249
+   ],
+   "size": [
+    7.58,
+    4.0,
+    3.03
+   ],
+   "normal": [
+    -0.349,
+    0.0,
+    0.937
+   ],
+   "mats": [
+    "DefaultMaterial",
+    "Posters"
+   ]
+  },
+  {
+   "name": "Outdoor Right_enterance_Poster_1",
+   "group": "Outdoor Right_enterance_Poster_1",
+   "label": "Outdoor Right_enterance_Poster_1",
+   "centre": [
+    18907.84,
+    7.545,
+    -5268.848
+   ],
+   "size": [
+    4.69,
+    7.5,
+    1.74
+   ],
+   "normal": [
+    -0.349,
+    0.0,
+    0.937
+   ],
+   "mats": [
+    "Posters"
+   ]
+  },
+  {
+   "name": "Outdoor Mid_enterance_Poster_7",
+   "group": "Outdoor Mid_enterance_Poster_7",
+   "label": "Outdoor Mid_enterance_Poster_7",
+   "centre": [
+    18808.211,
+    3.2,
+    -5359.11
+   ],
+   "size": [
+    6.64,
+    4.8,
+    2.51
+   ],
+   "normal": [
+    -0.353,
+    0.0,
+    0.936
+   ],
+   "mats": [
+    "Posters"
+   ]
+  },
+  {
+   "name": "indoor left_enterance_Poster_17",
+   "group": "indoor left_enterance_Poster_17",
+   "label": "indoor left_enterance_Poster_17",
+   "centre": [
+    18752.051,
+    5.837,
+    -5512.848
+   ],
+   "size": [
+    7.51,
+    4.0,
+    2.82
+   ],
+   "normal": [
+    -0.349,
+    0.0,
+    0.937
+   ],
+   "mats": [
+    "Posters"
+   ]
+  },
+  {
+   "name": "Outdoor Mid_enterance_Poster_4",
+   "group": "Outdoor Mid_enterance_Poster_4",
+   "label": "Outdoor Mid_enterance_Poster_4",
+   "centre": [
+    18833.516,
+    3.2,
+    -5349.691
+   ],
+   "size": [
+    6.64,
+    4.8,
+    2.51
+   ],
+   "normal": [
+    -0.353,
+    0.0,
+    0.936
+   ],
+   "mats": [
+    "Posters"
+   ]
+  },
+  {
+   "name": "Outdoor Mid_enterance_Poster_6",
+   "group": "Outdoor Mid_enterance_Poster_6",
+   "label": "Outdoor Mid_enterance_Poster_6",
+   "centre": [
+    18816.646,
+    3.2,
+    -5355.97
+   ],
+   "size": [
+    6.64,
+    4.8,
+    2.51
+   ],
+   "normal": [
+    -0.353,
+    0.0,
+    0.936
+   ],
+   "mats": [
+    "Posters"
+   ]
+  },
+  {
+   "name": "Outdoor Mid_enterance_Poster_1",
+   "group": "Outdoor Mid_enterance_Poster_1",
+   "label": "Outdoor Mid_enterance_Poster_1",
+   "centre": [
+    18798.348,
+    7.545,
+    -5309.607
+   ],
+   "size": [
+    4.69,
+    7.5,
+    1.74
+   ],
+   "normal": [
+    -0.349,
+    0.0,
+    0.937
+   ],
+   "mats": [
+    "Posters"
+   ]
+  },
+  {
+   "name": "indoor left_enterance_Poster_18",
+   "group": "indoor left_enterance_Poster_18",
+   "label": "indoor left_enterance_Poster_18",
+   "centre": [
+    18759.738,
+    5.837,
+    -5509.985
+   ],
+   "size": [
+    7.51,
+    4.0,
+    2.82
+   ],
+   "normal": [
+    -0.349,
+    0.0,
+    0.937
+   ],
+   "mats": [
+    "Posters"
+   ]
+  },
+  {
+   "name": "indoor left_enterance_Poster_16",
+   "group": "indoor left_enterance_Poster_16",
+   "label": "indoor left_enterance_Poster_16",
+   "centre": [
+    18744.359,
+    5.837,
+    -5515.71
+   ],
+   "size": [
+    7.51,
+    4.0,
+    2.82
+   ],
+   "normal": [
+    -0.349,
+    0.0,
+    0.937
+   ],
+   "mats": [
+    "Posters"
+   ]
+  },
+  {
+   "name": "indoor Right_enterance_Poster_8",
+   "group": "indoor Right_enterance_Poster_8",
+   "label": "indoor Right_enterance_Poster_8",
+   "centre": [
+    18941.734,
+    10.09,
+    -5309.051
+   ],
+   "size": [
+    7.58,
+    4.0,
+    3.03
+   ],
+   "normal": [
+    -0.349,
+    0.0,
+    0.937
+   ],
+   "mats": [
+    "DefaultMaterial",
+    "Posters"
+   ]
+  },
+  {
+   "name": "indoor Right_enterance_Poster_7",
+   "group": "indoor Right_enterance_Poster_7",
+   "label": "indoor Right_enterance_Poster_7",
+   "centre": [
+    18933.406,
+    10.09,
+    -5312.149
+   ],
+   "size": [
+    7.58,
+    4.0,
+    3.03
+   ],
+   "normal": [
+    -0.349,
+    0.0,
+    0.937
+   ],
+   "mats": [
+    "DefaultMaterial",
+    "Posters"
+   ]
+  },
+  {
+   "name": "indoor Right_enterance_Poster_23",
+   "group": "indoor Right_enterance_Poster_23",
+   "label": "indoor Right_enterance_Poster_23",
+   "centre": [
+    18993.922,
+    5.837,
+    -5422.812
+   ],
+   "size": [
+    7.51,
+    4.0,
+    2.82
+   ],
+   "normal": [
+    -0.349,
+    0.0,
+    0.937
+   ],
+   "mats": [
+    "Posters"
+   ]
+  },
+  {
+   "name": "Outdoor Mid_enterance_Poster_8",
+   "group": "Outdoor Mid_enterance_Poster_8",
+   "label": "Outdoor Mid_enterance_Poster_8",
+   "centre": [
+    18799.777,
+    3.2,
+    -5362.25
+   ],
+   "size": [
+    6.64,
+    4.8,
+    2.51
+   ],
+   "normal": [
+    -0.353,
+    0.0,
+    0.936
+   ],
+   "mats": [
+    "Posters"
+   ]
+  },
+  {
+   "name": "indoor Right_enterance_Poster_9",
+   "group": "indoor Right_enterance_Poster_9",
+   "label": "indoor Right_enterance_Poster_9",
+   "centre": [
+    18950.059,
+    10.09,
+    -5305.952
+   ],
+   "size": [
+    7.58,
+    4.0,
+    3.03
+   ],
+   "normal": [
+    -0.349,
+    0.0,
+    0.937
+   ],
+   "mats": [
+    "DefaultMaterial",
+    "Posters"
+   ]
+  },
+  {
+   "name": "indoor Right_enterance_Poster_21",
+   "group": "indoor Right_enterance_Poster_21",
+   "label": "indoor Right_enterance_Poster_21",
+   "centre": [
+    18978.543,
+    5.837,
+    -5428.537
+   ],
+   "size": [
+    7.51,
+    4.0,
+    2.82
+   ],
+   "normal": [
+    -0.349,
+    0.0,
+    0.937
+   ],
+   "mats": [
+    "Posters"
+   ]
+  },
+  {
+   "name": "indoor Right_enterance_Poster_22",
+   "group": "indoor Right_enterance_Poster_22",
+   "label": "indoor Right_enterance_Poster_22",
+   "centre": [
+    18986.23,
+    5.837,
+    -5425.675
+   ],
+   "size": [
+    7.51,
+    4.0,
+    2.82
+   ],
+   "normal": [
+    -0.349,
+    0.0,
+    0.937
+   ],
+   "mats": [
+    "Posters"
+   ]
+  },
+  {
+   "name": "indoor Right_enterance_Poster_20",
+   "group": "indoor Right_enterance_Poster_20",
+   "label": "indoor Right_enterance_Poster_20",
+   "centre": [
+    18970.855,
+    5.837,
+    -5431.399
+   ],
+   "size": [
+    7.51,
+    4.0,
+    2.82
+   ],
+   "normal": [
+    -0.349,
+    0.0,
+    0.937
+   ],
+   "mats": [
+    "Posters"
+   ]
+  },
+  {
+   "name": "Outdoor left_enterance_Poster_0",
+   "group": "Outdoor left_enterance_Poster_0",
+   "label": "Outdoor left_enterance_Poster_0",
+   "centre": [
+    18699.117,
+    7.545,
+    -5346.545
+   ],
+   "size": [
+    4.69,
+    7.5,
+    1.74
+   ],
+   "normal": [
+    -0.349,
+    0.0,
+    0.937
+   ],
+   "mats": [
+    "Posters"
+   ]
+  },
+  {
+   "name": "indoor left_enterance_Poster_15",
+   "group": "indoor left_enterance_Poster_15",
+   "label": "indoor left_enterance_Poster_15",
+   "centre": [
+    18736.672,
+    5.837,
+    -5518.572
+   ],
+   "size": [
+    7.51,
+    4.0,
+    2.82
+   ],
+   "normal": [
+    -0.349,
+    0.0,
+    0.937
+   ],
+   "mats": [
+    "Posters"
+   ]
+  },
+  {
+   "name": "indoor left_enterance_Poster_6",
+   "group": "indoor left_enterance_Poster_6",
+   "label": "indoor left_enterance_Poster_6",
+   "centre": [
+    18684.896,
+    3.93,
+    -5381.224
+   ],
+   "size": [
+    23.11,
+    6.36,
+    15.66
+   ],
+   "normal": [
+    0.937,
+    0.0,
+    0.349
+   ],
+   "mats": [
+    "Posters"
+   ]
+  },
+  {
+   "name": "indoor left_Screen_3",
+   "group": "indoor left_Screen_3",
+   "label": "indoor left_Screen_3",
+   "centre": [
+    18716.76,
+    10.306,
+    -5429.82
+   ],
+   "size": [
+    3.87,
+    2.1,
+    1.5
+   ],
+   "normal": [
+    -0.349,
+    -0.0,
+    0.937
+   ],
+   "mats": [
+    "Blue",
+    "[0136_Charcoal]"
+   ]
+  },
+  {
+   "name": "indoor left_Screen_4",
+   "group": "indoor left_Screen_4",
+   "label": "indoor left_Screen_4",
+   "centre": [
+    18716.783,
+    10.306,
+    -5429.886
+   ],
+   "size": [
+    3.87,
+    2.1,
+    1.5
+   ],
+   "normal": [
+    0.349,
+    0.0,
+    -0.937
+   ],
+   "mats": [
+    "Blue",
+    "[0136_Charcoal]"
+   ]
+  },
+  {
+   "name": "indoor left_Screen_7",
+   "group": "indoor left_Screen_7",
+   "label": "indoor left_Screen_7",
+   "centre": [
+    18734.504,
+    10.306,
+    -5477.489
+   ],
+   "size": [
+    3.87,
+    2.1,
+    1.5
+   ],
+   "normal": [
+    -0.349,
+    -0.0,
+    0.937
+   ],
+   "mats": [
+    "Blue",
+    "[0136_Charcoal]"
+   ]
+  },
+  {
+   "name": "indoor left_Screen_8",
+   "group": "indoor left_Screen_8",
+   "label": "indoor left_Screen_8",
+   "centre": [
+    18734.527,
+    10.306,
+    -5477.554
+   ],
+   "size": [
+    3.87,
+    2.1,
+    1.5
+   ],
+   "normal": [
+    0.349,
+    0.0,
+    -0.937
+   ],
+   "mats": [
+    "Blue",
+    "[0136_Charcoal]"
+   ]
+  },
+  {
+   "name": "indoor Mid_Screen_10",
+   "group": "indoor Mid_Screen_10",
+   "label": "indoor Mid_Screen_10",
+   "centre": [
+    18765.619,
+    10.306,
+    -5345.659
+   ],
+   "size": [
+    3.87,
+    2.1,
+    1.5
+   ],
+   "normal": [
+    -0.937,
+    -0.0,
+    -0.349
+   ],
+   "mats": [
+    "Blue",
+    "[0136_Charcoal]"
+   ]
+  },
+  {
+   "name": "indoor Mid_Screen_9",
+   "group": "indoor Mid_Screen_9",
+   "label": "indoor Mid_Screen_9",
+   "centre": [
+    18765.686,
+    10.306,
+    -5345.635
+   ],
+   "size": [
+    3.87,
+    2.1,
+    1.5
+   ],
+   "normal": [
+    0.937,
+    0.0,
+    0.349
+   ],
+   "mats": [
+    "Blue",
+    "[0136_Charcoal]"
+   ]
+  },
+  {
+   "name": "indoor left_Screen_1",
+   "group": "indoor left_Screen_1",
+   "label": "indoor left_Screen_1",
+   "centre": [
+    18707.889,
+    10.306,
+    -5405.986
+   ],
+   "size": [
+    3.87,
+    2.1,
+    1.5
+   ],
+   "normal": [
+    -0.349,
+    -0.0,
+    0.937
+   ],
+   "mats": [
+    "Blue",
+    "[0136_Charcoal]"
+   ]
+  },
+  {
+   "name": "indoor left_Screen_2",
+   "group": "indoor left_Screen_2",
+   "label": "indoor left_Screen_2",
+   "centre": [
+    18707.912,
+    10.306,
+    -5406.051
+   ],
+   "size": [
+    3.87,
+    2.1,
+    1.5
+   ],
+   "normal": [
+    0.349,
+    0.0,
+    -0.937
+   ],
+   "mats": [
+    "Blue",
+    "[0136_Charcoal]"
+   ]
+  },
+  {
+   "name": "indoor left_Screen_5",
+   "group": "indoor left_Screen_5",
+   "label": "indoor left_Screen_5",
+   "centre": [
+    18725.633,
+    10.306,
+    -5453.654
+   ],
+   "size": [
+    3.87,
+    2.1,
+    1.5
+   ],
+   "normal": [
+    -0.349,
+    -0.0,
+    0.937
+   ],
+   "mats": [
+    "Blue",
+    "[0136_Charcoal]"
+   ]
+  },
+  {
+   "name": "indoor left_Screen_6",
+   "group": "indoor left_Screen_6",
+   "label": "indoor left_Screen_6",
+   "centre": [
+    18725.656,
+    10.306,
+    -5453.72
+   ],
+   "size": [
+    3.87,
+    2.1,
+    1.5
+   ],
+   "normal": [
+    0.349,
+    0.0,
+    -0.937
+   ],
+   "mats": [
+    "Blue",
+    "[0136_Charcoal]"
+   ]
+  },
+  {
+   "name": "indoor Right_Screen_3",
+   "group": "indoor Right_Screen_3",
+   "label": "indoor Right_Screen_3",
+   "centre": [
+    18950.938,
+    10.306,
+    -5342.649
+   ],
+   "size": [
+    3.87,
+    2.1,
+    1.5
+   ],
+   "normal": [
+    -0.349,
+    -0.0,
+    0.937
+   ],
+   "mats": [
+    "Blue",
+    "[0136_Charcoal]"
+   ]
+  },
+  {
+   "name": "indoor Right_Screen_4",
+   "group": "indoor Right_Screen_4",
+   "label": "indoor Right_Screen_4",
+   "centre": [
+    18950.961,
+    10.306,
+    -5342.715
+   ],
+   "size": [
+    3.87,
+    2.1,
+    1.5
+   ],
+   "normal": [
+    0.349,
+    0.0,
+    -0.937
+   ],
+   "mats": [
+    "Blue",
+    "[0136_Charcoal]"
+   ]
+  },
+  {
+   "name": "indoor Mid_Screen_8",
+   "group": "indoor Mid_Screen_8",
+   "label": "indoor Mid_Screen_8",
+   "centre": [
+    18801.053,
+    10.306,
+    -5332.47
+   ],
+   "size": [
+    3.87,
+    2.1,
+    1.5
+   ],
+   "normal": [
+    -0.937,
+    -0.0,
+    -0.349
+   ],
+   "mats": [
+    "Blue",
+    "[0136_Charcoal]"
+   ]
+  },
+  {
+   "name": "indoor Mid_Screen_7",
+   "group": "indoor Mid_Screen_7",
+   "label": "indoor Mid_Screen_7",
+   "centre": [
+    18801.119,
+    10.306,
+    -5332.445
+   ],
+   "size": [
+    3.87,
+    2.1,
+    1.5
+   ],
+   "normal": [
+    0.937,
+    0.0,
+    0.349
+   ],
+   "mats": [
+    "Blue",
+    "[0136_Charcoal]"
+   ]
+  },
+  {
+   "name": "indoor Mid_Screen_12",
+   "group": "indoor Mid_Screen_12",
+   "label": "indoor Mid_Screen_12",
+   "centre": [
+    18730.188,
+    10.306,
+    -5358.849
+   ],
+   "size": [
+    3.87,
+    2.1,
+    1.5
+   ],
+   "normal": [
+    -0.937,
+    -0.0,
+    -0.349
+   ],
+   "mats": [
+    "Blue",
+    "[0136_Charcoal]"
+   ]
+  },
+  {
+   "name": "indoor Mid_Screen_11",
+   "group": "indoor Mid_Screen_11",
+   "label": "indoor Mid_Screen_11",
+   "centre": [
+    18730.254,
+    10.306,
+    -5358.824
+   ],
+   "size": [
+    3.87,
+    2.1,
+    1.5
+   ],
+   "normal": [
+    0.937,
+    0.0,
+    0.349
+   ],
+   "mats": [
+    "Blue",
+    "[0136_Charcoal]"
+   ]
+  },
+  {
+   "name": "indoor Mid_Screen_6",
+   "group": "indoor Mid_Screen_6",
+   "label": "indoor Mid_Screen_6",
+   "centre": [
+    18836.484,
+    10.306,
+    -5319.28
+   ],
+   "size": [
+    3.87,
+    2.1,
+    1.5
+   ],
+   "normal": [
+    -0.937,
+    -0.0,
+    -0.349
+   ],
+   "mats": [
+    "Blue",
+    "[0136_Charcoal]"
+   ]
+  },
+  {
+   "name": "indoor Mid_Screen_5",
+   "group": "indoor Mid_Screen_5",
+   "label": "indoor Mid_Screen_5",
+   "centre": [
+    18836.551,
+    10.306,
+    -5319.256
+   ],
+   "size": [
+    3.87,
+    2.1,
+    1.5
+   ],
+   "normal": [
+    0.937,
+    0.0,
+    0.349
+   ],
+   "mats": [
+    "Blue",
+    "[0136_Charcoal]"
+   ]
+  },
+  {
+   "name": "indoor Mid_Screen_2",
+   "group": "indoor Mid_Screen_2",
+   "label": "indoor Mid_Screen_2",
+   "centre": [
+    18907.348,
+    10.306,
+    -5292.901
+   ],
+   "size": [
+    3.87,
+    2.1,
+    1.5
+   ],
+   "normal": [
+    -0.937,
+    -0.0,
+    -0.349
+   ],
+   "mats": [
+    "Blue",
+    "[0136_Charcoal]"
+   ]
+  },
+  {
+   "name": "indoor Mid_Screen_1",
+   "group": "indoor Mid_Screen_1",
+   "label": "indoor Mid_Screen_1",
+   "centre": [
+    18907.414,
+    10.306,
+    -5292.877
+   ],
+   "size": [
+    3.87,
+    2.1,
+    1.5
+   ],
+   "normal": [
+    0.937,
+    0.0,
+    0.349
+   ],
+   "mats": [
+    "Blue",
+    "[0136_Charcoal]"
+   ]
+  },
+  {
+   "name": "indoor Mid_Screen_4",
+   "group": "indoor Mid_Screen_4",
+   "label": "indoor Mid_Screen_4",
+   "centre": [
+    18871.916,
+    10.306,
+    -5306.091
+   ],
+   "size": [
+    3.87,
+    2.1,
+    1.5
+   ],
+   "normal": [
+    -0.937,
+    -0.0,
+    -0.349
+   ],
+   "mats": [
+    "Blue",
+    "[0136_Charcoal]"
+   ]
+  },
+  {
+   "name": "indoor Mid_Screen_3",
+   "group": "indoor Mid_Screen_3",
+   "label": "indoor Mid_Screen_3",
+   "centre": [
+    18871.982,
+    10.306,
+    -5306.066
+   ],
+   "size": [
+    3.87,
+    2.1,
+    1.5
+   ],
+   "normal": [
+    0.937,
+    0.0,
+    0.349
+   ],
+   "mats": [
+    "Blue",
+    "[0136_Charcoal]"
+   ]
+  },
+  {
+   "name": "indoor Right_Screen_7",
+   "group": "indoor Right_Screen_7",
+   "label": "indoor Right_Screen_7",
+   "centre": [
+    18968.682,
+    10.306,
+    -5390.318
+   ],
+   "size": [
+    3.87,
+    2.1,
+    1.5
+   ],
+   "normal": [
+    -0.349,
+    -0.0,
+    0.937
+   ],
+   "mats": [
+    "Blue",
+    "[0136_Charcoal]"
+   ]
+  },
+  {
+   "name": "indoor Right_Screen_8",
+   "group": "indoor Right_Screen_8",
+   "label": "indoor Right_Screen_8",
+   "centre": [
+    18968.705,
+    10.306,
+    -5390.383
+   ],
+   "size": [
+    3.87,
+    2.1,
+    1.5
+   ],
+   "normal": [
+    0.349,
+    0.0,
+    -0.937
+   ],
+   "mats": [
+    "Blue",
+    "[0136_Charcoal]"
+   ]
+  },
+  {
+   "name": "indoor Right_Screen_1",
+   "group": "indoor Right_Screen_1",
+   "label": "indoor Right_Screen_1",
+   "centre": [
+    18942.064,
+    10.306,
+    -5318.815
+   ],
+   "size": [
+    3.87,
+    2.1,
+    1.5
+   ],
+   "normal": [
+    -0.349,
+    -0.0,
+    0.937
+   ],
+   "mats": [
+    "Blue",
+    "[0136_Charcoal]"
+   ]
+  },
+  {
+   "name": "indoor Right_Screen_2",
+   "group": "indoor Right_Screen_2",
+   "label": "indoor Right_Screen_2",
+   "centre": [
+    18942.088,
+    10.306,
+    -5318.881
+   ],
+   "size": [
+    3.87,
+    2.1,
+    1.5
+   ],
+   "normal": [
+    0.349,
+    0.0,
+    -0.937
+   ],
+   "mats": [
+    "Blue",
+    "[0136_Charcoal]"
+   ]
+  },
+  {
+   "name": "indoor Right_Screen_5",
+   "group": "indoor Right_Screen_5",
+   "label": "indoor Right_Screen_5",
+   "centre": [
+    18959.809,
+    10.306,
+    -5366.484
+   ],
+   "size": [
+    3.87,
+    2.1,
+    1.5
+   ],
+   "normal": [
+    -0.349,
+    -0.0,
+    0.937
+   ],
+   "mats": [
+    "Blue",
+    "[0136_Charcoal]"
+   ]
+  },
+  {
+   "name": "indoor Right_Screen_6",
+   "group": "indoor Right_Screen_6",
+   "label": "indoor Right_Screen_6",
+   "centre": [
+    18959.832,
+    10.306,
+    -5366.549
+   ],
+   "size": [
+    3.87,
+    2.1,
+    1.5
+   ],
+   "normal": [
+    0.349,
+    0.0,
+    -0.937
+   ],
+   "mats": [
+    "Blue",
+    "[0136_Charcoal]"
+   ]
+  },
+  {
+   "name": "Outdoor long screen enterance",
+   "group": "Outdoor long screen enterance",
+   "label": "Outdoor long screen enterance",
+   "centre": [
+    18804.441,
+    15.621,
+    -5307.271
+   ],
+   "size": [
+    280.76,
+    4.24,
+    104.56
+   ],
+   "normal": [
+    0.349,
+    0.0,
+    -0.937
+   ],
+   "mats": [
+    "Blue.003"
+   ]
+  },
+  {
+   "name": "Outdoor Mid_Screen_enterance",
+   "group": "Outdoor Mid_Screen_enterance",
+   "label": "Outdoor Mid_Screen_enterance",
+   "centre": [
+    18793.932,
+    9.16,
+    -5297.939
+   ],
+   "size": [
+    26.55,
+    16.82,
+    11.09
+   ],
+   "normal": [
+    0.349,
+    0.0,
+    -0.937
+   ],
+   "mats": [
+    "Blue.002",
+    "Metal.001"
+   ]
+  },
+  {
+   "name": "Outdoor Right_Screen_enterance",
+   "group": "Outdoor Right_Screen_enterance",
+   "label": "Outdoor Right_Screen_enterance",
+   "centre": [
+    18903.482,
+    9.16,
+    -5257.16
+   ],
+   "size": [
+    26.55,
+    16.82,
+    11.09
+   ],
+   "normal": [
+    0.349,
+    0.0,
+    -0.937
+   ],
+   "mats": [
+    "Blue.001",
+    "Metal.001"
+   ]
+  },
+  {
+   "name": "Outdoor left_Screen_enterance",
+   "group": "Outdoor left_Screen_enterance",
+   "label": "Outdoor left_Screen_enterance",
+   "centre": [
+    18694.758,
+    9.16,
+    -5334.856
+   ],
+   "size": [
+    26.55,
+    16.82,
+    11.09
+   ],
+   "normal": [
+    0.349,
+    0.0,
+    -0.937
+   ],
+   "mats": [
+    "Blue.001",
+    "Metal.001"
+   ]
+  },
+  {
+   "name": "Outdoor outdoor_left_screen",
+   "group": "Outdoor outdoor_left_screen",
+   "label": "Outdoor outdoor_left_screen",
+   "centre": [
+    18748.391,
+    7.0,
+    -5327.891
+   ],
+   "size": [
+    12.36,
+    12.5,
+    5.0
+   ],
+   "normal": [
+    -0.349,
+    0.0,
+    0.937
+   ],
+   "mats": [
+    "Blue.003",
+    "[0135_DarkGray].001"
+   ]
+  },
+  {
+   "name": "Outdoor outdoor_right_screen",
+   "group": "Outdoor outdoor_right_screen",
+   "label": "Outdoor outdoor_right_screen",
+   "centre": [
+    18852.754,
+    7.0,
+    -5289.105
+   ],
+   "size": [
+    12.36,
+    12.5,
+    5.0
+   ],
+   "normal": [
+    -0.349,
+    0.0,
+    0.937
+   ],
+   "mats": [
+    "Blue.003",
+    "[0135_DarkGray].001"
+   ]
+  }
+ ]
+}

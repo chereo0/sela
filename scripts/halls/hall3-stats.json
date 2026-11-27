@@ -1,0 +1,25 @@
+{
+ "instances": 67949,
+ "removed_far": 34,
+ "removed_small": 36790,
+ "removed_hardware": 4339,
+ "kept": 26786,
+ "decimated_meshes": 9317,
+ "size_m": [
+  204.8,
+  319.8,
+  13.8
+ ],
+ "source_offset": [
+  18669.992,
+  5695.268,
+  0.07
+ ],
+ "roof_line_m": 6.2,
+ "tris_merged": 5696435,
+ "tris_after": 3561240,
+ "chunks": 66,
+ "roof_chunks": 33,
+ "glb_mb": 30.4,
+ "seconds": 1365
+}

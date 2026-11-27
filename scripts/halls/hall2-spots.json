@@ -1,0 +1,243 @@
+{
+ "hallId": "hall2",
+ "spots": [
+  {
+   "id": "H2_LED_01",
+   "hallId": "hall2",
+   "typeId": "led",
+   "label": "LED Wall 1",
+   "zone": "Hall centre",
+   "placement": "wall",
+   "width": 9,
+   "height": 5,
+   "position": [
+    88.29,
+    6.09,
+    215.52
+   ],
+   "rotationY": 0.4277,
+   "footfall": "Very high",
+   "status": "available"
+  },
+  {
+   "id": "H2_HANG_01",
+   "hallId": "hall2",
+   "typeId": "hanging",
+   "label": "Hanging Banner 1",
+   "zone": "Hall centre",
+   "placement": "hanging",
+   "width": 4,
+   "height": 5,
+   "position": [
+    116.55,
+    10.79,
+    223.05
+   ],
+   "rotationY": 0.1934,
+   "footfall": "Very high",
+   "status": "available"
+  },
+  {
+   "id": "H2_HANG_02",
+   "hallId": "hall2",
+   "typeId": "hanging",
+   "label": "Hanging Banner 2",
+   "zone": "Hall centre",
+   "placement": "hanging",
+   "width": 4,
+   "height": 5,
+   "position": [
+    136.55,
+    10.79,
+    203.05
+   ],
+   "rotationY": 0.1934,
+   "footfall": "Very high",
+   "status": "available"
+  },
+  {
+   "id": "H2_COLUMN_01",
+   "hallId": "hall2",
+   "typeId": "column",
+   "label": "Column Wrap 1",
+   "zone": "Hall centre",
+   "placement": "wall",
+   "width": 1.05,
+   "height": 3.2,
+   "position": [
+    125.71,
+    2.93,
+    185.58
+   ],
+   "rotationY": -1.1415,
+   "footfall": "High",
+   "status": "available"
+  },
+  {
+   "id": "H2_COLUMN_02",
+   "hallId": "hall2",
+   "typeId": "column",
+   "label": "Column Wrap 2",
+   "zone": "Hall end A",
+   "placement": "wall",
+   "width": 1.75,
+   "height": 3.2,
+   "position": [
+    -21.1,
+    2.07,
+    -102.61
+   ],
+   "rotationY": -0.3554,
+   "footfall": "High",
+   "status": "available"
+  },
+  {
+   "id": "H2_COLUMN_03",
+   "hallId": "hall2",
+   "typeId": "column",
+   "label": "Column Wrap 3",
+   "zone": "Hall end A",
+   "placement": "wall",
+   "width": 0.85,
+   "height": 3.2,
+   "position": [
+    104.08,
+    2.93,
+    48.05
+   ],
+   "rotationY": 0.4266,
+   "footfall": "High",
+   "status": "available"
+  },
+  {
+   "id": "H2_COLUMN_04",
+   "hallId": "hall2",
+   "typeId": "column",
+   "label": "Column Wrap 4",
+   "zone": "Hall centre",
+   "placement": "wall",
+   "width": 0.85,
+   "height": 3.2,
+   "position": [
+    142.02,
+    2.93,
+    131.29
+   ],
+   "rotationY": 0.4269,
+   "footfall": "High",
+   "status": "available"
+  },
+  {
+   "id": "H2_COLUMN_05",
+   "hallId": "hall2",
+   "typeId": "column",
+   "label": "Column Wrap 5",
+   "zone": "Hall centre",
+   "placement": "wall",
+   "width": 0.9,
+   "height": 3.12,
+   "position": [
+    16.53,
+    2.04,
+    181.92
+   ],
+   "rotationY": 1.2132,
+   "footfall": "High",
+   "status": "available"
+  },
+  {
+   "id": "H2_POSTER_01",
+   "hallId": "hall2",
+   "typeId": "poster",
+   "label": "Poster Stand 1",
+   "zone": "Hall centre",
+   "placement": "stand",
+   "width": 1.2,
+   "height": 1.8,
+   "position": [
+    101.55,
+    1.29,
+    233.05
+   ],
+   "rotationY": -2.9482,
+   "footfall": "High",
+   "status": "available"
+  },
+  {
+   "id": "H2_BANNER_01",
+   "hallId": "hall2",
+   "typeId": "banner",
+   "label": "Fa\u00e7ade Banner 1",
+   "zone": "Fa\u00e7ade",
+   "placement": "wall",
+   "width": 12.0,
+   "height": 5.0,
+   "position": [
+    113.13,
+    10.5,
+    202.77
+   ],
+   "rotationY": 0.4277,
+   "footfall": "Very high",
+   "status": "available"
+  },
+  {
+   "id": "H2_BANNER_02",
+   "hallId": "hall2",
+   "typeId": "banner",
+   "label": "Fa\u00e7ade Banner 2",
+   "zone": "Fa\u00e7ade",
+   "placement": "wall",
+   "width": 14,
+   "height": 6,
+   "position": [
+    50.65,
+    8.17,
+    154.54
+   ],
+   "rotationY": -2.7139,
+   "footfall": "Very high",
+   "status": "available"
+  },
+  {
+   "id": "H2_BANNER_03",
+   "hallId": "hall2",
+   "typeId": "banner",
+   "label": "Fa\u00e7ade Banner 3",
+   "zone": "Fa\u00e7ade",
+   "placement": "wall",
+   "width": 13.7,
+   "height": 4.7,
+   "position": [
+    18.98,
+    2.96,
+    225.15
+   ],
+   "rotationY": -0.3564,
+   "footfall": "Very high",
+   "status": "available"
+  }
+ ],
+ "walkStart": [
+  46.55,
+  -96.95,
+  -2.9482
+ ],
+ "explore": {
+  "camera": [
+   59.52,
+   238.71,
+   -67.35
+  ],
+  "target": [
+   108.18,
+   0.0,
+   181.11
+  ]
+ },
+ "size": [
+  511.9,
+  22.8,
+  511.1
+ ]
+}

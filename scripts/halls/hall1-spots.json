@@ -1,0 +1,405 @@
+{
+ "hallId": "hall1",
+ "spots": [
+  {
+   "id": "H1_LED_01",
+   "hallId": "hall1",
+   "typeId": "led",
+   "label": "LED Wall 1",
+   "zone": "Hall end A",
+   "placement": "wall",
+   "width": 9,
+   "height": 5,
+   "position": [
+    -62.3,
+    5.55,
+    -130.07
+   ],
+   "rotationY": -0.3564,
+   "footfall": "Very high",
+   "status": "available"
+  },
+  {
+   "id": "H1_LED_02",
+   "hallId": "hall1",
+   "typeId": "led",
+   "label": "LED Wall 2",
+   "zone": "Hall end B",
+   "placement": "wall",
+   "width": 9,
+   "height": 5,
+   "position": [
+    123.42,
+    5.55,
+    112.81
+   ],
+   "rotationY": -1.9272,
+   "footfall": "Very high",
+   "status": "available"
+  },
+  {
+   "id": "H1_LED_03",
+   "hallId": "hall1",
+   "typeId": "led",
+   "label": "LED Wall 3",
+   "zone": "Hall end B",
+   "placement": "wall",
+   "width": 9,
+   "height": 5,
+   "position": [
+    150.87,
+    5.55,
+    -50.66
+   ],
+   "rotationY": -0.3564,
+   "footfall": "Very high",
+   "status": "available"
+  },
+  {
+   "id": "H1_BANNER_01",
+   "hallId": "hall1",
+   "typeId": "banner",
+   "label": "Wall Banner 1",
+   "zone": "Hall end B",
+   "placement": "wall",
+   "width": 6,
+   "height": 3,
+   "position": [
+    84.68,
+    4.95,
+    109.78
+   ],
+   "rotationY": 2.7853,
+   "footfall": "High",
+   "status": "available"
+  },
+  {
+   "id": "H1_BANNER_02",
+   "hallId": "hall1",
+   "typeId": "banner",
+   "label": "Wall Banner 2",
+   "zone": "Hall end A",
+   "placement": "wall",
+   "width": 6,
+   "height": 3,
+   "position": [
+    -145.67,
+    4.95,
+    -19.89
+   ],
+   "rotationY": 1.2146,
+   "footfall": "High",
+   "status": "available"
+  },
+  {
+   "id": "H1_BANNER_03",
+   "hallId": "hall1",
+   "typeId": "banner",
+   "label": "Wall Banner 3",
+   "zone": "Hall end A",
+   "placement": "wall",
+   "width": 6,
+   "height": 3,
+   "position": [
+    -134.69,
+    4.95,
+    -0.33
+   ],
+   "rotationY": 1.2145,
+   "footfall": "High",
+   "status": "available"
+  },
+  {
+   "id": "H1_BANNER_04",
+   "hallId": "hall1",
+   "typeId": "banner",
+   "label": "Wall Banner 4",
+   "zone": "Hall end A",
+   "placement": "wall",
+   "width": 6,
+   "height": 3,
+   "position": [
+    -85.32,
+    4.95,
+    -138.64
+   ],
+   "rotationY": -0.3564,
+   "footfall": "High",
+   "status": "available"
+  },
+  {
+   "id": "H1_HANG_01",
+   "hallId": "hall1",
+   "typeId": "hanging",
+   "label": "Hanging Banner 1",
+   "zone": "Hall end B",
+   "placement": "hanging",
+   "width": 4,
+   "height": 5,
+   "position": [
+    101.75,
+    10.25,
+    87.05
+   ],
+   "rotationY": 1.1963,
+   "footfall": "Very high",
+   "status": "available"
+  },
+  {
+   "id": "H1_HANG_02",
+   "hallId": "hall1",
+   "typeId": "hanging",
+   "label": "Hanging Banner 2",
+   "zone": "Hall centre",
+   "placement": "hanging",
+   "width": 4,
+   "height": 5,
+   "position": [
+    -28.25,
+    10.25,
+    42.05
+   ],
+   "rotationY": 1.1963,
+   "footfall": "Very high",
+   "status": "available"
+  },
+  {
+   "id": "H1_HANG_03",
+   "hallId": "hall1",
+   "typeId": "hanging",
+   "label": "Hanging Banner 3",
+   "zone": "Hall end A",
+   "placement": "hanging",
+   "width": 4,
+   "height": 5,
+   "position": [
+    -98.25,
+    10.25,
+    -77.95
+   ],
+   "rotationY": 1.1963,
+   "footfall": "Very high",
+   "status": "available"
+  },
+  {
+   "id": "H1_HANG_04",
+   "hallId": "hall1",
+   "typeId": "hanging",
+   "label": "Hanging Banner 4",
+   "zone": "Hall centre",
+   "placement": "hanging",
+   "width": 4,
+   "height": 5,
+   "position": [
+    41.75,
+    10.25,
+    67.05
+   ],
+   "rotationY": 1.1963,
+   "footfall": "Very high",
+   "status": "available"
+  },
+  {
+   "id": "H1_COLUMN_01",
+   "hallId": "hall1",
+   "typeId": "column",
+   "label": "Column Wrap 1",
+   "zone": "Hall end B",
+   "placement": "wall",
+   "width": 2.05,
+   "height": 2.8,
+   "position": [
+    60.72,
+    2.25,
+    101.44
+   ],
+   "rotationY": 2.7864,
+   "footfall": "High",
+   "status": "available"
+  },
+  {
+   "id": "H1_COLUMN_02",
+   "hallId": "hall1",
+   "typeId": "column",
+   "label": "Column Wrap 2",
+   "zone": "Hall centre",
+   "placement": "wall",
+   "width": 1.65,
+   "height": 2.88,
+   "position": [
+    -19.23,
+    2.29,
+    18.43
+   ],
+   "rotationY": 2.7857,
+   "footfall": "High",
+   "status": "available"
+  },
+  {
+   "id": "H1_COLUMN_03",
+   "hallId": "hall1",
+   "typeId": "column",
+   "label": "Column Wrap 3",
+   "zone": "Hall end A",
+   "placement": "wall",
+   "width": 1.95,
+   "height": 2.8,
+   "position": [
+    -169.75,
+    2.25,
+    15.65
+   ],
+   "rotationY": 2.7848,
+   "footfall": "High",
+   "status": "available"
+  },
+  {
+   "id": "H1_COLUMN_04",
+   "hallId": "hall1",
+   "typeId": "column",
+   "label": "Column Wrap 4",
+   "zone": "Hall centre",
+   "placement": "wall",
+   "width": 1.95,
+   "height": 2.66,
+   "position": [
+    34.37,
+    2.23,
+    91.57
+   ],
+   "rotationY": 2.7861,
+   "footfall": "High",
+   "status": "available"
+  },
+  {
+   "id": "H1_COLUMN_05",
+   "hallId": "hall1",
+   "typeId": "column",
+   "label": "Column Wrap 5",
+   "zone": "Hall centre",
+   "placement": "wall",
+   "width": 2.0,
+   "height": 2.8,
+   "position": [
+    -48.97,
+    2.25,
+    60.61
+   ],
+   "rotationY": 2.7849,
+   "footfall": "High",
+   "status": "available"
+  },
+  {
+   "id": "H1_FLOOR_01",
+   "hallId": "hall1",
+   "typeId": "floor",
+   "label": "Floor Graphic 1",
+   "zone": "Hall centre",
+   "placement": "floor",
+   "width": 4,
+   "height": 4,
+   "position": [
+    1.75,
+    0.77,
+    32.05
+   ],
+   "rotationY": 0.0,
+   "footfall": "Very high",
+   "status": "available"
+  },
+  {
+   "id": "H1_FLOOR_02",
+   "hallId": "hall1",
+   "typeId": "floor",
+   "label": "Floor Graphic 2",
+   "zone": "Hall centre",
+   "placement": "floor",
+   "width": 4,
+   "height": 4,
+   "position": [
+    26.75,
+    0.77,
+    42.05
+   ],
+   "rotationY": 0.0,
+   "footfall": "Very high",
+   "status": "available"
+  },
+  {
+   "id": "H1_POSTER_01",
+   "hallId": "hall1",
+   "typeId": "poster",
+   "label": "Poster Stand 1",
+   "zone": "Hall centre",
+   "placement": "stand",
+   "width": 1.2,
+   "height": 1.8,
+   "position": [
+    11.75,
+    0.75,
+    67.05
+   ],
+   "rotationY": -1.9452,
+   "footfall": "High",
+   "status": "available"
+  },
+  {
+   "id": "H1_POSTER_02",
+   "hallId": "hall1",
+   "typeId": "poster",
+   "label": "Poster Stand 2",
+   "zone": "Hall end B",
+   "placement": "stand",
+   "width": 1.2,
+   "height": 1.8,
+   "position": [
+    66.75,
+    0.75,
+    67.05
+   ],
+   "rotationY": -1.9452,
+   "footfall": "High",
+   "status": "available"
+  },
+  {
+   "id": "H1_POSTER_03",
+   "hallId": "hall1",
+   "typeId": "poster",
+   "label": "Poster Stand 3",
+   "zone": "Hall end B",
+   "placement": "stand",
+   "width": 1.2,
+   "height": 1.8,
+   "position": [
+    146.75,
+    0.75,
+    7.05
+   ],
+   "rotationY": -1.9452,
+   "footfall": "High",
+   "status": "available"
+  }
+ ],
+ "walkStart": [
+  86.75,
+  77.05,
+  1.1963
+ ],
+ "explore": {
+  "camera": [
+   155.24,
+   152.75,
+   71.8
+  ],
+  "target": [
+   4.46,
+   0.0,
+   12.54
+  ]
+ },
+ "size": [
+  361.5,
+  18.5,
+  289.1
+ ]
+}

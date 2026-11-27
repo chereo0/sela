@@ -1,0 +1,207 @@
+"use client";
+
+import { useGLTF } from "@react-three/drei";
+import { useFrame } from "@react-three/fiber";
+import { useEffect, useMemo } from "react";
+import * as THREE from "three";
+import { acceleratedRaycast, computeBoundsTree, disposeBoundsTree } from "three-mesh-bvh";
+import { type AdOverlay, dressAdSurface, type Occluder, setOverlay, type SpotState } from "./adSurface";
+import type { HallColliders } from "./HallModel";
+
+const DRACO = "/draco/";
+
+// fast raycasts for walking collisions and pointer picking on big models
+THREE.Mesh.prototype.raycast = acceleratedRaycast;
+THREE.BufferGeometry.prototype.computeBoundsTree = computeBoundsTree;
+THREE.BufferGeometry.prototype.disposeBoundsTree = disposeBoundsTree;
+
+/** three.js GLTFLoader renames nodes the same way (spaces → _, drops [ ] . : /). */
+export function sanitizeName(name: string): string {
+  return name.replace(/\s/g, "_").replace(/[[\].:/]/g, "");
+}
+
+/** Where a spot's real object sits in the scene (world space), for camera flights. */
+export interface SurfaceInfo {
+  centre: THREE.Vector3;
+  normal: THREE.Vector3;
+  size: number;
+  /** normal points to the side the logo reads from (no need to guess which side to view) */
+  facing: boolean;
+}
+
+export interface SpotHighlight {
+  hovered: string | null;
+  selected: Set<string>;
+  /** spots that pass the current filters (others are left as they are) */
+  visible: Set<string>;
+  /** a filter is on: matching spots get Venue Hive's blue "filter match" tint */
+  filtering: boolean;
+  inCart: Set<string>;
+}
+
+interface VenueModelProps {
+  url: string;
+  /** absolute site model → shared frame */
+  position: [number, number, number];
+  /** show ceilings / roof (walk) or cut them away (explore) */
+  showRoof: boolean;
+  /** surface mesh name (sanitized) → spot id */
+  surfaceToSpot: Map<string, string>;
+  highlight: SpotHighlight;
+  /** SketchUp-origin geometry (the Blender supplement) needs double-sided faces */
+  sketchup?: boolean;
+  /** the outdoor site model: all of it counts as exterior for lighting */
+  exterior?: boolean;
+  onColliders?: (c: HallColliders) => void;
+  onSurfaces?: (s: Map<string, SurfaceInfo>) => void;
+}
+
+const ROOF = /ceiling|roof|^ROOF/i;
+
+interface Prepared {
+  meshes: THREE.Mesh[];
+  colliders: THREE.Mesh[];
+  roofs: THREE.Object3D[];
+  spotMeshes: Map<string, THREE.Mesh[]>;
+  overlays: Map<string, AdOverlay[]>;
+}
+
+function isRoof(obj: THREE.Object3D): boolean {
+  for (let p: THREE.Object3D | null = obj; p; p = p.parent) if (ROOF.test(p.name)) return true;
+  return false;
+}
+
+function prepare(scene: THREE.Object3D, surfaceToSpot: Map<string, string>, sketchup: boolean, exterior: boolean): Prepared {
+  scene.userData.exterior = exterior;
+  const out: Prepared = { meshes: [], colliders: [], roofs: [], spotMeshes: new Map(), overlays: new Map() };
+  scene.updateMatrixWorld(true);
+  // snapshot first: dressing a spot adds overlay children that must not be walked again
+  const objects: THREE.Object3D[] = [];
+  scene.traverse((obj) => objects.push(obj));
+  // every object's box, so a panel knows what it is mounted on
+  const occluders: Occluder[] = [];
+  for (const o of objects) {
+    const m = o as THREE.Mesh;
+    if (!m.isMesh) continue;
+    if (!m.geometry.boundsTree) m.geometry.computeBoundsTree();
+    occluders.push({ mesh: m, box: new THREE.Box3().setFromObject(m) });
+  }
+  for (const obj of objects) {
+    if (ROOF.test(obj.name)) out.roofs.push(obj);
+    const mesh = obj as THREE.Mesh;
+    if (!mesh.isMesh) continue;
+    out.meshes.push(mesh);
+    mesh.castShadow = true;
+    mesh.receiveShadow = true;
+    if (sketchup) {
+      const mats = Array.isArray(mesh.material) ? mesh.material : [mesh.material];
+      for (const m of mats) m.side = THREE.DoubleSide;
+    }
+    // which ad spot (if any) this mesh belongs to: its own name or an ancestor's
+    let spotId: string | null = null;
+    for (let p: THREE.Object3D | null = mesh; p && !spotId; p = p.parent) spotId = surfaceToSpot.get(p.name) ?? null;
+    if (spotId) {
+      mesh.userData.spotId = spotId;
+      // own material copy so highlighting one spot doesn't light up every poster
+      const mats = (Array.isArray(mesh.material) ? mesh.material : [mesh.material]).map((m) => m.clone());
+      mesh.material = Array.isArray(mesh.material) ? mats : mats[0];
+      // Sela logo on the panel + highlight overlay, the way Venue Hive dresses its spots
+      out.overlays.set(spotId, [...(out.overlays.get(spotId) ?? []), dressAdSurface(mesh, occluders)]);
+      out.spotMeshes.set(spotId, [...(out.spotMeshes.get(spotId) ?? []), mesh]);
+    }
+    if (isRoof(mesh)) mesh.raycast = () => {};
+    else {
+      if (!mesh.geometry.boundsTree) mesh.geometry.computeBoundsTree();
+      out.colliders.push(mesh);
+    }
+  }
+  return out;
+}
+
+/** World-space centre / facing / size of every spot's meshes (after the model is placed). */
+function measureSpots(p: Prepared): Map<string, SurfaceInfo> {
+  const out = new Map<string, SurfaceInfo>();
+  const box = new THREE.Box3();
+  const tmp = new THREE.Box3();
+  const a = new THREE.Vector3(), b = new THREE.Vector3(), c = new THREE.Vector3();
+  for (const [id, meshes] of p.spotMeshes) {
+    box.makeEmpty();
+    const normal = new THREE.Vector3();
+    let best = 0;
+    let facing = false;
+    for (const m of meshes) {
+      const ln = m.userData.logoNormal as THREE.Vector3 | undefined;
+      if (ln && !facing) {
+        // already in model space; the model is only ever translated into place
+        normal.copy(ln);
+        facing = true;
+        best = Infinity;
+      }
+      m.updateWorldMatrix(true, false);
+      tmp.setFromObject(m);
+      box.union(tmp);
+      // largest triangle's normal = the face people look at
+      const pos = m.geometry.getAttribute("position");
+      const idx = m.geometry.getIndex();
+      const n = idx ? idx.count : pos.count;
+      for (let i = 0; i < n; i += 3) {
+        const i0 = idx ? idx.getX(i) : i, i1 = idx ? idx.getX(i + 1) : i + 1, i2 = idx ? idx.getX(i + 2) : i + 2;
+        a.fromBufferAttribute(pos, i0).applyMatrix4(m.matrixWorld);
+        b.fromBufferAttribute(pos, i1).applyMatrix4(m.matrixWorld);
+        c.fromBufferAttribute(pos, i2).applyMatrix4(m.matrixWorld);
+        const cross = new THREE.Vector3().subVectors(b, a).cross(new THREE.Vector3().subVectors(c, a));
+        const area = cross.length();
+        if (area > best) {
+          best = area;
+          normal.copy(cross).normalize();
+        }
+      }
+    }
+    const size = box.getSize(new THREE.Vector3());
+    out.set(id, { centre: box.getCenter(new THREE.Vector3()), normal, size: Math.max(size.x, size.y, size.z), facing });
+  }
+  return out;
+}
+
+function applyHighlight(p: Prepared, h: SpotHighlight, pulse: number) {
+  for (const [id, overlays] of p.overlays) {
+    const state: SpotState = h.selected.has(id)
+      ? "active"
+      : h.hovered === id
+        ? "hovered"
+        : h.inCart.has(id)
+          ? "in_cart"
+          : h.filtering && h.visible.has(id)
+            ? "filter_match"
+            : "neutral";
+    for (const o of overlays) setOverlay(o, state, pulse);
+  }
+}
+
+function setVisible(objects: THREE.Object3D[], visible: boolean) {
+  for (const o of objects) o.visible = visible;
+}
+
+/** A Venue Hive hall / environment model, placed in Sela's shared frame. */
+export function VenueModel({ url, position, showRoof, surfaceToSpot, highlight, sketchup = false, exterior = false, onColliders, onSurfaces }: VenueModelProps) {
+  const { scene } = useGLTF(url, DRACO);
+  const prepared = useMemo(() => prepare(scene, surfaceToSpot, sketchup, exterior), [scene, surfaceToSpot, sketchup, exterior]);
+
+  useEffect(() => {
+    onColliders?.({ meshes: prepared.colliders });
+  }, [prepared, onColliders]);
+
+  useEffect(() => {
+    // measure once the model sits at its final position
+    const id = requestAnimationFrame(() => onSurfaces?.(measureSpots(prepared)));
+    return () => cancelAnimationFrame(id);
+  }, [prepared, onSurfaces, position]);
+
+  useEffect(() => {
+    setVisible(prepared.roofs, showRoof);
+  }, [prepared, showRoof]);
+
+  useFrame(({ clock }) => applyHighlight(prepared, highlight, 0.5 + 0.5 * Math.sin(clock.getElapsedTime() * 4)));
+
+  return <primitive object={scene} position={position} />;
+}
