@@ -158,8 +158,8 @@ export function OrbitRig({
     <OrbitControls
       ref={controls}
       makeDefault
-      enableDamping
-      dampingFactor={0.08}
+      // no glide: the view stops the moment the drag / scroll stops
+      enableDamping={false}
       maxPolarAngle={Math.PI / 2 - 0.03}
       minDistance={1.5}
       maxDistance={maxDistance}
