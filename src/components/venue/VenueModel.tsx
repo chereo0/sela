@@ -62,6 +62,8 @@ interface Prepared {
   meshes: THREE.Mesh[];
   colliders: THREE.Mesh[];
   roofs: THREE.Object3D[];
+  /** height of the highest roof in this model (model space) */
+  roofTop: number;
   spotMeshes: Map<string, THREE.Mesh[]>;
   overlays: Map<string, AdOverlay[]>;
 }
@@ -73,7 +75,7 @@ function isRoof(obj: THREE.Object3D): boolean {
 
 function prepare(scene: THREE.Object3D, surfaceToSpot: Map<string, string>, sketchup: boolean, exterior: boolean): Prepared {
   scene.userData.exterior = exterior;
-  const out: Prepared = { meshes: [], colliders: [], roofs: [], spotMeshes: new Map(), overlays: new Map() };
+  const out: Prepared = { meshes: [], colliders: [], roofs: [], roofTop: -Infinity, spotMeshes: new Map(), overlays: new Map() };
   scene.updateMatrixWorld(true);
   // snapshot first: dressing a spot adds overlay children that must not be walked again
   const objects: THREE.Object3D[] = [];
@@ -115,6 +117,9 @@ function prepare(scene: THREE.Object3D, surfaceToSpot: Map<string, string>, sket
       out.colliders.push(mesh);
     }
   }
+  const roofBox = new THREE.Box3();
+  for (const r of out.roofs) roofBox.expandByObject(r);
+  if (!roofBox.isEmpty()) out.roofTop = roofBox.max.y;
   return out;
 }
 
@@ -201,7 +206,12 @@ export function VenueModel({ url, position, showRoof, surfaceToSpot, highlight, 
     setVisible(prepared.roofs, showRoof);
   }, [prepared, showRoof]);
 
-  useFrame(({ clock }) => applyHighlight(prepared, highlight, 0.5 + 0.5 * Math.sin(clock.getElapsedTime() * 4)));
+  useFrame(({ clock, camera }) => {
+    // the cutaway only applies from above: once the camera is down inside a hall (zone view,
+    // close-up, zooming in), its ceiling is back so the hall looks real from the inside
+    if (!showRoof) setVisible(prepared.roofs, camera.position.y < prepared.roofTop + position[1] + 1);
+    applyHighlight(prepared, highlight, 0.5 + 0.5 * Math.sin(clock.getElapsedTime() * 4));
+  });
 
   return <primitive object={scene} position={position} />;
 }
