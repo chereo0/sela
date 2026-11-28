@@ -1,0 +1,4 @@
+{
+  "_note": "Venue Hive spots that are not sellable on Sela (no ad there). build-venue.mjs leaves them out of the catalog, so they are not listed, highlighted or clickable. Keyed by spot id.",
+  "cmqq3z9jk000355resrkdrcd0": "Long Entrance Screen 01 - the band along the top of Hall 1's front: no screen or ad there"
+}

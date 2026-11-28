@@ -1,4 +1,3 @@
 {
-  "_note": "Hand-kept specs for Sela's own spots (scripts/halls/<hall>-supplement-spots.json), keyed by surface. Overrides the measured values in the catalog build.",
-  "HALL1_SUPP_GATE_01": { "width": 4.625, "height": 5.25 }
+  "_note": "Hand-kept specs for Sela's own spots (scripts/halls/<hall>-supplement-spots.json), keyed by surface. Overrides the measured values in the catalog build. (Hall 1's gate poster is now Venue Hive's own H1-OUT-UAF-GB-00.)"
 }

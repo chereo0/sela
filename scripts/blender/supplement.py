@@ -10,7 +10,7 @@ scripts/halls/<hall>-supplement-spots.json, which build-venue.mjs turns into bra
 
   blender -b --factory-startup --python supplement.py -- <our hall.glb> <our stats.json> <vh hall.glb> <out.glb>
 """
-import bmesh, bpy, json, os, sys
+import bmesh, bpy, json, os, re, sys
 from mathutils import Matrix, Vector
 from mathutils.bvhtree import BVHTree
 
@@ -60,7 +60,9 @@ for o in vh:
     for p in me.polygons:
         polys.append([b + i for i in p.vertices])
         m = me.materials[p.material_index] if p.material_index < len(me.materials) else None
-        branded.append(not is_glass(o, m) and any(k in names for k in BRANDED))
+        # a Venue Hive spot surface (H1-OUT-CRP-GB-01, H3A-IN-…) always counts, glass branding included
+        spot = re.search(r"(^|\s)h\d[a-z]*-(out|in)-", names) is not None
+        branded.append(spot or (not is_glass(o, m) and any(k in names for k in BRANDED)))
         gate.append("gate" in names)
 T = BVHTree.FromPolygons(verts, polys)
 SOLID = BVHTree.FromPolygons(verts, [p for p, k in zip(polys, branded) if k])

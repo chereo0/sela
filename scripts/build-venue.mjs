@@ -9,7 +9,20 @@ const SHIFT = [-HALL1[0], -HALL1[2], HALL1[1]];
 const toSite = (p) => p.map((v, i) => +(v + SHIFT[i]).toFixed(3));
 
 const HALL_IDS = { "Hall 1": "hall1", "Hall 2": "hall2", "Hall 3": "hall3" };
-const raw = JSON.parse(readFileSync("docs/research/venuehive/spots.json", "utf8"));
+// Hall 1's outdoor signage was re-cut by Venue Hive (Hall_1_signage_v2): those spots come from the
+// newer list, everything else from the original inventory (public/venue/hall1.glb is merged the same
+// way by scripts/blender/merge_exterior.py)
+const HALL1_OUTDOOR_V2 = JSON.parse(readFileSync("docs/research/venuehive/spots-hall1-outdoor-v2.json", "utf8"));
+// …plus the few indoor spots taken from the same newer model (each replaces an original surface)
+const HALL1_INDOOR_V2 = JSON.parse(readFileSync("docs/research/venuehive/spots-hall1-indoor-v2.json", "utf8"));
+const REPLACED = new Set(HALL1_INDOOR_V2.replaces);
+const raw = [
+  ...JSON.parse(readFileSync("docs/research/venuehive/spots.json", "utf8")).filter(
+    (s) => !(s.hall === "Hall 1" && s.environment === "outdoor") && !REPLACED.has(s.sceneSurfaceId || s.code || s.name),
+  ),
+  ...HALL1_OUTDOOR_V2,
+  ...HALL1_INDOOR_V2.spots,
+];
 const presets = JSON.parse(readFileSync("docs/research/venuehive/camera-presets.json", "utf8"));
 
 // ---- display names (same rules as the reference app, written fresh) ----
@@ -95,6 +108,16 @@ const spots = units.map(({ primary: p, faces }) => {
   };
 });
 
+// ---- Venue Hive spots with no real ad behind them (hand-kept list): left out entirely ----
+const EXCLUDED = JSON.parse(readFileSync("scripts/halls/excluded-spots.json", "utf8"));
+// their model surfaces are shown as plain fascia (no picture that looks like an ad)
+const plainSurfaces = [];
+for (let i = spots.length - 1; i >= 0; i--) {
+  if (!EXCLUDED[spots[i].id]) continue;
+  plainSurfaces.push(...spots[i].surfaces);
+  spots.splice(i, 1);
+}
+
 // ---- Sela's own branding walls: placeholder walls from the Blender halls that Venue Hive left as
 // glass or empty (scripts/blender/supplement.py → scripts/halls/<hall>-supplement-spots.json) ----
 const ZONE_NAMES = { left_wing: "Left Wing", center: "Center", right_wing: "Right Wing" };
@@ -162,6 +185,9 @@ export const MODEL_SHIFT: [number, number, number] = ${JSON.stringify(SHIFT)};
 export const ENVIRONMENT = ${JSON.stringify(presets.environment, null, 2)} as const;
 
 export const HALL_VIEWS: Record<string, HallViews> = ${JSON.stringify(views, null, 1)};
+
+/** Model surfaces of Venue Hive spots that are not sold (scripts/halls/excluded-spots.json): shown plain. */
+export const PLAIN_SURFACES: string[] = ${JSON.stringify(plainSurfaces)};
 
 export const VENUE_SPOTS: VenueSpot[] = ${JSON.stringify(spots)};
 `,
