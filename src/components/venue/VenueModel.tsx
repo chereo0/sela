@@ -7,6 +7,8 @@ import * as THREE from "three";
 import { acceleratedRaycast, computeBoundsTree, disposeBoundsTree } from "three-mesh-bvh";
 import { type AdOverlay, dressAdSurface, type Occluder, setOverlay, type SpotState } from "./adSurface";
 import type { HallColliders } from "./HallModel";
+import { PLAIN_SURFACES } from "@/lib/venue-catalog";
+import { applyPaving, PAVING_MATERIAL, projectAsphalt } from "./pavingTexture";
 
 const DRACO = "/draco/";
 
@@ -59,6 +61,8 @@ interface VenueModelProps {
 }
 
 const ROOF = /ceiling|roof|^ROOF/i;
+/** model node names (as the loader renames them) of surfaces shown plain */
+const PLAIN = new Set(PLAIN_SURFACES.map(sanitizeName));
 
 interface Prepared {
   meshes: THREE.Mesh[];
@@ -100,6 +104,31 @@ function prepare(scene: THREE.Object3D, surfaceToSpot: Map<string, string>, sket
       const mats = Array.isArray(mesh.material) ? mesh.material : [mesh.material];
       // except the supplement's white cladding: it shows only from the side it faces in the design
       for (const m of mats) if (m.name !== "SUPP_Cladding") m.side = THREE.DoubleSide;
+    }
+    for (const m of Array.isArray(mesh.material) ? mesh.material : [mesh.material]) {
+      const std = m as THREE.MeshStandardMaterial;
+      // floors seen at a low angle stay crisp instead of shimmering (three clamps to the GPU's max)
+      for (const t of [std.map, std.normalMap, std.roughnessMap, std.aoMap]) if (t) t.anisotropy = 16;
+      // the plazas' flat slab texture becomes real-looking paving
+      if (std.isMeshStandardMaterial && PAVING_MATERIAL.test(std.name)) applyPaving(std);
+    }
+    // roads: their own UVs smear the asphalt into streaks, so map them from above instead
+    projectAsphalt(mesh);
+    // surfaces of spots that are not sold: plain fascia, no picture that looks like an ad
+    let plain = false;
+    for (let p: THREE.Object3D | null = mesh; p && !plain; p = p.parent) plain = PLAIN.has(p.name);
+    if (plain) {
+      const mats = (Array.isArray(mesh.material) ? mesh.material : [mesh.material]).map((m) => {
+        const c = m.clone() as THREE.MeshStandardMaterial;
+        c.map = null;
+        c.emissiveMap = null;
+        c.emissive?.setHex(0);
+        c.color?.setHex(0xe4e5e7);
+        c.roughness = 0.8;
+        c.metalness = 0;
+        return c;
+      });
+      mesh.material = Array.isArray(mesh.material) ? mats : mats[0];
     }
     // which ad spot (if any) this mesh belongs to: its own name or an ancestor's
     let spotId: string | null = null;
