@@ -85,6 +85,13 @@ function SceneContent(props: VenueSceneProps) {
   const [hoveredPortal, setHoveredPortal] = useState<string | null>(null);
   const surfaces = useRef(new Map<string, SurfaceInfo>());
   const camera = useThree((s) => s.camera);
+  const getThree = useThree((s) => s.get);
+
+  // development-only hook so automated checks can read the scene and place the camera: __selaThree()
+  useEffect(() => {
+    if (process.env.NODE_ENV === "production") return;
+    (window as unknown as { __selaThree?: typeof getThree }).__selaThree = getThree;
+  }, [getThree]);
 
   // models to load on this stage: each hall + its Blender supplement, and the outdoor site
   const models = useMemo(

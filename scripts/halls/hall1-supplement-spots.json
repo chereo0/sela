@@ -1,0 +1,75 @@
+[
+ {
+  "surface": "HALL1_SUPP_GATE_01",
+  "label": "Gate Poster",
+  "environment": "outdoor",
+  "position": [
+   18675.465,
+   3.107,
+   -5354.888
+  ],
+  "normal": [
+   -0.349,
+   0.0,
+   0.937
+  ],
+  "width": 6.9,
+  "height": 4.6,
+  "sqm": 31.7,
+  "wall": "HALL1_SUPP_BRANDING_01"
+ },
+ {
+  "surface": "HALL1_SUPP_BRANDING_01",
+  "label": "Branding Wall",
+  "environment": "outdoor",
+  "position": [
+   18665.977,
+   6.854,
+   -5358.738
+  ],
+  "normal": [
+   -0.349,
+   0.0,
+   0.937
+  ],
+  "width": 45.8,
+  "height": 12.1,
+  "sqm": 554.2
+ },
+ {
+  "surface": "HALL1_SUPP_BRANDING_02",
+  "label": "Branding Wall",
+  "environment": "indoor",
+  "position": [
+   18685.65,
+   4.595,
+   -5390.937
+  ],
+  "normal": [
+   0.349,
+   0.0,
+   -0.937
+  ],
+  "width": 16.6,
+  "height": 7.7,
+  "sqm": 127.4
+ },
+ {
+  "surface": "HALL1_SUPP_BRANDING_03",
+  "label": "Branding Wall",
+  "environment": "outdoor",
+  "position": [
+   18932.648,
+   6.871,
+   -5259.478
+  ],
+  "normal": [
+   -0.349,
+   0.0,
+   0.937
+  ],
+  "width": 25.9,
+  "height": 12.2,
+  "sqm": 316.3
+ }
+]

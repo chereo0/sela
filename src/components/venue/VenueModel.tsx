@@ -98,7 +98,8 @@ function prepare(scene: THREE.Object3D, surfaceToSpot: Map<string, string>, sket
     mesh.receiveShadow = true;
     if (sketchup) {
       const mats = Array.isArray(mesh.material) ? mesh.material : [mesh.material];
-      for (const m of mats) m.side = THREE.DoubleSide;
+      // except the supplement's white cladding: it shows only from the side it faces in the design
+      for (const m of mats) if (m.name !== "SUPP_Cladding") m.side = THREE.DoubleSide;
     }
     // which ad spot (if any) this mesh belongs to: its own name or an ancestor's
     let spotId: string | null = null;

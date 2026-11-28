@@ -1,6 +1,6 @@
 // Builds src/lib/venue-catalog.ts from the Venue Hive inventory (docs/research/venuehive/spots.json)
 // and camera views (camera-presets.json).  Run: node scripts/build-venue.mjs
-import { readFileSync, writeFileSync } from "node:fs";
+import { readdirSync, readFileSync, writeFileSync } from "node:fs";
 
 // Venue Hive models use absolute site coordinates; Sela's shared frame has Hall 1's centre at 0.
 // (= minus Hall 1's source offset, in three.js axes) — see scripts/halls/hall1-stats.json
@@ -94,6 +94,52 @@ const spots = units.map(({ primary: p, faces }) => {
     sortOrder: p.sortOrder ?? 0,
   };
 });
+
+// ---- Sela's own branding walls: placeholder walls from the Blender halls that Venue Hive left as
+// glass or empty (scripts/blender/supplement.py → scripts/halls/<hall>-supplement-spots.json) ----
+const ZONE_NAMES = { left_wing: "Left Wing", center: "Center", right_wing: "Right Wing" };
+const zoneName = (z) => ZONE_NAMES[z] ?? z.replace(/_/g, " ").replace(/\b\w/g, (c) => c.toUpperCase());
+const dist2 = (a, b) => (a[0] - b[0]) ** 2 + (a[2] - b[2]) ** 2;
+const wallCount = new Map();
+// official sizes etc. for those spots, kept by hand (the measured ones are only the model's)
+const SPECS = JSON.parse(readFileSync("scripts/halls/supplement-spot-specs.json", "utf8"));
+for (const file of readdirSync("scripts/halls").filter((f) => f.endsWith("-supplement-spots.json")).sort()) {
+  const hallId = file.split("-")[0];
+  for (const w of JSON.parse(readFileSync(`scripts/halls/${file}`, "utf8"))) {
+    const position = toSite(w.position);
+    // zone and price follow the nearest Venue Hive spot in the same hall (same indoor/outdoor side if any)
+    const inHall = spots.filter((s) => s.hallId === hallId && s.zone);
+    const pool = inHall.filter((s) => s.environment === w.environment).length ? inHall.filter((s) => s.environment === w.environment) : inHall;
+    const near = pool.reduce((best, s) => (!best || dist2(s.position, position) < dist2(best.position, position) ? s : best), null);
+    const zone = near?.zone ?? null;
+    const label = w.label ?? "Branding Wall"; // "Branding Wall" or "Gate Poster"
+    const key = `${hallId}|${zone}|${label}`;
+    wallCount.set(key, (wallCount.get(key) ?? 0) + 1);
+    spots.push({
+      id: `sela-${w.surface.toLowerCase().replace(/_/g, "-")}`,
+      hallId,
+      name: `${zone ? `${zoneName(zone)} ` : ""}${label} ${String(wallCount.get(key)).padStart(2, "0")}`,
+      surfaces: [w.surface],
+      environment: w.environment,
+      format: "branding",
+      kind: "poster",
+      doubleSided: false,
+      zone,
+      signageType: null,
+      material: null,
+      orientation: null,
+      width: SPECS[w.surface]?.width ?? w.width,
+      height: SPECS[w.surface]?.height ?? w.height,
+      sqm: SPECS[w.surface] ? +((SPECS[w.surface].width ?? w.width) * (SPECS[w.surface].height ?? w.height)).toFixed(2) : w.sqm,
+      price: near?.price ?? 0,
+      operationsFee: null,
+      status: "available",
+      position,
+      anchor: null,
+      sortOrder: 0,
+    });
+  }
+}
 
 const views = {};
 for (const [hall, v] of Object.entries(presets)) {
