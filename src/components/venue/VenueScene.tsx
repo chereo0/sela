@@ -36,6 +36,8 @@ interface VenueSceneProps {
   portals?: Portal[];
   onPortal?: (id: string) => void;
   teleport?: Teleport | null;
+  /** the halls themselves are on screen (the site and extra parts may still be streaming in) */
+  onFirstView?: (ready: boolean) => void;
 }
 
 /**
@@ -96,6 +98,21 @@ function SceneContent(props: VenueSceneProps) {
     [stage],
   );
 
+  // load in two waves: the halls first so there is something to look at quickly, then the
+  // Blender-only extra parts and the outdoor site stream in around them
+  const [ready, setReady] = useState<ReadonlySet<string>>(new Set());
+  const firstWave = useMemo(() => models.filter((m) => !m.key.endsWith("-supp") && m.key !== "env"), [models]);
+  const hallsReady = firstWave.every((m) => ready.has(m.key));
+  const shown = hallsReady ? models : firstWave;
+  const readySetters = useMemo(
+    () => Object.fromEntries(models.map((m) => [m.key, () => setReady((p) => (p.has(m.key) ? p : new Set(p).add(m.key)))])),
+    [models],
+  );
+  const onFirstView = props.onFirstView;
+  useEffect(() => {
+    onFirstView?.(hallsReady);
+  }, [hallsReady, onFirstView]);
+
   const colliderSetters = useMemo(
     () => Object.fromEntries(models.map((m) => [m.key, (c: HallColliders) => setColliders((p) => ({ ...p, [m.key]: c }))])),
     [models],
@@ -153,7 +170,7 @@ function SceneContent(props: VenueSceneProps) {
       <VenueLighting focus={getFocus} />
 
       <group onPointerOver={over} onPointerOut={out} onClick={click}>
-        {models.map((m) => (
+        {shown.map((m) => (
           <Suspense key={m.key} fallback={null}>
             <VenueModel
               url={m.url}
@@ -164,6 +181,7 @@ function SceneContent(props: VenueSceneProps) {
               sketchup={m.sketchup}
               exterior={m.key === "env"}
               onColliders={colliderSetters[m.key]}
+              onReady={readySetters[m.key]}
               onSurfaces={reportSurfaces}
             />
           </Suspense>

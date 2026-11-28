@@ -30,6 +30,8 @@ function RendererSetup() {
 }
 
 function configureRenderer(gl: THREE.WebGLRenderer) {
+  // don't stall on each shader to read its error log: the venue compiles hundreds of them
+  gl.debug.checkShaderErrors = false;
   gl.toneMapping = THREE.ACESFilmicToneMapping;
   gl.toneMappingExposure = ENVIRONMENT.exposure;
   gl.shadowMap.enabled = true;

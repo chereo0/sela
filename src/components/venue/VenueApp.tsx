@@ -67,6 +67,8 @@ export function VenueApp() {
   const [surfaces, setSurfaces] = useState<Map<string, SurfaceInfo>>(new Map());
   const [mapOpen, setMapOpen] = useState(false);
   const { active: loading, progress } = useProgress();
+  // the halls are showing; the rest of the site may still be streaming in
+  const [firstView, setFirstView] = useState(false);
 
   useEffect(() => {
     // eslint-disable-next-line react-hooks/set-state-in-effect -- restore the saved cart once
@@ -223,6 +225,7 @@ export function VenueApp() {
   const switchStage = (id: string) => {
     if (id === stageId) return;
     setStageId(id);
+    setFirstView(false);
     setFilters(NO_FILTERS);
     setSelected(new Set());
     setFocusedId(null);
@@ -348,6 +351,7 @@ export function VenueApp() {
         <main className="relative min-w-0 flex-1">
           <VenueScene
             stage={stage}
+            onFirstView={setFirstView}
             surfaceToSpot={SURFACE_TO_SPOT}
             highlight={highlight}
             mode={mode}
@@ -438,7 +442,16 @@ export function VenueApp() {
             </div>
           )}
 
-          {loading && (
+          {loading && firstView && (
+            <div className="pointer-events-none absolute left-1/2 top-3 z-10 flex -translate-x-1/2 items-center gap-2.5 rounded-full border border-white/10 bg-black/70 px-4 py-1.5 text-xs text-white/75 backdrop-blur">
+              <span className="h-1.5 w-20 overflow-hidden rounded-full bg-white/10">
+                <span className="block h-full rounded-full bg-[#fcb331] transition-all" style={{ width: `${progress}%` }} />
+              </span>
+              Adding the surroundings… {Math.round(progress)}%
+            </div>
+          )}
+
+          {!firstView && (
             <div className="pointer-events-none absolute inset-0 grid place-items-center bg-[#05060a]/60">
               <div className="w-72 rounded-2xl border border-white/10 bg-black/80 p-5 text-center backdrop-blur">
                 <p className="text-sm font-semibold tracking-wide">Loading {stage.name}…</p>

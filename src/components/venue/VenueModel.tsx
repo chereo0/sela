@@ -53,6 +53,8 @@ interface VenueModelProps {
   /** the outdoor site model: all of it counts as exterior for lighting */
   exterior?: boolean;
   onColliders?: (c: HallColliders) => void;
+  /** the model is loaded, prepared and in the scene */
+  onReady?: () => void;
   onSurfaces?: (s: Map<string, SurfaceInfo>) => void;
 }
 
@@ -85,7 +87,6 @@ function prepare(scene: THREE.Object3D, surfaceToSpot: Map<string, string>, sket
   for (const o of objects) {
     const m = o as THREE.Mesh;
     if (!m.isMesh) continue;
-    if (!m.geometry.boundsTree) m.geometry.computeBoundsTree();
     occluders.push({ mesh: m, box: new THREE.Box3().setFromObject(m) });
   }
   for (const obj of objects) {
@@ -111,16 +112,49 @@ function prepare(scene: THREE.Object3D, surfaceToSpot: Map<string, string>, sket
       out.overlays.set(spotId, [...(out.overlays.get(spotId) ?? []), dressAdSurface(mesh, occluders)]);
       out.spotMeshes.set(spotId, [...(out.spotMeshes.get(spotId) ?? []), mesh]);
     }
+    // collision trees are built after the model is on screen (see buildCollidersLater)
     if (isRoof(mesh)) mesh.raycast = () => {};
-    else {
-      if (!mesh.geometry.boundsTree) mesh.geometry.computeBoundsTree();
-      out.colliders.push(mesh);
-    }
+    else out.colliders.push(mesh);
   }
   const roofBox = new THREE.Box3();
   for (const r of out.roofs) roofBox.expandByObject(r);
   if (!roofBox.isEmpty()) out.roofTop = roofBox.max.y;
   return out;
+}
+
+/**
+ * A model is prepared once per load and reused: switching halls remounts the scene, and
+ * preparing again would re-fit every logo and add a second set of highlight overlays.
+ */
+const preparedCache = new WeakMap<THREE.Object3D, Prepared>();
+function prepareOnce(scene: THREE.Object3D, surfaceToSpot: Map<string, string>, sketchup: boolean, exterior: boolean): Prepared {
+  let p = preparedCache.get(scene);
+  if (!p) {
+    p = prepare(scene, surfaceToSpot, sketchup, exterior);
+    preparedCache.set(scene, p);
+  }
+  return p;
+}
+
+/**
+ * Build the collision trees (walking, clicking) in small slices after the model is showing,
+ * so the hall appears without waiting for them. Calls done() once all are ready.
+ */
+function buildCollidersLater(meshes: THREE.Mesh[], done: () => void): () => void {
+  const todo = meshes.filter((m) => !m.geometry.boundsTree);
+  let i = 0;
+  let timer = 0;
+  const step = () => {
+    const until = performance.now() + 12;
+    while (i < todo.length && performance.now() < until) {
+      const g = todo[i++].geometry;
+      if (!g.boundsTree) g.computeBoundsTree();
+    }
+    if (i < todo.length) timer = window.setTimeout(step, 0);
+    else done();
+  };
+  timer = window.setTimeout(step, todo.length ? 60 : 0);
+  return () => window.clearTimeout(timer);
 }
 
 /** World-space centre / facing / size of every spot's meshes (after the model is placed). */
@@ -188,13 +222,15 @@ function setVisible(objects: THREE.Object3D[], visible: boolean) {
 }
 
 /** A Venue Hive hall / environment model, placed in Sela's shared frame. */
-export function VenueModel({ url, position, showRoof, surfaceToSpot, highlight, sketchup = false, exterior = false, onColliders, onSurfaces }: VenueModelProps) {
+export function VenueModel({ url, position, showRoof, surfaceToSpot, highlight, sketchup = false, exterior = false, onColliders, onReady, onSurfaces }: VenueModelProps) {
   const { scene } = useGLTF(url, DRACO);
-  const prepared = useMemo(() => prepare(scene, surfaceToSpot, sketchup, exterior), [scene, surfaceToSpot, sketchup, exterior]);
+  const prepared = useMemo(() => prepareOnce(scene, surfaceToSpot, sketchup, exterior), [scene, surfaceToSpot, sketchup, exterior]);
 
   useEffect(() => {
-    onColliders?.({ meshes: prepared.colliders });
-  }, [prepared, onColliders]);
+    onReady?.();
+  }, [prepared, onReady]);
+
+  useEffect(() => buildCollidersLater(prepared.colliders, () => onColliders?.({ meshes: prepared.colliders })), [prepared, onColliders]);
 
   useEffect(() => {
     // measure once the model sits at its final position

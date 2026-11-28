@@ -311,21 +311,19 @@ function fitRect(points: [number, number][], uMin: number, vMin: number, width: 
     const h = Math.min(rows * ch, (cols * cw) / LOGO_ASPECT), w = h * LOGO_ASPECT;
     return { u0: uMin + best.x * cw + (cols * cw - w) / 2, v0: vMin + best.y * ch + (rows * ch - h) / 2, width: w, height: h };
   };
-  let best: Omit<LogoRect, "capacity"> | null = null;
-  for (let rows = GRID; rows >= 1; rows--) {
-    const r = place(rows, Math.ceil((rows * ch * LOGO_ASPECT) / cw));
-    if (r) {
-      best = r;
-      break;
+  // the biggest size that fits: a smaller logo fits wherever a bigger one does, so search by halving
+  const largest = (at: (n: number) => ReturnType<typeof place>) => {
+    let lo = 0, hi = GRID;
+    while (lo < hi) {
+      const mid = Math.ceil((lo + hi) / 2);
+      if (at(mid)) lo = mid;
+      else hi = mid - 1;
     }
-  }
-  for (let cols = GRID; cols >= 1; cols--) {
-    const r = place(Math.ceil((cols * cw) / LOGO_ASPECT / ch), cols);
-    if (r) {
-      if (!best || r.width * r.height > best.width * best.height) best = r;
-      break;
-    }
-  }
+    return lo > 0 ? at(lo) : null;
+  };
+  let best: Omit<LogoRect, "capacity"> | null = largest((rows) => place(rows, Math.ceil((rows * ch * LOGO_ASPECT) / cw)));
+  const byCols = largest((cols) => place(Math.ceil((cols * cw) / LOGO_ASPECT / ch), cols));
+  if (byCols && (!best || byCols.width * byCols.height > best.width * best.height)) best = byCols;
   return best ? { ...best, capacity: best.height } : null;
 }
 
@@ -381,6 +379,7 @@ function wallSide(s: Plane, world: Float32Array, self: THREE.Mesh, occluders: Oc
   box.expandByScalar(1.05);
   const solids = occluders.filter((o) => o.mesh !== self && o.mesh.parent !== self && o.box.intersectsBox(box)).map((o) => o.mesh);
   if (!solids.length) return 0;
+  for (const m of solids as THREE.Mesh[]) if (m.isMesh && !m.geometry.boundsTree) m.geometry.computeBoundsTree();
   const n = s.normal, back = n.clone().negate(), p = new THREE.Vector3();
   const cast = (dir: THREE.Vector3) => {
     ray.set(p.clone().addScaledVector(dir, 0.004), dir);
@@ -470,13 +469,16 @@ function fitLogoUVs(mesh: THREE.Mesh, occluders: Occluder[]): boolean {
   }
   const pieces = planes(world, keys);
   if (!pieces.length) return false;
+  // everything that can matter is within 2 m of the panel
+  const reach = new THREE.Box3().setFromArray(world).expandByScalar(2.1);
+  const near = occluders.filter((o) => o.box.intersectsBox(reach));
   const list = surfaces(pieces, world);
-  orient(list, world, mesh, occluders);
+  orient(list, world, mesh, near);
   const fitted = list
     .map((s) => {
       const b = basis(s, world);
       if (!b) return null;
-      const r = fitRect(b.points, b.uMin, b.vMin, b.width, b.height, s.pieces > 1 ? 0.45 : 0, holesFor(s, world, b, mesh, occluders));
+      const r = fitRect(b.points, b.uMin, b.vMin, b.width, b.height, s.pieces > 1 ? 0.45 : 0, holesFor(s, world, b, mesh, near));
       return r ? { surface: s, points: b.points, rect: r } : null;
     })
     .filter((x): x is NonNullable<typeof x> => x !== null);
