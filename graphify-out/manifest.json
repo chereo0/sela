@@ -1,0 +1,530 @@
+{
+  "docs/research/venuehive/camera-presets.json": {
+    "mtime": 1795795694.655833,
+    "seen": 1795862059.99195,
+    "ast_hash": "8315f1b8b9cacfac4adf6f4dd03b3704",
+    "semantic_hash": "8315f1b8b9cacfac4adf6f4dd03b3704"
+  },
+  "docs/research/venuehive/spots.json": {
+    "mtime": 1795795604.5301194,
+    "seen": 1795862059.99195,
+    "ast_hash": "8a6f45865d780548f82905559613f944",
+    "semantic_hash": "8a6f45865d780548f82905559613f944"
+  },
+  "docs/research/venuehive/vh-map-env.json": {
+    "mtime": 1795795444.2346826,
+    "seen": 1795862059.99195,
+    "ast_hash": "5931e346e1d6dc93acb92606bc54fd6d",
+    "semantic_hash": "5931e346e1d6dc93acb92606bc54fd6d"
+  },
+  "docs/research/venuehive/vh-map-hall1.json": {
+    "mtime": 1795795444.2452655,
+    "seen": 1795862059.99195,
+    "ast_hash": "289100523a0d6506750e270cb422ca9f",
+    "semantic_hash": "289100523a0d6506750e270cb422ca9f"
+  },
+  "docs/research/venuehive/vh-map-hall2.json": {
+    "mtime": 1795795444.2588203,
+    "seen": 1795862059.99195,
+    "ast_hash": "38f1bb9d409c850a63a664017dc3ad65",
+    "semantic_hash": "38f1bb9d409c850a63a664017dc3ad65"
+  },
+  "docs/research/venuehive/vh-map-hall3.json": {
+    "mtime": 1795795444.277468,
+    "seen": 1795862059.99195,
+    "ast_hash": "a11e0f832e25c7ef764fa48392aff023",
+    "semantic_hash": "a11e0f832e25c7ef764fa48392aff023"
+  },
+  "eslint.config.mjs": {
+    "mtime": 1795026597.263162,
+    "seen": 1795862059.99195,
+    "ast_hash": "dfa1f5f6a7037bf39dc510f30b180002",
+    "semantic_hash": "dfa1f5f6a7037bf39dc510f30b180002"
+  },
+  "next.config.ts": {
+    "mtime": 1795026597.3595586,
+    "seen": 1795862059.99195,
+    "ast_hash": "9b77af189a21a7a64e4bd7a426f64176",
+    "semantic_hash": "9b77af189a21a7a64e4bd7a426f64176"
+  },
+  "package.json": {
+    "mtime": 1795118614.2424674,
+    "seen": 1795862059.99195,
+    "ast_hash": "7c3fd962abe15c1cc8afd2b57b0ca1fe",
+    "semantic_hash": "7c3fd962abe15c1cc8afd2b57b0ca1fe"
+  },
+  "postcss.config.mjs": {
+    "mtime": 1795026597.2901692,
+    "seen": 1795862059.99195,
+    "ast_hash": "239f3ebf717465dc636818a1a619398d",
+    "semantic_hash": "239f3ebf717465dc636818a1a619398d"
+  },
+  "scripts/blender/audit.py": {
+    "mtime": 1795797703.0534089,
+    "seen": 1795862059.99195,
+    "ast_hash": "85204cda5ed1e3265ef8dd8d32da1240",
+    "semantic_hash": "85204cda5ed1e3265ef8dd8d32da1240"
+  },
+  "scripts/blender/compare.py": {
+    "mtime": 1795797703.0148494,
+    "seen": 1795862059.99195,
+    "ast_hash": "8472d0deaa18285dbffa30a65bd57d04",
+    "semantic_hash": "8472d0deaa18285dbffa30a65bd57d04"
+  },
+  "scripts/blender/features.py": {
+    "mtime": 1795125566.8554852,
+    "seen": 1795862059.99195,
+    "ast_hash": "0c4924e82e9df0fbb5a1d8d5a72d3b83",
+    "semantic_hash": "0c4924e82e9df0fbb5a1d8d5a72d3b83"
+  },
+  "scripts/blender/optimize.py": {
+    "mtime": 1795125398.0387168,
+    "seen": 1795862059.993954,
+    "ast_hash": "35c2714069be6a1d09b065485ac2f8da",
+    "semantic_hash": "35c2714069be6a1d09b065485ac2f8da"
+  },
+  "scripts/blender/routes.py": {
+    "mtime": 1795794478.4686317,
+    "seen": 1795862059.993954,
+    "ast_hash": "60b76c065e3562db037cdccbf4151b6f",
+    "semantic_hash": "60b76c065e3562db037cdccbf4151b6f"
+  },
+  "scripts/blender/spots.py": {
+    "mtime": 1795128291.7286391,
+    "seen": 1795862059.993954,
+    "ast_hash": "8067c02e563845265214da1fe3881383",
+    "semantic_hash": "8067c02e563845265214da1fe3881383"
+  },
+  "scripts/blender/supplement.py": {
+    "mtime": 1795797703.0033102,
+    "seen": 1795862059.993954,
+    "ast_hash": "89b4288777e0bf3041bdf816fe5371c1",
+    "semantic_hash": "89b4288777e0bf3041bdf816fe5371c1"
+  },
+  "scripts/blender/vh_map.py": {
+    "mtime": 1795797703.0453749,
+    "seen": 1795862059.993954,
+    "ast_hash": "ed95db9eb98e4e3073411b65cf5a0cc6",
+    "semantic_hash": "ed95db9eb98e4e3073411b65cf5a0cc6"
+  },
+  "scripts/blender/walkable.py": {
+    "mtime": 1795794478.4519887,
+    "seen": 1795862059.993954,
+    "ast_hash": "bd376d4c960162c420cf97e20cc06a04",
+    "semantic_hash": "bd376d4c960162c420cf97e20cc06a04"
+  },
+  "scripts/build-halls.mjs": {
+    "mtime": 1795793706.8853922,
+    "seen": 1795862059.993954,
+    "ast_hash": "1b54156ae4a646e8c14511a381df8ca8",
+    "semantic_hash": "1b54156ae4a646e8c14511a381df8ca8"
+  },
+  "scripts/build-venue.mjs": {
+    "mtime": 1795795730.5687845,
+    "seen": 1795862059.993954,
+    "ast_hash": "f15c0c7570a8008e5e3779545569487b",
+    "semantic_hash": "f15c0c7570a8008e5e3779545569487b"
+  },
+  "scripts/halls/hall1-spots.json": {
+    "mtime": 1795128256.7731962,
+    "seen": 1795862059.993954,
+    "ast_hash": "39d5ba843707afedca003745ace9d5d8",
+    "semantic_hash": "39d5ba843707afedca003745ace9d5d8"
+  },
+  "scripts/halls/hall1-stats.json": {
+    "mtime": 1795127567.3758507,
+    "seen": 1795862059.993954,
+    "ast_hash": "83ce8b5db369837563ffd569a91445de",
+    "semantic_hash": "83ce8b5db369837563ffd569a91445de"
+  },
+  "scripts/halls/hall2-spots.json": {
+    "mtime": 1795128269.8550951,
+    "seen": 1795862059.993954,
+    "ast_hash": "fe8744e634dcafdf44cfdf3f9a6f6d96",
+    "semantic_hash": "fe8744e634dcafdf44cfdf3f9a6f6d96"
+  },
+  "scripts/halls/hall2-stats.json": {
+    "mtime": 1795127354.7990606,
+    "seen": 1795862059.993954,
+    "ast_hash": "aa5ac7920e2b836b5790625146b7a3d1",
+    "semantic_hash": "aa5ac7920e2b836b5790625146b7a3d1"
+  },
+  "scripts/halls/hall3-spots.json": {
+    "mtime": 1795128291.70675,
+    "seen": 1795862059.993954,
+    "ast_hash": "f1bec243aee5a8282540e7737eaa352f",
+    "semantic_hash": "f1bec243aee5a8282540e7737eaa352f"
+  },
+  "scripts/halls/hall3-stats.json": {
+    "mtime": 1795125398.1079414,
+    "seen": 1795862059.993954,
+    "ast_hash": "e26b58a4f98e317b656f3db71e8aa32a",
+    "semantic_hash": "e26b58a4f98e317b656f3db71e8aa32a"
+  },
+  "src/app/admin/AdminDashboard.tsx": {
+    "mtime": 1795027020.8547683,
+    "seen": 1795862059.993954,
+    "ast_hash": "e765074b726525cf71f8f3556ad0059b",
+    "semantic_hash": "e765074b726525cf71f8f3556ad0059b"
+  },
+  "src/app/admin/page.tsx": {
+    "mtime": 1795027020.8149729,
+    "seen": 1795862059.993954,
+    "ast_hash": "081c53659f04ad37baee8240ec57679c",
+    "semantic_hash": "081c53659f04ad37baee8240ec57679c"
+  },
+  "src/app/api/ad-types/[id]/route.ts": {
+    "mtime": 1795026785.5885758,
+    "seen": 1795862059.993954,
+    "ast_hash": "16e01c95c919171fa837424f967b8fe4",
+    "semantic_hash": "16e01c95c919171fa837424f967b8fe4"
+  },
+  "src/app/api/bookings/[id]/route.ts": {
+    "mtime": 1795026785.7573404,
+    "seen": 1795862059.993954,
+    "ast_hash": "7ea31e8bc6283a9dc767dfaaa96d9fa6",
+    "semantic_hash": "7ea31e8bc6283a9dc767dfaaa96d9fa6"
+  },
+  "src/app/api/bookings/route.ts": {
+    "mtime": 1795026785.6773684,
+    "seen": 1795862059.993954,
+    "ast_hash": "62133fc9ae2d1d0ae66810446f42f65f",
+    "semantic_hash": "62133fc9ae2d1d0ae66810446f42f65f"
+  },
+  "src/app/api/spots/route.ts": {
+    "mtime": 1795026785.483681,
+    "seen": 1795862059.993954,
+    "ast_hash": "80a711ffddb6b7192a832f8725c62df4",
+    "semantic_hash": "80a711ffddb6b7192a832f8725c62df4"
+  },
+  "src/app/globals.css": {
+    "mtime": 1795794161.5618138,
+    "seen": 1795862059.993954,
+    "ast_hash": "1ee7dd68d998473ac9229268b14550f8",
+    "semantic_hash": "1ee7dd68d998473ac9229268b14550f8"
+  },
+  "src/app/layout.tsx": {
+    "mtime": 1795027028.8411338,
+    "seen": 1795862059.993954,
+    "ast_hash": "9686d9aee646740e9a61adc6603eeb17",
+    "semantic_hash": "9686d9aee646740e9a61adc6603eeb17"
+  },
+  "src/app/page.tsx": {
+    "mtime": 1795027028.82925,
+    "seen": 1795862059.993954,
+    "ast_hash": "9a82663008d44b8566a70859cad87567",
+    "semantic_hash": "9a82663008d44b8566a70859cad87567"
+  },
+  "src/app/trailer/halls/page.tsx": {
+    "mtime": 1795203451.3224845,
+    "seen": 1795862059.993954,
+    "ast_hash": "8a4aa65c7faa887f33dfd1b2a7b4f0a6",
+    "semantic_hash": "8a4aa65c7faa887f33dfd1b2a7b4f0a6"
+  },
+  "src/app/trailer/page.tsx": {
+    "mtime": 1795030104.129957,
+    "seen": 1795862059.993954,
+    "ast_hash": "ee98208a4108f8299219660769f5a955",
+    "semantic_hash": "ee98208a4108f8299219660769f5a955"
+  },
+  "src/components/trailer/TrailerOverlay.tsx": {
+    "mtime": 1795030606.5895333,
+    "seen": 1795862059.993954,
+    "ast_hash": "311e266fa7a0ad74430adb0814813fa0",
+    "semantic_hash": "311e266fa7a0ad74430adb0814813fa0"
+  },
+  "src/components/trailer/TrailerPlayer.tsx": {
+    "mtime": 1795129228.8792899,
+    "seen": 1795862059.993954,
+    "ast_hash": "322e943719d900ef91622fc0097e7901",
+    "semantic_hash": "322e943719d900ef91622fc0097e7901"
+  },
+  "src/components/trailer/TrailerScene.tsx": {
+    "mtime": 1795129273.7855618,
+    "seen": 1795862059.993954,
+    "ast_hash": "5b546227aa98d3b7a44338df9946364f",
+    "semantic_hash": "5b546227aa98d3b7a44338df9946364f"
+  },
+  "src/components/trailer/halls/HallsTrailerOverlay.tsx": {
+    "mtime": 1795203451.0691035,
+    "seen": 1795862059.993954,
+    "ast_hash": "fa94908be40c4f916bc3ae695325facf",
+    "semantic_hash": "fa94908be40c4f916bc3ae695325facf"
+  },
+  "src/components/trailer/halls/HallsTrailerPlayer.tsx": {
+    "mtime": 1795203451.2059352,
+    "seen": 1795862059.993954,
+    "ast_hash": "cfc93d14ecf4ce53810ce3c04aa2acc2",
+    "semantic_hash": "cfc93d14ecf4ce53810ce3c04aa2acc2"
+  },
+  "src/components/trailer/halls/HallsTrailerScene.tsx": {
+    "mtime": 1795203584.586381,
+    "seen": 1795862059.993954,
+    "ast_hash": "303f48109135c3da9f7412f93db36bdf",
+    "semantic_hash": "303f48109135c3da9f7412f93db36bdf"
+  },
+  "src/components/trailer/halls/timeline.ts": {
+    "mtime": 1795203560.9109335,
+    "seen": 1795862059.993954,
+    "ast_hash": "ca5a437f843ec684430d81396885bd00",
+    "semantic_hash": "ca5a437f843ec684430d81396885bd00"
+  },
+  "src/components/trailer/timeline.ts": {
+    "mtime": 1795030606.3906503,
+    "seen": 1795862059.993954,
+    "ast_hash": "bbd0e1360bc956ba03e4003d3af8828b",
+    "semantic_hash": "bbd0e1360bc956ba03e4003d3af8828b"
+  },
+  "src/components/venue/CartDrawer.tsx": {
+    "mtime": 1795795928.5332298,
+    "seen": 1795862059.993954,
+    "ast_hash": "a0715fb9484c832cfdf49afb30d86ba5",
+    "semantic_hash": "a0715fb9484c832cfdf49afb30d86ba5"
+  },
+  "src/components/venue/Controls.tsx": {
+    "mtime": 1795798295.7279956,
+    "seen": 1795862059.993954,
+    "ast_hash": "b159c46be71b7e64a9d0545e7f1fa3f1",
+    "semantic_hash": "b159c46be71b7e64a9d0545e7f1fa3f1"
+  },
+  "src/components/venue/HallMap.tsx": {
+    "mtime": 1795798494.9325218,
+    "seen": 1795862059.993954,
+    "ast_hash": "86ce1ed93218f3ef568d91317f62d716",
+    "semantic_hash": "86ce1ed93218f3ef568d91317f62d716"
+  },
+  "src/components/venue/HallModel.tsx": {
+    "mtime": 1795128005.4074392,
+    "seen": 1795862059.993954,
+    "ast_hash": "443fd504eca19225b85d4fc217fa0889",
+    "semantic_hash": "443fd504eca19225b85d4fc217fa0889"
+  },
+  "src/components/venue/NavPad.tsx": {
+    "mtime": 1795798594.7700124,
+    "seen": 1795862059.993954,
+    "ast_hash": "54bf50bd1219622331d91c3104a21787",
+    "semantic_hash": "54bf50bd1219622331d91c3104a21787"
+  },
+  "src/components/venue/PlaceholderHall.tsx": {
+    "mtime": 1795118695.9998314,
+    "seen": 1795862059.993954,
+    "ast_hash": "3176d0c0274dbcacb74270c403399e84",
+    "semantic_hash": "3176d0c0274dbcacb74270c403399e84"
+  },
+  "src/components/venue/PortalMesh.tsx": {
+    "mtime": 1795794283.3431604,
+    "seen": 1795862059.993954,
+    "ast_hash": "7f42b2f3579bd1c80c263092a05d9631",
+    "semantic_hash": "7f42b2f3579bd1c80c263092a05d9631"
+  },
+  "src/components/venue/SpotCard.tsx": {
+    "mtime": 1795795928.4351492,
+    "seen": 1795862059.993954,
+    "ast_hash": "31575c7b66b420c9db21170f1d72e333",
+    "semantic_hash": "31575c7b66b420c9db21170f1d72e333"
+  },
+  "src/components/venue/SpotMesh.tsx": {
+    "mtime": 1795030062.1567364,
+    "seen": 1795862059.993954,
+    "ast_hash": "ddee3b92339c6d22277967e823ee4a21",
+    "semantic_hash": "ddee3b92339c6d22277967e823ee4a21"
+  },
+  "src/components/venue/VenueApp.tsx": {
+    "mtime": 1795798494.9335134,
+    "seen": 1795862059.9940171,
+    "ast_hash": "842496ff72756110daa4a928bc67bdda",
+    "semantic_hash": "842496ff72756110daa4a928bc67bdda"
+  },
+  "src/components/venue/VenueLighting.tsx": {
+    "mtime": 1795797368.1754365,
+    "seen": 1795862059.9940171,
+    "ast_hash": "d03ece3e657581f15d3bf89af05ced4c",
+    "semantic_hash": "d03ece3e657581f15d3bf89af05ced4c"
+  },
+  "src/components/venue/VenueModel.tsx": {
+    "mtime": 1795797151.832886,
+    "seen": 1795862059.9940171,
+    "ast_hash": "82cba2eaff2c5b72a001dda74126427c",
+    "semantic_hash": "82cba2eaff2c5b72a001dda74126427c"
+  },
+  "src/components/venue/VenueScene.tsx": {
+    "mtime": 1795797151.832886,
+    "seen": 1795862059.9940171,
+    "ast_hash": "ca9d3648faa914121d70ff63f5507b45",
+    "semantic_hash": "ca9d3648faa914121d70ff63f5507b45"
+  },
+  "src/components/venue/VenueSidebar.tsx": {
+    "mtime": 1795795899.7307587,
+    "seen": 1795862059.9940171,
+    "ast_hash": "cb2d2a0646c423268662d745a5a76b26",
+    "semantic_hash": "cb2d2a0646c423268662d745a5a76b26"
+  },
+  "src/components/venue/adSurface.ts": {
+    "mtime": 1795797016.3309321,
+    "seen": 1795862059.9940171,
+    "ast_hash": "1a38c8a18dae757a811dc98ed361e272",
+    "semantic_hash": "1a38c8a18dae757a811dc98ed361e272"
+  },
+  "src/components/venue/navInput.ts": {
+    "mtime": 1795798278.530888,
+    "seen": 1795862059.9940171,
+    "ast_hash": "d6140d39d4acf6ca0d858b4e53419ab5",
+    "semantic_hash": "d6140d39d4acf6ca0d858b4e53419ab5"
+  },
+  "src/components/venue/spotTexture.ts": {
+    "mtime": 1795026865.9163377,
+    "seen": 1795862059.9940171,
+    "ast_hash": "d032d16242268f41c9f018da494091c4",
+    "semantic_hash": "d032d16242268f41c9f018da494091c4"
+  },
+  "src/components/venue/spotView.ts": {
+    "mtime": 1795026865.814793,
+    "seen": 1795862059.9940171,
+    "ast_hash": "e8a652d7d4128776306e4b820585a435",
+    "semantic_hash": "e8a652d7d4128776306e4b820585a435"
+  },
+  "src/lib/config.ts": {
+    "mtime": 1795118930.0993476,
+    "seen": 1795862059.9940171,
+    "ast_hash": "adf9f3e5e547056d601af36f45cb9d27",
+    "semantic_hash": "adf9f3e5e547056d601af36f45cb9d27"
+  },
+  "src/lib/connections.ts": {
+    "mtime": 1795797618.3601024,
+    "seen": 1795862059.9940171,
+    "ast_hash": "807ecaa2e4a2c2638a2736918fc2c7cd",
+    "semantic_hash": "807ecaa2e4a2c2638a2736918fc2c7cd"
+  },
+  "src/lib/db.ts": {
+    "mtime": 1795125608.4219599,
+    "seen": 1795862059.9940171,
+    "ast_hash": "114ce9466c2293966c3ae173c4d74b38",
+    "semantic_hash": "114ce9466c2293966c3ae173c4d74b38"
+  },
+  "src/lib/hall-list.ts": {
+    "mtime": 1795793706.9344056,
+    "seen": 1795862059.9940171,
+    "ast_hash": "9a963e6bcc05e88a9aa7042314ff853f",
+    "semantic_hash": "9a963e6bcc05e88a9aa7042314ff853f"
+  },
+  "src/lib/hall-spots.ts": {
+    "mtime": 1795793706.9344056,
+    "seen": 1795862059.9940171,
+    "ast_hash": "5e9abaea62b3c623a909fe6572a414d0",
+    "semantic_hash": "5e9abaea62b3c623a909fe6572a414d0"
+  },
+  "src/lib/halls.ts": {
+    "mtime": 1795798380.8049042,
+    "seen": 1795862059.9940171,
+    "ast_hash": "664218517c7cfbc8d1e542e96fee00f6",
+    "semantic_hash": "664218517c7cfbc8d1e542e96fee00f6"
+  },
+  "src/lib/seed.ts": {
+    "mtime": 1795118872.7519555,
+    "seen": 1795862059.9940171,
+    "ast_hash": "d2d6ce72e92f5c57dc02adc26660c76b",
+    "semantic_hash": "d2d6ce72e92f5c57dc02adc26660c76b"
+  },
+  "src/lib/types.ts": {
+    "mtime": 1795118865.077271,
+    "seen": 1795862059.9940171,
+    "ast_hash": "a85b8c5605d6590c09b7981479bfb4bf",
+    "semantic_hash": "a85b8c5605d6590c09b7981479bfb4bf"
+  },
+  "src/lib/venue-catalog.ts": {
+    "mtime": 1795795730.9687426,
+    "seen": 1795862059.9940171,
+    "ast_hash": "1ca45a9f779748754a93e9c646c2eb16",
+    "semantic_hash": "1ca45a9f779748754a93e9c646c2eb16"
+  },
+  "src/lib/venue.ts": {
+    "mtime": 1795795730.7450771,
+    "seen": 1795862059.9940171,
+    "ast_hash": "a9a04a46244e2736886b3ba1f0450a0c",
+    "semantic_hash": "a9a04a46244e2736886b3ba1f0450a0c"
+  },
+  "tsconfig.json": {
+    "mtime": 1795026597.5692835,
+    "seen": 1795862059.9940171,
+    "ast_hash": "ee17fd1c97c735e9f3564e3f5251f125",
+    "semantic_hash": "ee17fd1c97c735e9f3564e3f5251f125"
+  },
+  "AGENTS.md": {
+    "mtime": 1795026652.5850637,
+    "seen": 1795862059.9940171,
+    "ast_hash": "01e8142356e15c3404e0d84c48187cd0",
+    "semantic_hash": "01e8142356e15c3404e0d84c48187cd0"
+  },
+  "CLAUDE.md": {
+    "mtime": 1795026652.5850637,
+    "seen": 1795862059.9940171,
+    "ast_hash": "5c27369b226fcf2be8a6cfe52224e767",
+    "semantic_hash": "5c27369b226fcf2be8a6cfe52224e767"
+  },
+  "README.md": {
+    "mtime": 1795027216.2978578,
+    "seen": 1795862059.9940171,
+    "ast_hash": "e924ee904f93e844f048bca1f4ad9453",
+    "semantic_hash": "e924ee904f93e844f048bca1f4ad9453"
+  },
+  "Sela-map-and-pad.jpg": {
+    "mtime": 1795798636.4170592,
+    "seen": 1795862059.9940171,
+    "ast_hash": "a5c84457ebd746b359b76babb05b8063",
+    "semantic_hash": "a5c84457ebd746b359b76babb05b8063"
+  },
+  "Sela-map-expanded.jpg": {
+    "mtime": 1795798636.4351463,
+    "seen": 1795862059.9940171,
+    "ast_hash": "efbfe700bb5436943a9a7a4b581f1299",
+    "semantic_hash": "efbfe700bb5436943a9a7a4b581f1299"
+  },
+  "Sela-venuehive-upgrade.jpg": {
+    "mtime": 1795797747.021793,
+    "seen": 1795862059.9940171,
+    "ast_hash": "5f7b2fa752df6bfc2d1ea2953dc8a88a",
+    "semantic_hash": "5f7b2fa752df6bfc2d1ea2953dc8a88a"
+  },
+  "facade-comparison.jpg": {
+    "mtime": 1795795204.4165585,
+    "seen": 1795862059.9940171,
+    "ast_hash": "5a6ea328f15f969dc3bb2c6e1daa20d2",
+    "semantic_hash": "5a6ea328f15f969dc3bb2c6e1daa20d2"
+  },
+  "public/file.svg": {
+    "mtime": 1795026597.2964458,
+    "seen": 1795862059.9940171,
+    "ast_hash": "d09f95206c3fa0bb9bd9fefabfd0ea71",
+    "semantic_hash": "d09f95206c3fa0bb9bd9fefabfd0ea71"
+  },
+  "public/globe.svg": {
+    "mtime": 1795026597.3028593,
+    "seen": 1795862059.9940171,
+    "ast_hash": "2aaafa6a49b6563925fe440891e32717",
+    "semantic_hash": "2aaafa6a49b6563925fe440891e32717"
+  },
+  "public/next.svg": {
+    "mtime": 1795026597.3195097,
+    "seen": 1795862059.9940171,
+    "ast_hash": "8e061864f388b47f33a1c3780831193e",
+    "semantic_hash": "8e061864f388b47f33a1c3780831193e"
+  },
+  "public/venue/sela-logo.png": {
+    "mtime": 1795795444.1914022,
+    "seen": 1795862059.9940171,
+    "ast_hash": "41730c2a91554ee01f5455f533f5e74a",
+    "semantic_hash": "41730c2a91554ee01f5455f533f5e74a"
+  },
+  "public/vercel.svg": {
+    "mtime": 1795026597.3295321,
+    "seen": 1795862059.9940171,
+    "ast_hash": "c0af2f507b369b085b35ef4bbe3bcf1e",
+    "semantic_hash": "c0af2f507b369b085b35ef4bbe3bcf1e"
+  },
+  "public/window.svg": {
+    "mtime": 1795026597.3383417,
+    "seen": 1795862059.9940171,
+    "ast_hash": "a2760511c65806022ad20adf74370ff3",
+    "semantic_hash": "a2760511c65806022ad20adf74370ff3"
+  }
+}

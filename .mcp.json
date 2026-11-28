@@ -1,0 +1,23 @@
+{
+  "mcpServers": {
+    "codegraph": {
+      "type": "stdio",
+      "command": "codegraph",
+      "args": [
+        "serve",
+        "--mcp"
+      ],
+      "alwaysLoad": true
+    },
+    "context-mode": {
+      "type": "stdio",
+      "command": "node",
+      "args": [
+        "C:/Users/SV/.claude/mcp-servers/context-mode/start.mjs"
+      ],
+      "env": {
+        "CLAUDE_PROJECT_DIR": "C:/Users/SV/Desktop/sela"
+      }
+    }
+  }
+}
