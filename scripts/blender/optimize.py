@@ -77,6 +77,7 @@ def cap_for(n_uses, size, thin):
 
 keep, far, small, hardware = [], 0, 0, 0
 caps = {}
+big = {}  # source mesh -> is it a big piece (6 m or more)?
 for orig, mw, mn, mx in survey:
     c = (mn + mx) / 2
     d = mx - mn
@@ -95,6 +96,7 @@ for orig, mw, mn, mx in survey:
     dims = sorted(orig.dimensions)
     thin = dims[1] if dims[0] < 0.005 else dims[0]
     caps[orig.data.name] = cap_for(n_uses, size, thin)
+    big[orig.data.name] = big.get(orig.data.name, False) or size >= 6
 stats.update(instances=len(survey), removed_far=far, removed_small=small, removed_hardware=hardware, kept=len(keep))
 log("kept", len(keep), "far", far, "small", small, "repeated hardware", hardware)
 
@@ -102,17 +104,25 @@ mesh_users = {}
 for o in bpy.data.objects:
     if o.type == "MESH":
         mesh_users.setdefault(o.data.name, []).append(o)
-decimated = 0
+# Collapsing a big piece below this ratio wrecks it where people look at it closely (the long
+# round ducts under the ceiling turned into spiky stars), so big pieces never go below it.
+MIN_BIG_RATIO = 0.3
+decimated = protected = 0
 for name, cap in caps.items():
     me = bpy.data.meshes[name]
     tris = tri_count(me)
     if tris > cap:
+        ratio = max(0.004, cap / tris)
+        if big[name] and ratio < MIN_BIG_RATIO:
+            ratio = MIN_BIG_RATIO
+            protected += 1
         for o in mesh_users.get(name, []):
             if not any(m.type == "DECIMATE" for m in o.modifiers):
                 m = o.modifiers.new("dec", "DECIMATE")
-                m.ratio = max(0.004, cap / tris)
+                m.ratio = ratio
                 m.use_collapse_triangulate = True
         decimated += 1
+stats["protected_big_meshes"] = protected
 stats["decimated_meshes"] = decimated
 bpy.context.view_layer.update()
 deps = bpy.context.evaluated_depsgraph_get()
