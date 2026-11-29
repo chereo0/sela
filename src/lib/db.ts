@@ -17,7 +17,11 @@ interface Db {
   bookings: Booking[];
 }
 
-const DB_PATH = path.join(process.cwd(), "data", "db.json");
+// Vercel's filesystem is read-only except /tmp. Data there is per-instance and
+// wiped on cold start — fine for a demo, not for real bookings.
+const DB_PATH = process.env.VERCEL
+  ? path.join("/tmp", "sela-db.json")
+  : path.join(process.cwd(), "data", "db.json");
 
 let queue: Promise<unknown> = Promise.resolve();
 
