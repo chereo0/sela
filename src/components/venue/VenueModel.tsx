@@ -74,6 +74,15 @@ interface Prepared {
   overlays: Map<string, AdOverlay[]>;
 }
 
+// Venue Hive's ad materials: SketchUp's pink (posters) and blue (screens), or any material named so
+const AD_MATERIALS = new Set(["[0003_DeepPink]", "[0004_HotPink]", "[0098_DodgerBlue]"]);
+function isAdMaterial(material: THREE.Material | THREE.Material[]): boolean {
+  return (Array.isArray(material) ? material : [material]).some((m) => {
+    const name = m?.name ?? "";
+    return AD_MATERIALS.has(name) || /poster|posteer|screen|blue/i.test(name);
+  });
+}
+
 function isRoof(obj: THREE.Object3D): boolean {
   for (let p: THREE.Object3D | null = obj; p; p = p.parent) if (ROOF.test(p.name)) return true;
   return false;
@@ -132,7 +141,14 @@ function prepare(scene: THREE.Object3D, surfaceToSpot: Map<string, string>, sket
     }
     // which ad spot (if any) this mesh belongs to: its own name or an ancestor's
     let spotId: string | null = null;
-    for (let p: THREE.Object3D | null = mesh; p && !spotId; p = p.parent) spotId = surfaceToSpot.get(p.name) ?? null;
+    let owner: THREE.Object3D | null = null;
+    for (let p: THREE.Object3D | null = mesh; p && !spotId; p = p.parent) {
+      spotId = surfaceToSpot.get(p.name) ?? null;
+      if (spotId) owner = p;
+    }
+    // a spot node split into parts by material (wall + poster face): only its ad-material parts
+    // are the ad, the same rule Venue Hive uses. Sela's own supplement walls are whole meshes.
+    if (spotId && owner !== mesh && !sketchup && !isAdMaterial(mesh.material)) spotId = null;
     if (spotId) {
       mesh.userData.spotId = spotId;
       // own material copy so highlighting one spot doesn't light up every poster
