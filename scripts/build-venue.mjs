@@ -9,19 +9,25 @@ const SHIFT = [-HALL1[0], -HALL1[2], HALL1[1]];
 const toSite = (p) => p.map((v, i) => +(v + SHIFT[i]).toFixed(3));
 
 const HALL_IDS = { "Hall 1": "hall1", "Hall 2": "hall2", "Hall 3": "hall3" };
-// Hall 1's outdoor signage was re-cut by Venue Hive (Hall_1_signage_v2): those spots come from the
-// newer list, everything else from the original inventory (public/venue/hall1.glb is merged the same
-// way by scripts/blender/merge_exterior.py)
-const HALL1_OUTDOOR_V2 = JSON.parse(readFileSync("docs/research/venuehive/spots-hall1-outdoor-v2.json", "utf8"));
-// …plus the few indoor spots taken from the same newer model (each replaces an original surface)
-const HALL1_INDOOR_V2 = JSON.parse(readFileSync("docs/research/venuehive/spots-hall1-indoor-v2.json", "utf8"));
-const REPLACED = new Set(HALL1_INDOOR_V2.replaces);
+// mesh names in a GLB (to drop spots whose surface the model doesn't have)
+function glbNodeNames(path) {
+  const b = readFileSync(path);
+  const json = JSON.parse(b.subarray(20, 20 + b.readUInt32LE(12)).toString());
+  return new Set(json.nodes.map((n) => n.name));
+}
+const surfaceOf = (s) => s.sceneSurfaceId || s.code || s.name;
+
+// Hall 1 was re-cut by Venue Hive (Hall_1_signage_v2.glb = public/venue/hall1.glb, inside and out):
+// its spots come from Venue Hive's current list (docs/research/venuehive/spots-hall1.json, captured
+// 2026-11-30). That list still names some old surfaces the model no longer has; like Venue Hive's
+// own viewer, only spots with a surface in the model (and active) are shown.
+const HALL1_NODES = glbNodeNames("public/venue/hall1.glb");
+const hall1All = JSON.parse(readFileSync("docs/research/venuehive/spots-hall1.json", "utf8"));
+const HALL1_SPOTS = hall1All.filter((s) => s.isActive !== false && HALL1_NODES.has(surfaceOf(s)));
+console.log(`hall1: ${HALL1_SPOTS.length} of ${hall1All.length} Venue Hive spots have a surface in the model`);
 const raw = [
-  ...JSON.parse(readFileSync("docs/research/venuehive/spots.json", "utf8")).filter(
-    (s) => !(s.hall === "Hall 1" && s.environment === "outdoor") && !REPLACED.has(s.sceneSurfaceId || s.code || s.name),
-  ),
-  ...HALL1_OUTDOOR_V2,
-  ...HALL1_INDOOR_V2.spots,
+  ...JSON.parse(readFileSync("docs/research/venuehive/spots.json", "utf8")).filter((s) => s.hall !== "Hall 1"),
+  ...HALL1_SPOTS,
 ];
 const presets = JSON.parse(readFileSync("docs/research/venuehive/camera-presets.json", "utf8"));
 

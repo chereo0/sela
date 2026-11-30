@@ -150,7 +150,9 @@ export function VenueApp() {
         const toCentre = new THREE.Vector3(stage.explore.target[0] - info.centre.x, 0, stage.explore.target[2] - info.centre.z);
         if (!info.facing && n.dot(toCentre) < 0) n.negate();
         const cam = info.centre.clone().addScaledVector(n, dist);
-        cam.y = Math.max(info.centre.y, 2) + 1.2;
+        // high spots (hanging screens, top bands): look up at them from below, like a visitor,
+        // instead of from their own height up among the ceiling ducts
+        cam.y = info.centre.y > 5 ? Math.max(2, info.centre.y - dist * 0.5) : Math.max(info.centre.y, 2) + 1.2;
         return { camera: cam, target: info.centre.clone() };
       }
       const p = new THREE.Vector3(...spot.position);

@@ -1,8 +1,0 @@
-{
-  "_note": "Hall 1 indoor spots Venue Hive re-cut in Hall_1_signage_v2 that Sela takes over (captured 2026-11-28 from 3d.impressiv.sa). 'replaces' = surfaces of the original inventory they supersede; scripts/blender/merge_exterior.py swaps the same meshes in public/venue/hall1.glb.",
-  "replaces": ["indoor left_enterance_Poster_6"],
-  "spots": [
-    {"hall":"Hall 1","id":"cmx0cgdn5000a8zrem9hzf0sy","name":"H1AMJ-IN-H1C-WB-02","code":"H1AMJ-IN-H1C-WB-02","sceneSurfaceId":"H1AMJ-IN-H1C-WB-02","width":16.2,"height":6.5,"price":5000,"status":"available","environment":"indoor","displayType":"branding","isActive":true,"sortOrder":0,"spotKind":"poster","pairKey":null,"zone":null,"wall":"back","material":"BANNER","orientation":"HALL 1C","signageType":"WALL BRANDING","faces":1,"sqm":105.3,"operationsFee":13689,"advertisingSpaceFee":null,"locationLabel":null,"posX":18684.834,"posY":3.221,"posZ":-5391.077,"rotY":0,"anchorPosX":null,"anchorPosY":null,"anchorPosZ":null,"anchorTargetX":null,"anchorTargetY":null,"anchorTargetZ":null},
-    {"hall":"Hall 1","id":"cmqq3za17000755refukw4153","name":"H1AMJ-IN-H1A-WB-01","code":"H1AMJ-IN-H1A-WB-01","sceneSurfaceId":"H1AMJ-IN-H1A-WB-01","width":19,"height":6.5,"price":5000,"status":"available","environment":"indoor","displayType":"branding","isActive":true,"sortOrder":36,"spotKind":"poster","pairKey":null,"zone":"left_wing","wall":"right","material":"BANNER","orientation":"MAJILIS FACADE HALL 1A","signageType":"WALL BRANDING","faces":1,"sqm":123.5,"operationsFee":16055,"advertisingSpaceFee":null,"locationLabel":null,"posX":18690.471,"posY":3.969,"posZ":-5380.207,"rotY":0,"anchorPosX":null,"anchorPosY":null,"anchorPosZ":null,"anchorTargetX":null,"anchorTargetY":null,"anchorTargetZ":null}
-  ]
-}
