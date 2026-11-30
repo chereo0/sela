@@ -79,7 +79,7 @@ const add = (a: Vec3, b: Vec3): Vec3 => [a[0] + b[0], a[1] + b[1], a[2] + b[2]];
 function SceneContent(props: VenueSceneProps) {
   const { stage, surfaceToSpot, highlight, mode, onHover } = props;
   const orbit = mode === "orbit";
-  const focus: THREE.Vector3 | null = !orbit && props.view ? props.view.target : null;
+  const focus = !orbit ? props.view : null;
   const modelPos = add(MODEL_SHIFT, stage.shift);
   const [colliders, setColliders] = useState<Record<string, HallColliders>>({});
   const [hoveredPortal, setHoveredPortal] = useState<string | null>(null);

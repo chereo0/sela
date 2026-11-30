@@ -199,8 +199,8 @@ export interface WalkTarget {
 interface WalkControlsProps {
   /** Floor point the visitor clicked — walk there. */
   walkTarget: WalkTarget | null;
-  /** Point to turn and face (when an ad is selected). */
-  focus: THREE.Vector3 | null;
+  /** Selected ad's camera view: walk up to stand in front of it and face it (like explore's fly-to). */
+  focus: SpotView | null;
   focusId: number;
   world: WalkWorld;
   /** Jump to another place (portal to another hall) */
@@ -209,6 +209,38 @@ interface WalkControlsProps {
 
 const EYE_HEIGHT = 1.7;
 const LOOK_SPEED = 0.0035;
+// how far in front of a selected ad the visitor stops (metres, on the ground)
+const FOCUS_MIN_DIST = 2.5;
+const FOCUS_MAX_DIST = 14;
+
+interface Glide {
+  fromX: number;
+  fromZ: number;
+  fromFloor: number;
+  toX: number;
+  toZ: number;
+  toFloor: number;
+  t: number;
+  duration: number;
+}
+
+/**
+ * Where to stand to look at a selected ad: on the floor below the view's camera, kept a sensible
+ * distance from the ad. Null when there is no floor there (then the visitor only turns to face it).
+ */
+function standPoint(view: SpotView, world: WalkWorld): { x: number; z: number; floor: number } | null {
+  if (!world.floorAt) return null;
+  const dx = view.camera.x - view.target.x;
+  const dz = view.camera.z - view.target.z;
+  const len = Math.hypot(dx, dz);
+  if (len < 1e-3) return null;
+  const dist = THREE.MathUtils.clamp(len, FOCUS_MIN_DIST, FOCUS_MAX_DIST);
+  const x = view.target.x + (dx / len) * dist;
+  const z = view.target.z + (dz / len) * dist;
+  // search down from just above the view's camera, so ceilings above it don't count as floor
+  const floor = world.floorAt(x, z, view.camera.y + 0.5);
+  return floor === null ? null : { x, z, floor };
+}
 
 function isTyping(): boolean {
   const el = document.activeElement;
@@ -230,6 +262,9 @@ export function WalkControls({ walkTarget, focus, focusId, world, teleport }: Wa
   const target = useRef<THREE.Vector3 | null>(null);
   const facing = useRef<THREE.Vector3 | null>(null);
   const jump = useRef<Teleport | null>(null);
+  const glide = useRef<Glide | null>(null);
+  const pendingFocus = useRef<SpotView | null>(null);
+  const mountFocusId = useRef(focusId);
   const marker = useRef<THREE.Mesh>(null);
 
   useEffect(() => {
@@ -241,7 +276,10 @@ export function WalkControls({ walkTarget, focus, focusId, world, teleport }: Wa
   }, [teleport]);
 
   useEffect(() => {
-    facing.current = focus ? focus.clone() : null;
+    facing.current = focus ? focus.target.clone() : null;
+    glide.current = null;
+    // entering walk mode only turns toward the last ad; picking an ad while walking walks up to it
+    pendingFocus.current = focus && focusId !== mountFocusId.current ? focus : null;
   }, [focus, focusId]);
 
   useEffect(() => {
@@ -258,7 +296,10 @@ export function WalkControls({ walkTarget, focus, focusId, world, teleport }: Wa
       const dy = e.clientY - l.lastY;
       l.lastX = e.clientX;
       l.lastY = e.clientY;
-      if (dx || dy) facing.current = null;
+      if (dx || dy) {
+        facing.current = null;
+        glide.current = null;
+      }
       l.yaw += dx * LOOK_SPEED;
       l.pitch = THREE.MathUtils.clamp(l.pitch + dy * LOOK_SPEED, -1.2, 1.2);
     };
@@ -309,6 +350,7 @@ export function WalkControls({ walkTarget, focus, focusId, world, teleport }: Wa
       l.ready = true; // a portal arrival replaces the default start position
       target.current = null;
       facing.current = null;
+      glide.current = null;
     }
 
     if (!l.ready) {
@@ -319,6 +361,41 @@ export function WalkControls({ walkTarget, focus, focusId, world, teleport }: Wa
       l.yaw = world.openYaw?.(sx, l.floor + EYE_HEIGHT, sz) ?? syaw;
       l.pitch = 0.04;
       l.ready = true;
+    }
+
+    // a newly selected ad: glide to a spot in front of it (straight line, like explore's fly-to)
+    if (pendingFocus.current) {
+      const view = pendingFocus.current;
+      pendingFocus.current = null;
+      const stand = standPoint(view, world);
+      if (stand) {
+        const dist = Math.hypot(stand.x - pos.x, stand.z - pos.z);
+        glide.current = {
+          fromX: pos.x,
+          fromZ: pos.z,
+          fromFloor: l.floor,
+          toX: stand.x,
+          toZ: stand.z,
+          toFloor: stand.floor,
+          t: 0,
+          duration: THREE.MathUtils.clamp(dist / 18, 0.6, 2.2),
+        };
+        target.current = null;
+      }
+    }
+
+    if (glide.current) {
+      const g = glide.current;
+      g.t = Math.min(1, g.t + dt / g.duration);
+      const e = g.t < 0.5 ? 4 * g.t ** 3 : 1 - (-2 * g.t + 2) ** 3 / 2; // ease in-out
+      pos.x = THREE.MathUtils.lerp(g.fromX, g.toX, e);
+      pos.z = THREE.MathUtils.lerp(g.fromZ, g.toZ, e);
+      l.floor = THREE.MathUtils.lerp(g.fromFloor, g.toFloor, e);
+      pos.y = l.floor + EYE_HEIGHT;
+      if (g.t >= 1) {
+        glide.current = null;
+        if (focus) facing.current = focus.target.clone(); // finish turning toward it on arrival
+      }
     }
 
     // turn toward a selected ad
@@ -348,6 +425,7 @@ export function WalkControls({ walkTarget, focus, focusId, world, teleport }: Wa
 
     if (forward || strafe) {
       target.current = null;
+      glide.current = null; // the visitor takes over
       const sin = Math.sin(l.yaw);
       const cos = Math.cos(l.yaw);
       // forward = (-sin, -cos), right = (cos, -sin)
