@@ -17,9 +17,13 @@ THREE.Mesh.prototype.raycast = acceleratedRaycast;
 THREE.BufferGeometry.prototype.computeBoundsTree = computeBoundsTree;
 THREE.BufferGeometry.prototype.disposeBoundsTree = disposeBoundsTree;
 
-/** three.js GLTFLoader renames nodes the same way (spaces → _, drops [ ] . : /). */
+/**
+ * Key for matching a spot's surface name to a model node: three.js GLTFLoader renames nodes the
+ * same way (spaces → _, drops [ ] . : /). Trailing spaces/underscores are ignored, as Venue Hive
+ * does — some Hall 2 nodes are named "… Poster " while the spot says "… Poster".
+ */
 export function sanitizeName(name: string): string {
-  return name.replace(/\s/g, "_").replace(/[[\].:/]/g, "");
+  return name.trim().replace(/\s/g, "_").replace(/[[\].:/]/g, "").replace(/_+$/, "");
 }
 
 /** Where a spot's real object sits in the scene (world space), for camera flights. */
@@ -136,7 +140,7 @@ function prepare(scene: THREE.Object3D, surfaceToSpot: Map<string, string>, sket
     projectAsphalt(mesh);
     // surfaces of spots that are not sold: plain fascia, no picture that looks like an ad
     let plain = false;
-    for (let p: THREE.Object3D | null = mesh; p && !plain; p = p.parent) plain = PLAIN.has(p.name);
+    for (let p: THREE.Object3D | null = mesh; p && !plain; p = p.parent) plain = PLAIN.has(sanitizeName(p.name));
     if (plain) {
       const mats = (Array.isArray(mesh.material) ? mesh.material : [mesh.material]).map((m) => {
         const c = m.clone() as THREE.MeshStandardMaterial;
@@ -154,7 +158,7 @@ function prepare(scene: THREE.Object3D, surfaceToSpot: Map<string, string>, sket
     let spotId: string | null = null;
     let owner: THREE.Object3D | null = null;
     for (let p: THREE.Object3D | null = mesh; p && !spotId; p = p.parent) {
-      spotId = surfaceToSpot.get(p.name) ?? null;
+      spotId = surfaceToSpot.get(sanitizeName(p.name)) ?? null;
       if (spotId) owner = p;
     }
     // a spot node split into parts by material (wall + poster face): only its ad-material parts
