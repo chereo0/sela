@@ -74,6 +74,8 @@ interface Prepared {
   overlays: Map<string, AdOverlay[]>;
 }
 
+const PLAIN_METAL = /^Metal Plate$/;
+
 // Venue Hive's ad materials: SketchUp's pink (posters) and blue (screens), or any material named so
 const AD_MATERIALS = new Set(["[0003_DeepPink]", "[0004_HotPink]", "[0098_DodgerBlue]"]);
 function isAdMaterial(material: THREE.Material | THREE.Material[]): boolean {
@@ -120,6 +122,15 @@ function prepare(scene: THREE.Object3D, surfaceToSpot: Map<string, string>, sket
       for (const t of [std.map, std.normalMap, std.roughnessMap, std.aoMap]) if (t) t.anisotropy = 16;
       // the plazas' flat slab texture becomes real-looking paving
       if (std.isMeshStandardMaterial && PAVING_MATERIAL.test(std.name)) applyPaving(std);
+      // the floor's perforated metal strips (Hall 1's grid lines): plain, no hole texture
+      if (std.isMeshStandardMaterial && PLAIN_METAL.test(std.name)) {
+        std.map = null;
+        std.normalMap = null; // its normal map still drew the holes as dents
+        std.color.set("#a1a09d"); // the texture's average tone
+        std.metalness = 0.3; // fully metallic mirrored the warm sky as a brown tint
+        std.roughness = 0.7;
+        std.needsUpdate = true;
+      }
     }
     // roads: their own UVs smear the asphalt into streaks, so map them from above instead
     projectAsphalt(mesh);
