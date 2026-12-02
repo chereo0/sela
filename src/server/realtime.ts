@@ -12,7 +12,7 @@ const TOPIC: Record<Channel, string> = { spot: "venue", admin: "admin" };
 
 export async function publish(channel: Channel, payload: { event: string } & Record<string, unknown>) {
   const url = process.env.NEXT_PUBLIC_SUPABASE_URL;
-  const key = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY;
+  const key = process.env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY ?? process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY;
   if (!url || !key) return; // realtime not configured: clients still get fresh data on their next load
   try {
     // Realtime's HTTP broadcast endpoint: no socket needed from a serverless function
