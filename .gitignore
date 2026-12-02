@@ -32,6 +32,7 @@ yarn-error.log*
 
 # env files (can opt-in for committing if needed)
 .env*
+!.env.example
 
 # vercel
 .vercel
@@ -45,3 +46,6 @@ Sela-reel.mp4
 Sela-trailer*.mp4
 Sela-halls-preview*.mp4
 Sela-website-demo.mp4
+
+# prisma generated client
+/src/generated/

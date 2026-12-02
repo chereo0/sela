@@ -1,0 +1,197 @@
+// Sela — exhibition ad-space management (PostgreSQL on Supabase).
+// Migrations: npm run db:migrate   ·   Seed spots from the venue catalog: npm run db:seed
+
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+enum Role {
+  ADMIN
+  CLIENT
+}
+
+/// AVAILABLE → RESERVED (a pending booking) → BOOKED (confirmed). UNAVAILABLE = taken off sale by an admin.
+enum SpotStatus {
+  AVAILABLE
+  RESERVED
+  BOOKED
+  UNAVAILABLE
+}
+
+enum PricingModel {
+  FIXED
+  PER_SQM
+}
+
+enum BookingStatus {
+  PENDING
+  CONFIRMED
+  CANCELLED
+  REJECTED
+}
+
+enum PaymentStatus {
+  PENDING
+  PAID
+  FAILED
+  REFUNDED
+}
+
+/// App profile of a Supabase Auth user (the password lives in Supabase Auth, bcrypt-hashed).
+model User {
+  id        String     @id @db.Uuid // = auth.users.id
+  name      String
+  email     String     @unique
+  role      Role       @default(CLIENT)
+  createdAt DateTime   @default(now())
+  updatedAt DateTime   @updatedAt
+  companies Company[]
+  auditLogs AuditLog[]
+  events    BookingEvent[]
+}
+
+model Company {
+  id            String    @id @default(cuid())
+  companyName   String
+  contactPerson String
+  /// lower-cased; one company per contact email, so repeat customers aren't duplicated
+  email         String    @unique
+  phone         String
+  description   String?
+  userId        String?   @db.Uuid
+  user          User?     @relation(fields: [userId], references: [id], onDelete: SetNull)
+  createdAt     DateTime  @default(now())
+  updatedAt     DateTime  @updatedAt
+  bookings      Booking[]
+
+  @@index([companyName])
+}
+
+model Hall {
+  id          String   @id // "hall1" … (same ids as the 3D app)
+  name        String
+  description String?
+  /// { width, depth, height } in metres
+  dimensions  Json?
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+  spots       Spot[]
+}
+
+model Spot {
+  id                  String        @id @default(cuid())
+  /// stable id shared with the 3D catalog (Venue Hive id or sela-…)
+  spotId              String        @unique
+  name                String
+  hallId              String
+  hall                Hall          @relation(fields: [hallId], references: [id])
+  zone                String?
+  environment         String        // indoor | outdoor
+  format              String        // branding | digital
+  kind                String        // poster | ceiling_screen
+  /// mesh names of this spot in the 3D models
+  surfaces            String[]
+  positionX           Float
+  positionY           Float
+  positionZ           Float
+  rotationX           Float         @default(0)
+  rotationY           Float         @default(0)
+  rotationZ           Float         @default(0)
+  /// size as built in the 3D model (the geometry is scaled from this)
+  baseWidth           Decimal       @db.Decimal(8, 2)
+  baseHeight          Decimal       @db.Decimal(8, 2)
+  width               Decimal       @db.Decimal(8, 2)
+  height              Decimal       @db.Decimal(8, 2)
+  depth               Decimal?      @db.Decimal(8, 2)
+  area                Decimal       @db.Decimal(10, 2)
+  pricingModel        PricingModel  @default(FIXED)
+  price               Decimal       @db.Decimal(12, 2)
+  pricePerSquareMeter Decimal?      @db.Decimal(12, 2)
+  status              SpotStatus    @default(AVAILABLE)
+  createdAt           DateTime      @default(now())
+  updatedAt           DateTime      @updatedAt
+  bookings            Booking[]
+
+  @@index([hallId, status])
+  @@index([status])
+}
+
+model Booking {
+  id                 String        @id @default(cuid())
+  bookingReference   String        @unique
+  companyId          String
+  company            Company       @relation(fields: [companyId], references: [id])
+  spotId             String
+  spot               Spot          @relation(fields: [spotId], references: [id])
+  status             BookingStatus @default(PENDING)
+  /// = spotId while the booking is PENDING or CONFIRMED, null otherwise:
+  /// the unique index makes a second active booking of the same spot impossible
+  activeSpotKey      String?       @unique
+  startDate          DateTime?     @db.Date
+  endDate            DateTime?     @db.Date
+  /// { width, height, depth } at booking time
+  dimensionsSnapshot Json
+  areaSnapshot       Decimal       @db.Decimal(10, 2)
+  priceSnapshot      Decimal       @db.Decimal(12, 2)
+  notes              String?
+  bookingDate        DateTime      @default(now())
+  createdAt          DateTime      @default(now())
+  updatedAt          DateTime      @updatedAt
+  payments           Payment[]
+  events             BookingEvent[]
+
+  @@index([status])
+  @@index([spotId])
+  @@index([companyId])
+  @@index([bookingDate])
+}
+
+/// every status change of a booking (history is never deleted)
+model BookingEvent {
+  id         String         @id @default(cuid())
+  bookingId  String
+  booking    Booking        @relation(fields: [bookingId], references: [id], onDelete: Cascade)
+  fromStatus BookingStatus?
+  toStatus   BookingStatus
+  userId     String?        @db.Uuid
+  user       User?          @relation(fields: [userId], references: [id], onDelete: SetNull)
+  note       String?
+  createdAt  DateTime       @default(now())
+
+  @@index([bookingId])
+}
+
+model Payment {
+  id                   String        @id @default(cuid())
+  bookingId            String
+  booking              Booking       @relation(fields: [bookingId], references: [id])
+  amount               Decimal       @db.Decimal(12, 2)
+  currency             String        @default("SAR")
+  paymentStatus        PaymentStatus @default(PENDING)
+  paymentMethod        String?
+  transactionReference String?       @unique
+  createdAt            DateTime      @default(now())
+  updatedAt            DateTime      @updatedAt
+
+  @@index([bookingId])
+}
+
+/// important admin operations (price/size/status changes, booking decisions)
+model AuditLog {
+  id        String   @id @default(cuid())
+  userId    String?  @db.Uuid
+  user      User?    @relation(fields: [userId], references: [id], onDelete: SetNull)
+  action    String
+  entity    String
+  entityId  String
+  data      Json?
+  createdAt DateTime @default(now())
+
+  @@index([entity, entityId])
+  @@index([createdAt])
+}

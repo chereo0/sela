@@ -1,17 +1,14 @@
-import { updateBookingStatus } from "@/lib/db";
-import type { BookingStatus } from "@/lib/types";
+import { requireUser } from "@/server/auth";
+import { body, ok, route } from "@/server/http";
+import { BookingPatch, getBooking, updateBooking } from "@/server/services/bookings";
 
-const STATUSES: BookingStatus[] = ["pending", "approved", "rejected"];
+type Ctx = { params: Promise<{ id: string }> };
 
-// NOTE: draft — no auth yet. Protect admin endpoints before going live.
-export async function PATCH(request: Request, { params }: { params: Promise<{ id: string }> }) {
-  const { id } = await params;
-  const body = (await request.json().catch(() => null)) as { status?: unknown } | null;
-  const status = body?.status as BookingStatus;
-  if (!STATUSES.includes(status)) {
-    return Response.json({ error: "Invalid status." }, { status: 400 });
-  }
-  const booking = await updateBookingStatus(id, status);
-  if (!booking) return Response.json({ error: "Booking not found." }, { status: 404 });
-  return Response.json({ booking });
-}
+/** GET /api/bookings/:id (id or reference) — with its full history */
+export const GET = route<Ctx>(async (_req, { params }) => ok(await getBooking((await params).id, await requireUser())));
+
+/** PATCH /api/bookings/:id — { status?, paymentStatus?, note? } (admin; clients may cancel their own pending request) */
+export const PATCH = route<Ctx>(async (request, { params }) => {
+  const user = await requireUser();
+  return ok(await updateBooking((await params).id, await body(request, BookingPatch), user));
+});

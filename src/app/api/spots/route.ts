@@ -1,8 +1,11 @@
-import { getAdTypes, getSpots } from "@/lib/db";
+import { currentUser } from "@/server/auth";
+import { ok, query, route } from "@/server/http";
+import { listSpots, SpotFilter } from "@/server/services/spots";
 
 export const dynamic = "force-dynamic";
 
-export async function GET() {
-  const [adTypes, spots] = await Promise.all([getAdTypes(), getSpots()]);
-  return Response.json({ adTypes, spots });
-}
+/** GET /api/spots — every spot with live size, price and status (admins also get who holds it). */
+export const GET = route(async (request) => {
+  const user = await currentUser();
+  return ok(await listSpots(query(request, SpotFilter), user?.role === "ADMIN"));
+});
