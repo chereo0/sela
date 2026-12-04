@@ -1,0 +1,1548 @@
+{
+ "hall": "hall1",
+ "spots": [
+  {
+   "surface": "H1-OUT-CRP-GB-01",
+   "baseId": "cmx0cgbni00008zre9z14xmd6",
+   "change": "kept",
+   "part": null,
+   "width": 45.83,
+   "height": 12.09,
+   "sqm": 554.08,
+   "centre": [
+    18666.031,
+    5358.889,
+    6.854
+   ],
+   "panels": 198
+  },
+  {
+   "surface": "H1-OUT-CRP-GB-03",
+   "baseId": "cmx0cgbtd00018zreun6seig3",
+   "change": "kept",
+   "part": null,
+   "width": 20,
+   "height": 2.25,
+   "sqm": 45,
+   "centre": [
+    18760.993,
+    5322.31,
+    1.875
+   ],
+   "panels": 1
+  },
+  {
+   "surface": "H1-OUT-CRP-GB-04",
+   "baseId": "cmx0cgbw700028zrewbsbcqzo",
+   "change": "kept",
+   "part": null,
+   "width": 15.81,
+   "height": 12.09,
+   "sqm": 191.14,
+   "centre": [
+    18778.425,
+    5317.051,
+    6.854
+   ],
+   "panels": 72
+  },
+  {
+   "surface": "H1-OUT-CRP-GB-05",
+   "baseId": "cmx0cgbz000038zrew2gkcwti",
+   "change": "kept",
+   "part": null,
+   "width": 24.81,
+   "height": 12.09,
+   "sqm": 299.95,
+   "centre": [
+    18822.38,
+    5300.69,
+    6.854
+   ],
+   "panels": 112
+  },
+  {
+   "surface": "H1-OUT-CRP-GB-06",
+   "baseId": "cmx0cgc3g00048zrer82sj47c",
+   "change": "kept",
+   "part": null,
+   "width": 20,
+   "height": 2.25,
+   "sqm": 45,
+   "centre": [
+    18843.294,
+    5291.674,
+    1.875
+   ],
+   "panels": 1
+  },
+  {
+   "surface": "H1-OUT-CRP-GB-08",
+   "baseId": "cmx0cgcav00058zreaeeaj58u",
+   "change": "kept",
+   "part": null,
+   "width": 25.92,
+   "height": 12.2,
+   "sqm": 316.22,
+   "centre": [
+    18932.698,
+    5259.62,
+    6.87
+   ],
+   "panels": 1
+  },
+  {
+   "surface": "H1-OUT-UAF-GB-00",
+   "baseId": "cmx0cgce000068zresngkotqb",
+   "change": "kept",
+   "part": null,
+   "width": 7.09,
+   "height": 4.59,
+   "sqm": 32.54,
+   "centre": [
+    18675.734,
+    5355.266,
+    3.105
+   ],
+   "panels": 1
+  },
+  {
+   "surface": "H1A-IN-HSC-03-Double Sided",
+   "baseId": "cmx0cgec1000b8zre7b5wr3o7",
+   "change": "kept",
+   "part": null,
+   "width": 5.17,
+   "height": 2.41,
+   "sqm": 12.46,
+   "centre": [
+    18781.406,
+    5342.471,
+    10.075
+   ],
+   "panels": 2
+  },
+  {
+   "surface": "H1AMJ-IN-CC-01",
+   "baseId": "cmx0cgd3f00078zregfmkn9db",
+   "change": "kept",
+   "part": null,
+   "width": 4.5,
+   "height": 4,
+   "sqm": 18,
+   "centre": [
+    18706.594,
+    5345.983,
+    2.75
+   ],
+   "panels": 6
+  },
+  {
+   "surface": "H1AMJ-IN-CC-02",
+   "baseId": "cmx0cgd6f00088zre68vgsfta",
+   "change": "kept",
+   "part": null,
+   "width": 4.5,
+   "height": 4,
+   "sqm": 18,
+   "centre": [
+    18699.567,
+    5348.599,
+    2.75
+   ],
+   "panels": 6
+  },
+  {
+   "surface": "H1AMJ-IN-CC-03",
+   "baseId": "cmx0cgd9800098zrel1deh514",
+   "change": "kept",
+   "part": null,
+   "width": 4.5,
+   "height": 4,
+   "sqm": 18,
+   "centre": [
+    18692.537,
+    5351.215,
+    2.75
+   ],
+   "panels": 6
+  },
+  {
+   "surface": "H1AMJ-IN-H1C-WB-02",
+   "baseId": "cmx0cgdn5000a8zrem9hzf0sy",
+   "change": "kept",
+   "part": null,
+   "width": 16.47,
+   "height": 7.69,
+   "sqm": 126.65,
+   "centre": [
+    18685.552,
+    5390.81,
+    4.595
+   ],
+   "panels": 2
+  },
+  {
+   "surface": "H1AMJ-IN-VW",
+   "baseId": "cmx0cgerw000c8zre9qws1ctq",
+   "change": "kept",
+   "part": null,
+   "width": 16,
+   "height": 7,
+   "sqm": 112,
+   "centre": [
+    18699.827,
+    5349.301,
+    8.25
+   ],
+   "panels": 1
+  },
+  {
+   "surface": "H1B-IN-CC-04",
+   "baseId": "cmx0cgf2t000d8zreooelozji",
+   "change": "kept",
+   "part": null,
+   "width": 5.8,
+   "height": 3.5,
+   "sqm": 20.3,
+   "centre": [
+    18946.194,
+    5307.099,
+    2.5
+   ],
+   "panels": 4
+  },
+  {
+   "surface": "H1B-IN-CC-05",
+   "baseId": "cmx0cgf5m000e8zretywreo01",
+   "change": "kept",
+   "part": null,
+   "width": 5.8,
+   "height": 3.5,
+   "sqm": 20.3,
+   "centre": [
+    18953.719,
+    5304.298,
+    2.5
+   ],
+   "panels": 4
+  },
+  {
+   "surface": "H1B-IN-H1A-HB-01",
+   "baseId": "cmx0cggqq000h8zrec2ne61n5",
+   "change": "kept",
+   "part": null,
+   "width": 8,
+   "height": 4,
+   "sqm": 32,
+   "centre": [
+    18925.04,
+    5315.131,
+    10.09
+   ],
+   "panels": 1
+  },
+  {
+   "surface": "H1B-IN-H1A-HB-02",
+   "baseId": "cmx0cggth000i8zre8uh9w1sh",
+   "change": "kept",
+   "part": null,
+   "width": 8,
+   "height": 4,
+   "sqm": 32,
+   "centre": [
+    18933.364,
+    5312.032,
+    10.09
+   ],
+   "panels": 1
+  },
+  {
+   "surface": "H1B-IN-H1A-HB-03",
+   "baseId": "cmx0cggw9000j8zre76h7u1y8",
+   "change": "kept",
+   "part": null,
+   "width": 8,
+   "height": 4,
+   "sqm": 32,
+   "centre": [
+    18941.69,
+    5308.933,
+    10.09
+   ],
+   "panels": 1
+  },
+  {
+   "surface": "H1B-IN-H1A-HB-04",
+   "baseId": "cmx0cggyz000k8zrepqrvw72j",
+   "change": "kept",
+   "part": null,
+   "width": 8,
+   "height": 4,
+   "sqm": 32,
+   "centre": [
+    18950.015,
+    5305.834,
+    10.09
+   ],
+   "panels": 1
+  },
+  {
+   "surface": "H1B-IN-H1B-ARCH-01",
+   "baseId": "cmx0cgg96000f8zrexqkzzvqn",
+   "change": "kept",
+   "part": null,
+   "width": 3.5,
+   "height": 2.5,
+   "sqm": 8.75,
+   "centre": [
+    18970.592,
+    5430.475,
+    2.1
+   ],
+   "panels": 1
+  },
+  {
+   "surface": "H1B-IN-H1B-ARCH-02",
+   "baseId": "cmx0cggcw000g8zre34jdbxpu",
+   "change": "kept",
+   "part": null,
+   "width": 3.5,
+   "height": 2.5,
+   "sqm": 8.75,
+   "centre": [
+    18993.825,
+    5421.827,
+    2.1
+   ],
+   "panels": 1
+  },
+  {
+   "surface": "H1B-IN-H1B-HWB-UPP-01",
+   "baseId": "cmx0cghh8000l8zree9nkc6eg",
+   "change": "kept",
+   "part": null,
+   "width": 8,
+   "height": 4,
+   "sqm": 32,
+   "centre": [
+    18970.851,
+    5431.391,
+    10.087
+   ],
+   "panels": 1
+  },
+  {
+   "surface": "H1B-IN-H1B-HWB-UPP-02",
+   "baseId": "cmx0cghka000m8zreu5wj172u",
+   "change": "kept",
+   "part": null,
+   "width": 8,
+   "height": 4,
+   "sqm": 32,
+   "centre": [
+    18978.54,
+    5428.53,
+    10.087
+   ],
+   "panels": 1
+  },
+  {
+   "surface": "H1B-IN-H1B-HWB-UPP-03",
+   "baseId": "cmx0cghn1000n8zre3b6peyf1",
+   "change": "kept",
+   "part": null,
+   "width": 8,
+   "height": 4,
+   "sqm": 32,
+   "centre": [
+    18986.23,
+    5425.666,
+    10.087
+   ],
+   "panels": 1
+  },
+  {
+   "surface": "H1B-IN-H1B-HWB-UPP-04",
+   "baseId": "cmx0cghps000o8zrecpbkequ8",
+   "change": "kept",
+   "part": null,
+   "width": 8,
+   "height": 4,
+   "sqm": 32,
+   "centre": [
+    18993.919,
+    5422.805,
+    10.087
+   ],
+   "panels": 1
+  },
+  {
+   "surface": "H1-OUT-CRP-FSC-ARCH-01",
+   "baseId": "cmqq3z95q000055reepjn12e2",
+   "change": "kept",
+   "part": null,
+   "width": 26.13,
+   "height": 14.11,
+   "sqm": 368.69,
+   "centre": [
+    18694.496,
+    5334.153,
+    8.25
+   ],
+   "panels": 1
+  },
+  {
+   "surface": "H1C-IN-HSC-01-Double Sided",
+   "baseId": "cmqqm57xp0000ilrevhhf7zki",
+   "change": "kept",
+   "part": null,
+   "width": 5.17,
+   "height": 2.41,
+   "sqm": 12.46,
+   "centre": [
+    18704.018,
+    5395.559,
+    10.101
+   ],
+   "panels": 2
+  },
+  {
+   "surface": "H1C-IN-HSC-02-Double Sided",
+   "baseId": "cmqqm586e0002ilre6ojd6lg3",
+   "change": "kept",
+   "part": null,
+   "width": 5.17,
+   "height": 2.41,
+   "sqm": 12.46,
+   "centre": [
+    18714.037,
+    5422.47,
+    10.101
+   ],
+   "panels": 2
+  },
+  {
+   "surface": "H1C-IN-HSC-03-Double Sided",
+   "baseId": "cmqqm58f30004ilrern4sbi7v",
+   "change": "kept",
+   "part": null,
+   "width": 5.17,
+   "height": 2.41,
+   "sqm": 12.46,
+   "centre": [
+    18723.364,
+    5447.531,
+    10.101
+   ],
+   "panels": 2
+  },
+  {
+   "surface": "H1A-IN-HSC-01-Double Sided",
+   "baseId": "cmqqm58sl0007ilre7cw5m26u",
+   "change": "kept",
+   "part": null,
+   "width": 5.17,
+   "height": 2.41,
+   "sqm": 12.46,
+   "centre": [
+    18730.165,
+    5361.545,
+    10.075
+   ],
+   "panels": 2
+  },
+  {
+   "surface": "H1C-IN-HSC-04-Double Sided",
+   "baseId": "cmqqm58wy0008ilre9jh1p9lh",
+   "change": "kept",
+   "part": null,
+   "width": 5.17,
+   "height": 2.41,
+   "sqm": 12.46,
+   "centre": [
+    18732.693,
+    5472.591,
+    10.101
+   ],
+   "panels": 2
+  },
+  {
+   "surface": "H1-OUT-CRP-FSC-FACADE-01",
+   "baseId": "cmqq3z9ac000155reip3ro02a",
+   "change": "kept",
+   "part": null,
+   "width": 20,
+   "height": 10,
+   "sqm": 200,
+   "centre": [
+    18760.993,
+    5322.31,
+    8
+   ],
+   "panels": 1
+  },
+  {
+   "surface": "H1A-IN-HSC-02-Double Sided",
+   "baseId": "cmqqm59fg000bilredpmz8v5s",
+   "change": "kept",
+   "part": null,
+   "width": 5.17,
+   "height": 2.41,
+   "sqm": 12.46,
+   "centre": [
+    18755.785,
+    5352.008,
+    10.075
+   ],
+   "panels": 2
+  },
+  {
+   "surface": "H1-OUT-CRP-FSC-ARCH-02",
+   "baseId": "cmqq3z9f3000255reb09vw4s5",
+   "change": "kept",
+   "part": null,
+   "width": 26.13,
+   "height": 14.11,
+   "sqm": 368.69,
+   "centre": [
+    18793.67,
+    5297.236,
+    8.25
+   ],
+   "panels": 1
+  },
+  {
+   "surface": "H1A-IN-HSC-04-4 Sided",
+   "baseId": "cmqqm59sd000dilrerc14zhd7",
+   "change": "kept",
+   "part": null,
+   "width": 5.46,
+   "height": 3,
+   "sqm": 16.38,
+   "centre": [
+    18807.026,
+    5332.934,
+    9.856
+   ],
+   "panels": 4
+  },
+  {
+   "surface": "H1A-IN-HSC-05-Double Sided",
+   "baseId": "cmqqm5a4w000filreapjljiun",
+   "change": "kept",
+   "part": null,
+   "width": 5.17,
+   "height": 2.41,
+   "sqm": 12.46,
+   "centre": [
+    18858.267,
+    5313.86,
+    10.075
+   ],
+   "panels": 2
+  },
+  {
+   "surface": "H1-OUT-CRP-FSC-FACADE-02",
+   "baseId": "cmqq3z9o7000455reo84pnspa",
+   "change": "kept",
+   "part": null,
+   "width": 20,
+   "height": 10,
+   "sqm": 200,
+   "centre": [
+    18843.294,
+    5291.674,
+    8
+   ],
+   "panels": 1
+  },
+  {
+   "surface": "H1A-IN-HSC-06-Double Sided",
+   "baseId": "cmqqm5ahd000hilre7kji6okm",
+   "change": "kept",
+   "part": null,
+   "width": 5.17,
+   "height": 2.41,
+   "sqm": 12.46,
+   "centre": [
+    18883.888,
+    5304.323,
+    10.075
+   ],
+   "panels": 2
+  },
+  {
+   "surface": "H1-OUT-CRP-FSC-ARCH-03",
+   "baseId": "cmqq3z9sg000555ret8hlk5x2",
+   "change": "kept",
+   "part": null,
+   "width": 26.13,
+   "height": 14.11,
+   "sqm": 368.69,
+   "centre": [
+    18903.221,
+    5256.457,
+    8.25
+   ],
+   "panels": 1
+  },
+  {
+   "surface": "H1A-IN-HSC-07-Double Sided",
+   "baseId": "cmqqm5atw000jilrejoyyet23",
+   "change": "kept",
+   "part": null,
+   "width": 5.17,
+   "height": 2.41,
+   "sqm": 12.46,
+   "centre": [
+    18908.983,
+    5294.981,
+    10.075
+   ],
+   "panels": 2
+  },
+  {
+   "surface": "H1B-IN-HSC-01-Double Sided",
+   "baseId": "cmqqm5ay3000kilredbo5zn36",
+   "change": "kept",
+   "part": null,
+   "width": 5.17,
+   "height": 2.41,
+   "sqm": 12.46,
+   "centre": [
+    18948.213,
+    5335.3,
+    10.101
+   ],
+   "panels": 2
+  },
+  {
+   "surface": "H1B-IN-HSC-02-Double Sided",
+   "baseId": "cmqqm5b8c000milre9dfj7lc4",
+   "change": "kept",
+   "part": null,
+   "width": 5.17,
+   "height": 2.41,
+   "sqm": 12.46,
+   "centre": [
+    18957.542,
+    5360.36,
+    10.101
+   ],
+   "panels": 2
+  },
+  {
+   "surface": "H1B-IN-HSC-03-Double Sided",
+   "baseId": "cmqqm5bgv000oilregiyjmusf",
+   "change": "kept",
+   "part": null,
+   "width": 5.17,
+   "height": 2.41,
+   "sqm": 12.46,
+   "centre": [
+    18966.871,
+    5385.42,
+    10.101
+   ],
+   "panels": 2
+  },
+  {
+   "surface": "H1B-IN-HSC-04-Double Sided",
+   "baseId": "cmqqm5bpn000qilrea2vly4s6",
+   "change": "kept",
+   "part": null,
+   "width": 5.17,
+   "height": 2.41,
+   "sqm": 12.46,
+   "centre": [
+    18976.198,
+    5410.48,
+    10.101
+   ],
+   "panels": 2
+  },
+  {
+   "surface": "H1A-IN-FS-FW-06",
+   "baseId": "cmqq3z9wt000655rekew3w7yj",
+   "change": "kept",
+   "part": null,
+   "width": 4.72,
+   "height": 2.4,
+   "sqm": 11.33,
+   "centre": [
+    18681.363,
+    5402.576,
+    1.955
+   ],
+   "panels": 3
+  },
+  {
+   "surface": "H1AMJ-IN-H1A-WB-01",
+   "baseId": "cmqq3za17000755refukw4153",
+   "change": "kept",
+   "part": null,
+   "width": 19.08,
+   "height": 7.69,
+   "sqm": 146.73,
+   "centre": [
+    18690.041,
+    5378.996,
+    4.595
+   ],
+   "panels": 4
+  },
+  {
+   "surface": "H1C-IN-FS-FW-01",
+   "baseId": "cmqq3za5t000855rel4tvk18h",
+   "change": "kept",
+   "part": null,
+   "width": 3.65,
+   "height": 2.4,
+   "sqm": 8.76,
+   "centre": [
+    18691.337,
+    5429.369,
+    1.955
+   ],
+   "panels": 3
+  },
+  {
+   "surface": "H1-OUT-UAF-GB-01",
+   "baseId": "cmqq3zaaa000955repycvx86a",
+   "change": "kept",
+   "part": null,
+   "width": 21.94,
+   "height": 10.91,
+   "sqm": 239.37,
+   "centre": [
+    18699.103,
+    5346.57,
+    6.264
+   ],
+   "panels": 5
+  },
+  {
+   "surface": "H1A-IN-CC-05",
+   "baseId": "cmqqm5cew000silre8c62qxzf",
+   "change": "kept",
+   "part": null,
+   "width": 4.8,
+   "height": 3.5,
+   "sqm": 16.8,
+   "centre": [
+    18714.573,
+    5350.512,
+    2.5
+   ],
+   "panels": 4
+  },
+  {
+   "surface": "H1A-IN-CC-04",
+   "baseId": "cmqqm5cj1000tilremnk8yudm",
+   "change": "kept",
+   "part": null,
+   "width": 4.8,
+   "height": 3.5,
+   "sqm": 16.8,
+   "centre": [
+    18717.656,
+    5358.798,
+    2.5
+   ],
+   "panels": 4
+  },
+  {
+   "surface": "H1C-IN-FS-FW-02",
+   "baseId": "cmqq3zaes000a55rejaut53he",
+   "change": "kept",
+   "part": null,
+   "width": 4.72,
+   "height": 2.4,
+   "sqm": 11.33,
+   "centre": [
+    18719.488,
+    5504.995,
+    1.955
+   ],
+   "panels": 3
+  },
+  {
+   "surface": "H1A-IN-CC-03",
+   "baseId": "cmqqm5crd000uilre5zel4ssb",
+   "change": "kept",
+   "part": null,
+   "width": 4.8,
+   "height": 3.5,
+   "sqm": 16.8,
+   "centre": [
+    18720.74,
+    5367.083,
+    2.5
+   ],
+   "panels": 4
+  },
+  {
+   "surface": "H1A-IN-CC-02",
+   "baseId": "cmqqm5cvj000vilremalhyltr",
+   "change": "kept",
+   "part": null,
+   "width": 4.8,
+   "height": 3.5,
+   "sqm": 16.8,
+   "centre": [
+    18723.825,
+    5375.368,
+    2.5
+   ],
+   "panels": 4
+  },
+  {
+   "surface": "H1A-IN-CC-01",
+   "baseId": "cmqqm5czp000wilre0z3mcbq8",
+   "change": "kept",
+   "part": null,
+   "width": 4.8,
+   "height": 3.5,
+   "sqm": 16.8,
+   "centre": [
+    18726.908,
+    5383.653,
+    2.5
+   ],
+   "panels": 4
+  },
+  {
+   "surface": "H1C-IN-CY-FW-03",
+   "baseId": "cmqq3zaj0000b55rewjst7rwn",
+   "change": "kept",
+   "part": null,
+   "width": 6.32,
+   "height": 2.4,
+   "sqm": 15.17,
+   "centre": [
+    18727.25,
+    5389.685,
+    1.955
+   ],
+   "panels": 4
+  },
+  {
+   "surface": "H1C-IN-CY-FW-02",
+   "baseId": "cmqq3zane000c55re5v310e46",
+   "change": "kept",
+   "part": null,
+   "width": 7.94,
+   "height": 2.4,
+   "sqm": 19.06,
+   "centre": [
+    18731.546,
+    5401.227,
+    1.955
+   ],
+   "panels": 5
+  },
+  {
+   "surface": "H1C-IN-CY-HWB-01",
+   "baseId": "cmqqm5dca000xilredh69m8yt",
+   "change": "kept",
+   "part": null,
+   "width": 8.02,
+   "height": 4,
+   "sqm": 32.08,
+   "centre": [
+    18736.673,
+    5518.576,
+    10.09
+   ],
+   "panels": 2
+  },
+  {
+   "surface": "H1C-IN-CY-HWB-02",
+   "baseId": "cmqqm5dp5000yilreiz5nfsi9",
+   "change": "kept",
+   "part": null,
+   "width": 8.02,
+   "height": 4,
+   "sqm": 32.08,
+   "centre": [
+    18744.362,
+    5515.714,
+    10.09
+   ],
+   "panels": 2
+  },
+  {
+   "surface": "H1-OUT-CRP-GB-02",
+   "baseId": "cmqq3zb09000f55reeo5e8h96",
+   "change": "kept",
+   "part": null,
+   "width": 43.45,
+   "height": 12.09,
+   "sqm": 525.31,
+   "centre": [
+    18731.721,
+    5334.436,
+    6.854
+   ],
+   "panels": 243
+  },
+  {
+   "surface": "H1C-IN-CY-HWB-03",
+   "baseId": "cmqqm5dxm000zilre9m3k46u2",
+   "change": "kept",
+   "part": null,
+   "width": 8.02,
+   "height": 4,
+   "sqm": 32.08,
+   "centre": [
+    18752.052,
+    5512.852,
+    10.09
+   ],
+   "panels": 2
+  },
+  {
+   "surface": "H1C-IN-CY-FW-01",
+   "baseId": "cmqq3zb4j000g55re5p2i3zvv",
+   "change": "kept",
+   "part": null,
+   "width": 5.22,
+   "height": 2.4,
+   "sqm": 12.53,
+   "centre": [
+    18756.16,
+    5467.352,
+    1.955
+   ],
+   "panels": 4
+  },
+  {
+   "surface": "H1C-IN-CY-HWB-04",
+   "baseId": "cmqqm5e670010ilrer9omq1ip",
+   "change": "kept",
+   "part": null,
+   "width": 8.02,
+   "height": 4,
+   "sqm": 32.08,
+   "centre": [
+    18759.74,
+    5509.989,
+    10.09
+   ],
+   "panels": 2
+  },
+  {
+   "surface": "H1A-IN-CY-FW-05",
+   "baseId": "cmqq3zb8v000h55redgm3d1yq",
+   "change": "kept",
+   "part": null,
+   "width": 9.23,
+   "height": 2.4,
+   "sqm": 22.15,
+   "centre": [
+    18765.76,
+    5373.755,
+    1.955
+   ],
+   "panels": 4
+  },
+  {
+   "surface": "H1-OUT-UAF-GB-02",
+   "baseId": "cmqq3zbd3000i55re01iitbv4",
+   "change": "kept",
+   "part": null,
+   "width": 21.94,
+   "height": 10.91,
+   "sqm": 239.37,
+   "centre": [
+    18798.333,
+    5309.632,
+    6.264
+   ],
+   "panels": 5
+  },
+  {
+   "surface": "H1A-IN-CY-FW-03",
+   "baseId": "cmqq3zbhb000j55re8rwzpr76",
+   "change": "kept",
+   "part": null,
+   "width": 4.48,
+   "height": 2.4,
+   "sqm": 10.75,
+   "centre": [
+    18798.905,
+    5361.414,
+    1.955
+   ],
+   "panels": 3
+  },
+  {
+   "surface": "H1A-IN-CY-GB-03",
+   "baseId": "cmqqm5et10012ilremb832z7z",
+   "change": "kept",
+   "part": null,
+   "width": 7.08,
+   "height": 4.77,
+   "sqm": 33.77,
+   "centre": [
+    18808.253,
+    5359.193,
+    3.196
+   ],
+   "panels": 8
+  },
+  {
+   "surface": "H1A-IN-CY-GB-02",
+   "baseId": "cmqqm5ex70013ilrea1opgya6",
+   "change": "kept",
+   "part": null,
+   "width": 7.1,
+   "height": 4.79,
+   "sqm": 34.01,
+   "centre": [
+    18816.658,
+    5355.983,
+    3.193
+   ],
+   "panels": 12
+  },
+  {
+   "surface": "H1A-IN-CY-GB-01",
+   "baseId": "cmqqm5f1e0014ilretoux691s",
+   "change": "kept",
+   "part": null,
+   "width": 7.08,
+   "height": 4.77,
+   "sqm": 33.77,
+   "centre": [
+    18825.122,
+    5352.915,
+    3.196
+   ],
+   "panels": 8
+  },
+  {
+   "surface": "H1A-IN-CY-FW-04",
+   "baseId": "cmqq3zbll000k55reidbjwbg3",
+   "change": "kept",
+   "part": null,
+   "width": 4.48,
+   "height": 2.4,
+   "sqm": 10.75,
+   "centre": [
+    18835.478,
+    5347.8,
+    1.955
+   ],
+   "panels": 3
+  },
+  {
+   "surface": "H1-OUT-CRP-GB-07",
+   "baseId": "cmqq3zbpz000l55rej3hl1dgo",
+   "change": "kept",
+   "part": null,
+   "width": 44.95,
+   "height": 12.09,
+   "sqm": 543.45,
+   "centre": [
+    18874.46,
+    5281.303,
+    6.854
+   ],
+   "panels": 203
+  },
+  {
+   "surface": "H1A-IN-CY-FW-02",
+   "baseId": "cmqq3zbu8000m55repgm0xmod",
+   "change": "kept",
+   "part": null,
+   "width": 9.43,
+   "height": 2.4,
+   "sqm": 22.63,
+   "centre": [
+    18882.811,
+    5330.181,
+    1.955
+   ],
+   "panels": 4
+  },
+  {
+   "surface": "H1-OUT-UAF-GB-03",
+   "baseId": "cmqq3zbyf000n55rehoa2dmpi",
+   "change": "kept",
+   "part": null,
+   "width": 21.94,
+   "height": 10.91,
+   "sqm": 239.37,
+   "centre": [
+    18907.827,
+    5268.874,
+    6.264
+   ],
+   "panels": 5
+  },
+  {
+   "surface": "H1B-IN-CY-FW-05",
+   "baseId": "cmqq3zc2n000o55rey1rxwu85",
+   "change": "kept",
+   "part": null,
+   "width": 4.14,
+   "height": 2.4,
+   "sqm": 9.94,
+   "centre": [
+    18916.775,
+    5319.077,
+    1.95
+   ],
+   "panels": 3
+  },
+  {
+   "surface": "H1B-IN-CY-FW-04",
+   "baseId": "cmqq3zc6v000p55relq004ils",
+   "change": "kept",
+   "part": null,
+   "width": 5.39,
+   "height": 2.4,
+   "sqm": 12.94,
+   "centre": [
+    18920.335,
+    5329.265,
+    1.95
+   ],
+   "panels": 4
+  },
+  {
+   "surface": "H1B-IN-CC-01",
+   "baseId": "cmqqm5fzf0016ilrewkkg17em",
+   "change": "kept",
+   "part": null,
+   "width": 4.8,
+   "height": 3.5,
+   "sqm": 16.8,
+   "centre": [
+    18920.825,
+    5316.542,
+    2.5
+   ],
+   "panels": 4
+  },
+  {
+   "surface": "H1B-IN-H1B-HB-04",
+   "baseId": "cmqq3zcd5000q55reh4qrvu6p",
+   "change": "kept",
+   "part": null,
+   "width": 8,
+   "height": 4,
+   "sqm": 32,
+   "centre": [
+    18925.127,
+    5315.365,
+    10.09
+   ],
+   "panels": 1
+  },
+  {
+   "surface": "H1B-IN-CY-FW-03",
+   "baseId": "cmqq3zchh000r55rezcbv3ejo",
+   "change": "kept",
+   "part": null,
+   "width": 4.14,
+   "height": 2.4,
+   "sqm": 9.94,
+   "centre": [
+    18928.404,
+    5350.94,
+    1.95
+   ],
+   "panels": 3
+  },
+  {
+   "surface": "H1B-IN-CC-02",
+   "baseId": "cmqqm5gcd0017ilreu4bkcgvu",
+   "change": "kept",
+   "part": null,
+   "width": 4.8,
+   "height": 3.5,
+   "sqm": 16.8,
+   "centre": [
+    18929.15,
+    5313.443,
+    2.5
+   ],
+   "panels": 4
+  },
+  {
+   "surface": "H1B-IN-H1B-HB-03",
+   "baseId": "cmqq3zclx000s55re7zqkgm22",
+   "change": "kept",
+   "part": null,
+   "width": 8,
+   "height": 4,
+   "sqm": 32,
+   "centre": [
+    18933.451,
+    5312.266,
+    10.09
+   ],
+   "panels": 1
+  },
+  {
+   "surface": "H1B-IN-CC-03",
+   "baseId": "cmqqm5gkx0018ilreca5g1uvb",
+   "change": "kept",
+   "part": null,
+   "width": 4.8,
+   "height": 3.5,
+   "sqm": 16.8,
+   "centre": [
+    18937.475,
+    5310.345,
+    2.5
+   ],
+   "panels": 4
+  },
+  {
+   "surface": "H1B-IN-CY-FW-02",
+   "baseId": "cmqq3zcrz000t55re1nxu6isc",
+   "change": "kept",
+   "part": null,
+   "width": 4.87,
+   "height": 2.4,
+   "sqm": 11.69,
+   "centre": [
+    18940.185,
+    5382.586,
+    1.95
+   ],
+   "panels": 4
+  },
+  {
+   "surface": "H1B-IN-H1B-HB-02",
+   "baseId": "cmqq3zcwf000u55rep6eullva",
+   "change": "kept",
+   "part": null,
+   "width": 8,
+   "height": 4,
+   "sqm": 32,
+   "centre": [
+    18941.777,
+    5309.167,
+    10.09
+   ],
+   "panels": 1
+  },
+  {
+   "surface": "H1A-IN-CRP-FW-01",
+   "baseId": "cmqq3zd0q000v55rebd069pvu",
+   "change": "kept",
+   "part": null,
+   "width": 4.21,
+   "height": 2.4,
+   "sqm": 10.1,
+   "centre": [
+    18944.539,
+    5256.556,
+    1.95
+   ],
+   "panels": 3
+  },
+  {
+   "surface": "H1B-IN-H1B-HB-01",
+   "baseId": "cmqq3zd51000w55rel8a30sgy",
+   "change": "kept",
+   "part": null,
+   "width": 8,
+   "height": 4,
+   "sqm": 32,
+   "centre": [
+    18950.102,
+    5306.068,
+    10.09
+   ],
+   "panels": 1
+  },
+  {
+   "surface": "H1B-IN-CY-FW-01",
+   "baseId": "cmqq3zd9k000x55rez1jd0wxc",
+   "change": "kept",
+   "part": null,
+   "width": 3.02,
+   "height": 2.4,
+   "sqm": 7.25,
+   "centre": [
+    18955.783,
+    5424.485,
+    1.95
+   ],
+   "panels": 3
+  },
+  {
+   "surface": "H1B-IN-LOA-FW-05",
+   "baseId": "cmqq3zddt000y55revet6aymi",
+   "change": "kept",
+   "part": null,
+   "width": 4.9,
+   "height": 2.4,
+   "sqm": 11.76,
+   "centre": [
+    18965.726,
+    5313.49,
+    1.95
+   ],
+   "panels": 4
+  },
+  {
+   "surface": "H1B-IN-H1B-HWB-LOW-01",
+   "baseId": "cmqqm5he50019ilrefbp2pt1z",
+   "change": "kept",
+   "part": null,
+   "width": 8,
+   "height": 4,
+   "sqm": 32,
+   "centre": [
+    18970.851,
+    5431.391,
+    5.837
+   ],
+   "panels": 1
+  },
+  {
+   "surface": "H1B-IN-LOA-FW-04",
+   "baseId": "cmqq3zdi9000z55reb21b72fp",
+   "change": "kept",
+   "part": null,
+   "width": 4.21,
+   "height": 2.4,
+   "sqm": 10.1,
+   "centre": [
+    18976.781,
+    5343.172,
+    1.95
+   ],
+   "panels": 3
+  },
+  {
+   "surface": "H1B-IN-H1B-HWB-LOW-02",
+   "baseId": "cmqqm5hob001ailreerqdalrk",
+   "change": "kept",
+   "part": null,
+   "width": 8,
+   "height": 4,
+   "sqm": 32,
+   "centre": [
+    18978.54,
+    5428.53,
+    5.837
+   ],
+   "panels": 1
+  },
+  {
+   "surface": "H1B-IN-H1B-HWB-LOW-03",
+   "baseId": "cmqqm5hsl001bilre56ge4dgf",
+   "change": "kept",
+   "part": null,
+   "width": 8,
+   "height": 4,
+   "sqm": 32,
+   "centre": [
+    18986.23,
+    5425.666,
+    5.837
+   ],
+   "panels": 1
+  },
+  {
+   "surface": "H1B-IN-LB-FW-03",
+   "baseId": "cmqq3zdmq001055re5r2fyatz",
+   "change": "kept",
+   "part": null,
+   "width": 6.35,
+   "height": 2.4,
+   "sqm": 15.24,
+   "centre": [
+    18987.287,
+    5371.414,
+    1.95
+   ],
+   "panels": 4
+  },
+  {
+   "surface": "H1B-IN-LB-FW-02",
+   "baseId": "cmqq3zdr4001155reambi9vla",
+   "change": "kept",
+   "part": null,
+   "width": 4.21,
+   "height": 2.4,
+   "sqm": 10.1,
+   "centre": [
+    18992.075,
+    5384.275,
+    1.95
+   ],
+   "panels": 3
+  },
+  {
+   "surface": "H1B-IN-H1B-HWB-LOW-04",
+   "baseId": "cmqqm5i59001cilre9eegxhfm",
+   "change": "kept",
+   "part": null,
+   "width": 8,
+   "height": 4,
+   "sqm": 32,
+   "centre": [
+    18993.919,
+    5422.805,
+    5.837
+   ],
+   "panels": 1
+  },
+  {
+   "surface": "H1B-IN-LB-FW-01",
+   "baseId": "cmqq3zdvh001255refw6ny7xe",
+   "change": "kept",
+   "part": null,
+   "width": 4.21,
+   "height": 2.4,
+   "sqm": 10.1,
+   "centre": [
+    19001.401,
+    5409.33,
+    1.95
+   ],
+   "panels": 3
+  },
+  {
+   "surface": "H1-NEW-01",
+   "baseId": null,
+   "change": "new",
+   "part": null,
+   "width": 1.69,
+   "height": 2.32,
+   "sqm": 3.92,
+   "centre": [
+    18736.414,
+    5411.821,
+    2
+   ],
+   "digital": false,
+   "panels": 2
+  },
+  {
+   "surface": "H1-NEW-02",
+   "baseId": null,
+   "change": "new",
+   "part": null,
+   "width": 1.69,
+   "height": 2.32,
+   "sqm": 3.92,
+   "centre": [
+    18738.3,
+    5416.894,
+    2
+   ],
+   "digital": false,
+   "panels": 2
+  },
+  {
+   "surface": "H1-NEW-03",
+   "baseId": null,
+   "change": "new",
+   "part": null,
+   "width": 1.69,
+   "height": 2.32,
+   "sqm": 3.92,
+   "centre": [
+    18759.037,
+    5472.596,
+    2
+   ],
+   "digital": false,
+   "panels": 2
+  },
+  {
+   "surface": "H1-NEW-04",
+   "baseId": null,
+   "change": "new",
+   "part": null,
+   "width": 1.69,
+   "height": 2.32,
+   "sqm": 3.92,
+   "centre": [
+    18760.923,
+    5477.668,
+    2
+   ],
+   "digital": false,
+   "panels": 2
+  },
+  {
+   "surface": "H1-NEW-05",
+   "baseId": null,
+   "change": "new",
+   "part": null,
+   "width": 45.02,
+   "height": 17,
+   "sqm": 765.34,
+   "centre": [
+    18967.109,
+    5314.916,
+    8.707
+   ],
+   "digital": false,
+   "panels": 1
+  },
+  {
+   "surface": "H1-NEW-06",
+   "baseId": null,
+   "change": "new",
+   "part": null,
+   "width": 45.98,
+   "height": 17,
+   "sqm": 781.66,
+   "centre": [
+    18985.204,
+    5363.527,
+    8.707
+   ],
+   "digital": false,
+   "panels": 1
+  },
+  {
+   "surface": "H1-NEW-07",
+   "baseId": null,
+   "change": "new",
+   "part": null,
+   "width": 1.69,
+   "height": 2.32,
+   "sqm": 3.92,
+   "centre": [
+    19003.23,
+    5412.337,
+    2
+   ],
+   "digital": false,
+   "panels": 2
+  },
+  {
+   "surface": "H1-NEW-08",
+   "baseId": null,
+   "change": "new",
+   "part": null,
+   "width": 1.69,
+   "height": 2.32,
+   "sqm": 3.92,
+   "centre": [
+    19005.12,
+    5417.41,
+    2
+   ],
+   "digital": false,
+   "panels": 2
+  }
+ ],
+ "dropped": [],
+ "excludedPanels": 0,
+ "unsoldPanels": 0,
+ "rejectedBlobs": [],
+ "hideOld": []
+}

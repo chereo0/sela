@@ -49,3 +49,6 @@ Sela-website-demo.mp4
 
 # prisma generated client
 /src/generated/
+
+# raw Blender sources from the venue team (large)
+/docs/research/blender-update/

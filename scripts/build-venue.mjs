@@ -170,6 +170,86 @@ for (const file of readdirSync("scripts/halls").filter((f) => f.endsWith("-suppl
   }
 }
 
+// ---- the venue team's latest Blender files (2026-12-04): spots as those files split them ----
+// scripts/halls/<hall>-layout.json (scripts/halls/assign-panels.mjs) says, per current spot, whether
+// it is kept, split into separate signs, or gone, and lists ad panels that are on no spot yet.
+// Their meshes are in public/venue/<hall>-spots.glb, named by the surfaces given here.
+const blenderToSite = (c) => toSite([c[0], c[2], -c[1]]); // Blender Z-up → three.js Y-up, then Sela's frame
+const round100 = (n) => Math.max(100, Math.round(n / 100) * 100);
+// the hall models' own faces of spots that are gone or whose sign moved: hidden in the 3D view
+const hiddenSurfaces = [];
+for (const file of readdirSync("scripts/halls").filter((f) => f.endsWith("-layout.json")).sort()) {
+  const layout = JSON.parse(readFileSync(`scripts/halls/${file}`, "utf8"));
+  const hallId = layout.hall;
+  hiddenSurfaces.push(...(layout.hideOld ?? []));
+  const before = spots.filter((s) => s.hallId === hallId);
+  const byId = new Map(before.map((s) => [s.id, s]));
+  const next = [];
+  // the parts of a split spot share its price by area
+  const partArea = new Map();
+  for (const l of layout.spots) if (l.change === "split") partArea.set(l.baseId, (partArea.get(l.baseId) ?? 0) + l.sqm);
+  for (const l of layout.spots) {
+    if (l.change === "kept") {
+      // same spot, same official size and price; only its surface is the new file's panel
+      next.push({ ...byId.get(l.baseId), surfaces: [l.surface] });
+    } else if (l.change === "split") {
+      const b = byId.get(l.baseId);
+      const share = partArea.get(l.baseId) ? l.sqm / partArea.get(l.baseId) : 0.5;
+      next.push({
+        ...b,
+        id: `${b.id}-${l.part.toLowerCase()}`,
+        name: `${b.name} ${l.part}`,
+        surfaces: [l.surface],
+        doubleSided: false,
+        width: l.width,
+        height: l.height,
+        sqm: l.sqm,
+        price: round100(b.price * share),
+        operationsFee: b.operationsFee != null ? Math.round(b.operationsFee * share) : null,
+        position: blenderToSite(l.centre),
+        anchor: null,
+      });
+    }
+  }
+  // panels on no spot: new spots, priced like the nearest spot on the same side (per m²)
+  for (const l of layout.spots.filter((x) => x.change === "new")) {
+    const position = blenderToSite(l.centre);
+    const indoor = before.filter((s) => s.environment === "indoor");
+    const nearAll = before.reduce((best, s) => (!best || dist2(s.position, position) < dist2(best.position, position) ? s : best), null);
+    const side = nearAll?.environment ?? "indoor";
+    const pool = (side === "indoor" ? indoor : before.filter((s) => s.environment === "outdoor")).filter((s) => s.sqm && s.price);
+    const near = pool.reduce((best, s) => (!best || dist2(s.position, position) < dist2(best.position, position) ? s : best), null) ?? nearAll;
+    const perSqm = near?.sqm ? near.price / near.sqm : 0;
+    next.push({
+      id: `sela-${l.surface.toLowerCase()}`,
+      hallId,
+      name: l.surface,
+      surfaces: [l.surface],
+      environment: side,
+      format: l.digital ? "digital" : "branding",
+      kind: l.digital ? "screen" : "poster",
+      doubleSided: false,
+      zone: nearAll?.zone ?? null,
+      signageType: null,
+      material: null,
+      orientation: null,
+      width: l.width,
+      height: l.height,
+      sqm: l.sqm,
+      price: round100(perSqm * l.sqm),
+      operationsFee: null,
+      status: "available",
+      position,
+      anchor: null,
+      sortOrder: 0,
+    });
+  }
+  spots.splice(0, spots.length, ...spots.filter((s) => s.hallId !== hallId), ...next);
+  console.log(
+    `${hallId}: ${before.length} → ${next.length} spots (from the Blender files: ${layout.spots.filter((x) => x.change === "split").length} split parts, ${layout.spots.filter((x) => x.change === "new").length} new, ${layout.dropped.length} gone)`,
+  );
+}
+
 const views = {};
 for (const [hall, v] of Object.entries(presets)) {
   if (!hall.startsWith("hall")) continue;
@@ -194,6 +274,9 @@ export const HALL_VIEWS: Record<string, HallViews> = ${JSON.stringify(views, nul
 
 /** Model surfaces of Venue Hive spots that are not sold (scripts/halls/excluded-spots.json): shown plain. */
 export const PLAIN_SURFACES: string[] = ${JSON.stringify(plainSurfaces)};
+
+/** Hall-model faces of spots the venue team's latest files removed or moved (scripts/halls/<hall>-layout.json): hidden. */
+export const HIDDEN_SURFACES: string[] = ${JSON.stringify(hiddenSurfaces)};
 
 export const VENUE_SPOTS: VenueSpot[] = ${JSON.stringify(spots)};
 `,

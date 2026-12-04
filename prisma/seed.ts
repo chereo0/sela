@@ -71,7 +71,15 @@ async function seedSpots() {
       created++;
     }
   }
-  console.log(`spots: ${created} created, ${updated} refreshed (admin edits kept)`);
+  // spots the venue no longer has (dropped from the catalog): deleted if they were never booked,
+  // otherwise kept for their booking history but taken off sale
+  const ids = VENUE_SPOTS.map((s) => s.id);
+  const gone = await prisma.spot.findMany({ where: { spotId: { notIn: ids } }, select: { id: true, _count: { select: { bookings: true } } } });
+  const unused = gone.filter((g) => g._count.bookings === 0).map((g) => g.id);
+  const held = gone.filter((g) => g._count.bookings > 0).map((g) => g.id);
+  if (unused.length) await prisma.spot.deleteMany({ where: { id: { in: unused } } });
+  if (held.length) await prisma.spot.updateMany({ where: { id: { in: held } }, data: { status: "UNAVAILABLE" } });
+  console.log(`spots: ${created} created, ${updated} refreshed (admin edits kept), ${unused.length} removed, ${held.length} with bookings taken off sale`);
 }
 
 /** First admin: a Supabase Auth login + an ADMIN profile. Needs the service-role key (server-only). */

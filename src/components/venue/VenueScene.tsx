@@ -86,6 +86,7 @@ function resetCamera(camera: THREE.PerspectiveCamera, position: Vec3, target: Ve
 }
 
 const add = (a: Vec3, b: Vec3): Vec3 => [a[0] + b[0], a[1] + b[1], a[2] + b[2]];
+const NO_SPOTS = new Map<string, string>();
 
 function SceneContent(props: VenueSceneProps) {
   const { stage, surfaceToSpot, highlight, mode, onHover } = props;
@@ -109,6 +110,8 @@ function SceneContent(props: VenueSceneProps) {
     () => [
       ...stage.halls.flatMap(({ config }) => [
         { key: `${config.id}`, url: VENUE_MODELS[config.id]?.model, sketchup: false },
+        // the ad spots, as split in the venue team's latest files (drawn over the hall's own faces)
+        { key: `${config.id}-spots`, url: VENUE_MODELS[config.id]?.spots, sketchup: true },
         { key: `${config.id}-supp`, url: VENUE_MODELS[config.id]?.supplement, sketchup: true },
       ]),
       { key: "env", url: ENV_MODEL, sketchup: false },
@@ -120,6 +123,8 @@ function SceneContent(props: VenueSceneProps) {
   // Blender-only extra parts and the outdoor site stream in around them
   const [ready, setReady] = useState<ReadonlySet<string>>(new Set());
   const firstWave = useMemo(() => models.filter((m) => !m.key.endsWith("-supp") && m.key !== "env"), [models]);
+  // spots live only in the spot layer: the hall models' own ad faces are shown plain, not as spots
+  const isSpotLayer = (key: string) => key.endsWith("-spots");
   const hallsReady = firstWave.every((m) => ready.has(m.key));
   const shown = hallsReady ? models : firstWave;
   const readySetters = useMemo(
@@ -194,7 +199,8 @@ function SceneContent(props: VenueSceneProps) {
               url={m.url}
               position={modelPos}
               showRoof={!props.cutaway}
-              surfaceToSpot={surfaceToSpot}
+              surfaceToSpot={isSpotLayer(m.key) ? surfaceToSpot : NO_SPOTS}
+              plainAds={!isSpotLayer(m.key)}
               highlight={highlight}
               sketchup={m.sketchup}
               exterior={m.key === "env"}

@@ -196,7 +196,9 @@ export function VenueApp() {
         n.normalize();
         // look at the side that faces into the venue (towards the stage centre)
         const toCentre = new THREE.Vector3(stage.explore.target[0] - info.centre.x, 0, stage.explore.target[2] - info.centre.z);
-        if (!info.facing && n.dot(toCentre) < 0) n.negate();
+        // indoor spots are always seen from inside the hall (a thin band's logo side can face the
+        // wall); others from their logo side, or the side towards the venue if they have none
+        if ((spot.environment === "indoor" || !info.facing) && n.dot(toCentre) < 0) n.negate();
         const cam = info.centre.clone().addScaledVector(n, dist);
         // high spots (hanging screens, top bands): look up at them from below, like a visitor,
         // instead of from their own height up among the ceiling ducts

@@ -48,11 +48,16 @@ export interface Stage {
   shift: Vec3;
 }
 
-/** Real venue models (Venue Hive, absolute site coordinates) + the parts only the Blender files have. */
-export const VENUE_MODELS: Record<string, { model: string; supplement: string }> = {
-  hall1: { model: "/venue/hall1.glb", supplement: "/venue/hall1-supplement.glb" },
-  hall2: { model: "/venue/hall2.glb", supplement: "/venue/hall2-supplement.glb" },
-  hall3: { model: "/venue/hall3.glb", supplement: "/venue/hall3-supplement.glb" },
+/**
+ * Real venue models (Venue Hive, absolute site coordinates) + the parts only the Blender files have,
+ * + the ad spots: every ad panel of the venue team's latest Blender files, split the way those files
+ * split them, one mesh per spot (scripts/blender/spot_panels.py). The spot layer sits 1.5 cm in front
+ * of the hall model's own faces, which are shown plain.
+ */
+export const VENUE_MODELS: Record<string, { model: string; supplement: string; spots: string }> = {
+  hall1: { model: "/venue/hall1.glb", supplement: "/venue/hall1-supplement.glb", spots: "/venue/hall1-spots.glb" },
+  hall2: { model: "/venue/hall2.glb", supplement: "/venue/hall2-supplement.glb", spots: "/venue/hall2-spots.glb" },
+  hall3: { model: "/venue/hall3.glb", supplement: "/venue/hall3-supplement.glb", spots: "/venue/hall3-spots.glb" },
 };
 export const ENV_MODEL = "/venue/env.glb";
 

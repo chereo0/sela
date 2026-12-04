@@ -7,7 +7,7 @@ import * as THREE from "three";
 import { acceleratedRaycast, computeBoundsTree, disposeBoundsTree } from "three-mesh-bvh";
 import { type AdOverlay, dressAdSurface, type Occluder, setOverlay, type SpotState } from "./adSurface";
 import type { HallColliders } from "./HallModel";
-import { PLAIN_SURFACES } from "@/lib/venue-catalog";
+import { HIDDEN_SURFACES, PLAIN_SURFACES } from "@/lib/venue-catalog";
 import { applyPaving, PAVING_MATERIAL, projectAsphalt } from "./pavingTexture";
 
 const DRACO = "/draco/";
@@ -69,11 +69,15 @@ interface VenueModelProps {
   onSurfaces?: (s: Map<string, SurfaceInfo>) => void;
   /** admin-set sizes: the spot's real meshes are scaled to them */
   spotScale?: SpotScale;
+  /** show this model's ad-coloured faces as plain fascia (its spots come from the spot layer) */
+  plainAds?: boolean;
 }
 
 const ROOF = /ceiling|roof|^ROOF/i;
 /** model node names (as the loader renames them) of surfaces shown plain */
 const PLAIN = new Set(PLAIN_SURFACES.map(sanitizeName));
+/** hall-model faces of signs the latest files removed or moved (the spot layer has the new ones) */
+const HIDDEN = new Set(HIDDEN_SURFACES.map(sanitizeName));
 
 interface Prepared {
   meshes: THREE.Mesh[];
@@ -108,12 +112,28 @@ function isAdMaterial(material: THREE.Material | THREE.Material[]): boolean {
   });
 }
 
+// the hall models' own ad faces, shown plain under the spot layer: exactly these materials (not
+// "Translucent_Glass_Blue" glass, "[0107_MidnightBlue]" trims or the arches' "Screenshot…" picture)
+const OLD_AD = /^(?:\[0003_DeepPink\]|\[0004_HotPink\]|\[0098_DodgerBlue\]|posters?|posteer|blue)$/i;
+const isOldAd = (m: THREE.Material) => OLD_AD.test(m?.name ?? "");
+
 function isRoof(obj: THREE.Object3D): boolean {
   for (let p: THREE.Object3D | null = obj; p; p = p.parent) if (ROOF.test(p.name)) return true;
   return false;
 }
 
-function prepare(scene: THREE.Object3D, surfaceToSpot: Map<string, string>, sketchup: boolean, exterior: boolean): Prepared {
+function plainCopy(m: THREE.Material): THREE.Material {
+  const c = m.clone() as THREE.MeshStandardMaterial;
+  c.map = null;
+  c.emissiveMap = null;
+  c.emissive?.setHex(0);
+  c.color?.setHex(0xe4e5e7);
+  c.roughness = 0.8;
+  c.metalness = 0;
+  return c;
+}
+
+function prepare(scene: THREE.Object3D, surfaceToSpot: Map<string, string>, sketchup: boolean, exterior: boolean, plainAds: boolean): Prepared {
   scene.userData.exterior = exterior;
   const out: Prepared = {
     meshes: [],
@@ -169,17 +189,20 @@ function prepare(scene: THREE.Object3D, surfaceToSpot: Map<string, string>, sket
     // surfaces of spots that are not sold: plain fascia, no picture that looks like an ad
     let plain = false;
     for (let p: THREE.Object3D | null = mesh; p && !plain; p = p.parent) plain = PLAIN.has(sanitizeName(p.name));
+    // signs the latest files removed or moved: the hall model's old one goes (the spot layer has the new)
+    let hidden = false;
+    for (let p: THREE.Object3D | null = mesh; p && plainAds && !hidden; p = p.parent) hidden = HIDDEN.has(sanitizeName(p.name));
+    if (hidden) {
+      mesh.visible = false;
+      mesh.raycast = () => {};
+      continue;
+    }
     if (plain) {
-      const mats = (Array.isArray(mesh.material) ? mesh.material : [mesh.material]).map((m) => {
-        const c = m.clone() as THREE.MeshStandardMaterial;
-        c.map = null;
-        c.emissiveMap = null;
-        c.emissive?.setHex(0);
-        c.color?.setHex(0xe4e5e7);
-        c.roughness = 0.8;
-        c.metalness = 0;
-        return c;
-      });
+      const mats = (Array.isArray(mesh.material) ? mesh.material : [mesh.material]).map(plainCopy);
+      mesh.material = Array.isArray(mesh.material) ? mats : mats[0];
+    } else if (plainAds && (Array.isArray(mesh.material) ? mesh.material : [mesh.material]).some(isOldAd)) {
+      // the hall model's own ad faces: the spot layer is drawn just in front of them
+      const mats = (Array.isArray(mesh.material) ? mesh.material : [mesh.material]).map((m) => (isOldAd(m) ? plainCopy(m) : m));
       mesh.material = Array.isArray(mesh.material) ? mats : mats[0];
     }
     // which ad spot (if any) this mesh belongs to: its own name or an ancestor's
@@ -216,10 +239,10 @@ function prepare(scene: THREE.Object3D, surfaceToSpot: Map<string, string>, sket
  * preparing again would re-fit every logo and add a second set of highlight overlays.
  */
 const preparedCache = new WeakMap<THREE.Object3D, Prepared>();
-function prepareOnce(scene: THREE.Object3D, surfaceToSpot: Map<string, string>, sketchup: boolean, exterior: boolean): Prepared {
+function prepareOnce(scene: THREE.Object3D, surfaceToSpot: Map<string, string>, sketchup: boolean, exterior: boolean, plainAds: boolean): Prepared {
   let p = preparedCache.get(scene);
   if (!p) {
-    p = prepare(scene, surfaceToSpot, sketchup, exterior);
+    p = prepare(scene, surfaceToSpot, sketchup, exterior, plainAds);
     preparedCache.set(scene, p);
   }
   return p;
@@ -426,9 +449,13 @@ export function VenueModel({
   onReady,
   onSurfaces,
   spotScale,
+  plainAds = false,
 }: VenueModelProps) {
   const { scene } = useGLTF(url, DRACO);
-  const prepared = useMemo(() => prepareOnce(scene, surfaceToSpot, sketchup, exterior), [scene, surfaceToSpot, sketchup, exterior]);
+  const prepared = useMemo(
+    () => prepareOnce(scene, surfaceToSpot, sketchup, exterior, plainAds),
+    [scene, surfaceToSpot, sketchup, exterior, plainAds],
+  );
 
   useEffect(() => {
     onReady?.();

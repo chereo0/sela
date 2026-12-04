@@ -1,0 +1,2952 @@
+{
+ "hall": "hall2",
+ "spots": [
+  {
+   "surface": "Indoor left wing screen 2",
+   "baseId": "cmqqgupab0003jorei7lyuqov",
+   "change": "kept",
+   "part": null,
+   "width": 5.17,
+   "height": 2.42,
+   "sqm": 12.51,
+   "centre": [
+    18922.474,
+    5774.282,
+    10.872
+   ],
+   "panels": 2
+  },
+  {
+   "surface": "Indoor Center screen 12",
+   "baseId": "cmqqgupko0005jorehfahogh0",
+   "change": "kept",
+   "part": null,
+   "width": 5.29,
+   "height": 2.41,
+   "sqm": 12.75,
+   "centre": [
+    18993.808,
+    5699.713,
+    10.9
+   ],
+   "panels": 2
+  },
+  {
+   "surface": "Indoor Center screen 10",
+   "baseId": "cmqqgups60006joreptbopfwg",
+   "change": "kept",
+   "part": null,
+   "width": 5.29,
+   "height": 2.41,
+   "sqm": 12.75,
+   "centre": [
+    19008.227,
+    5668.083,
+    10.9
+   ],
+   "panels": 2
+  },
+  {
+   "surface": "Indoor Center screen 8",
+   "baseId": "cmqqguqhu0009jorejqjuvta0",
+   "change": "kept",
+   "part": null,
+   "width": 5.29,
+   "height": 2.41,
+   "sqm": 12.75,
+   "centre": [
+    19022.643,
+    5636.453,
+    10.9
+   ],
+   "panels": 2
+  },
+  {
+   "surface": "Indoor Center screen 6",
+   "baseId": "cmqqguqx8000bjorehn86acad",
+   "change": "kept",
+   "part": null,
+   "width": 5.29,
+   "height": 2.41,
+   "sqm": 12.75,
+   "centre": [
+    19037.06,
+    5604.824,
+    10.9
+   ],
+   "panels": 2
+  },
+  {
+   "surface": "Indoor Center screen 4",
+   "baseId": "cmqqgurcd000djoregzy8xraf",
+   "change": "kept",
+   "part": null,
+   "width": 5.29,
+   "height": 2.41,
+   "sqm": 12.75,
+   "centre": [
+    19051.478,
+    5573.194,
+    10.9
+   ],
+   "panels": 2
+  },
+  {
+   "surface": "Indoor Center screen 2",
+   "baseId": "cmqqgurrk000fjorey96uqxm4",
+   "change": "kept",
+   "part": null,
+   "width": 5.29,
+   "height": 2.41,
+   "sqm": 12.75,
+   "centre": [
+    19065.897,
+    5541.564,
+    10.9
+   ],
+   "panels": 2
+  },
+  {
+   "surface": "Outdoor left Side entrance poster 28",
+   "baseId": "cmqqgurzb000gjorehnxbkjsa",
+   "change": "kept",
+   "part": null,
+   "width": 1.07,
+   "height": 10.83,
+   "sqm": 11.59,
+   "centre": [
+    18805.079,
+    5805.735,
+    7.213
+   ],
+   "panels": 1
+  },
+  {
+   "surface": "Indoor enterance 3 Pillar Poster .015",
+   "baseId": "cmqqgus6w000hjorexau2mo5q",
+   "change": "kept",
+   "part": null,
+   "width": 2.88,
+   "height": 1.86,
+   "sqm": 5.36,
+   "centre": [
+    18805.504,
+    5806.878,
+    2.745
+   ],
+   "panels": 3
+  },
+  {
+   "surface": "Outdoor left Side entrance poster 27",
+   "baseId": "cmqqgusef000ijorevtepwc08",
+   "change": "kept",
+   "part": null,
+   "width": 1.07,
+   "height": 10.83,
+   "sqm": 11.59,
+   "centre": [
+    18813.612,
+    5802.559,
+    7.213
+   ],
+   "panels": 1
+  },
+  {
+   "surface": "Indoor enterance 3 Pillar Poster .014",
+   "baseId": "cmqqgusly000jjored00fpq0w",
+   "change": "kept",
+   "part": null,
+   "width": 2.88,
+   "height": 1.86,
+   "sqm": 5.36,
+   "centre": [
+    18814.041,
+    5803.7,
+    2.745
+   ],
+   "panels": 3
+  },
+  {
+   "surface": "Outdoor left Side entrance poster 26",
+   "baseId": "cmqqgusti000kjoreq5ruba34",
+   "change": "kept",
+   "part": null,
+   "width": 1.07,
+   "height": 10.83,
+   "sqm": 11.59,
+   "centre": [
+    18822.151,
+    5799.381,
+    7.213
+   ],
+   "panels": 1
+  },
+  {
+   "surface": "Indoor enterance 3 Pillar Poster .013",
+   "baseId": "cmqqgut11000ljorehx2h311j",
+   "change": "kept",
+   "part": null,
+   "width": 2.88,
+   "height": 1.86,
+   "sqm": 5.36,
+   "centre": [
+    18822.58,
+    5800.521,
+    2.745
+   ],
+   "panels": 3
+  },
+  {
+   "surface": "Outdoor left Side entrance poster 25",
+   "baseId": "cmqqgut94000mjorev1fi6h5v",
+   "change": "kept",
+   "part": null,
+   "width": 1.07,
+   "height": 10.83,
+   "sqm": 11.59,
+   "centre": [
+    18830.688,
+    5796.202,
+    7.213
+   ],
+   "panels": 1
+  },
+  {
+   "surface": "Indoor enterance 3 Pillar Poster .011",
+   "baseId": "cmqqgutgp000njoresttvyoh7",
+   "change": "kept",
+   "part": null,
+   "width": 2.88,
+   "height": 1.86,
+   "sqm": 5.36,
+   "centre": [
+    18831.117,
+    5797.343,
+    2.745
+   ],
+   "panels": 3
+  },
+  {
+   "surface": "Outdoor left Side entrance poster 24",
+   "baseId": "cmqqguto9000ojore5m22fkr5",
+   "change": "kept",
+   "part": null,
+   "width": 1.07,
+   "height": 10.83,
+   "sqm": 11.59,
+   "centre": [
+    18839.226,
+    5793.024,
+    7.213
+   ],
+   "panels": 1
+  },
+  {
+   "surface": "Indoor enterance 3 Pillar Poster",
+   "baseId": "cmqr2qo3m0000c7reitlhzwkn",
+   "change": "kept",
+   "part": null,
+   "width": 2.88,
+   "height": 1.86,
+   "sqm": 5.36,
+   "centre": [
+    18839.654,
+    5794.165,
+    2.745
+   ],
+   "panels": 3
+  },
+  {
+   "surface": "Outdoor left Side entrance poster 23",
+   "baseId": "cmqqguu3d000qjore4dy4eo57",
+   "change": "kept",
+   "part": null,
+   "width": 1.07,
+   "height": 10.83,
+   "sqm": 11.59,
+   "centre": [
+    18847.765,
+    5789.846,
+    7.213
+   ],
+   "panels": 1
+  },
+  {
+   "surface": "Indoor enterance 3 Pillar Poster .001",
+   "baseId": "cmqqguub0000rjorecjx6qk4j",
+   "change": "kept",
+   "part": null,
+   "width": 2.88,
+   "height": 1.86,
+   "sqm": 5.36,
+   "centre": [
+    18848.191,
+    5790.987,
+    2.745
+   ],
+   "panels": 3
+  },
+  {
+   "surface": "Outdoor left Side entrance poster 22",
+   "baseId": "cmqqguujg000sjore34z5edqk",
+   "change": "kept",
+   "part": null,
+   "width": 1.07,
+   "height": 10.83,
+   "sqm": 11.59,
+   "centre": [
+    18856.302,
+    5786.667,
+    7.213
+   ],
+   "panels": 1
+  },
+  {
+   "surface": "Indoor enterance 3 Pillar Poster .012",
+   "baseId": "cmqqguusx000tjore8miq3ju7",
+   "change": "kept",
+   "part": null,
+   "width": 2.88,
+   "height": 1.86,
+   "sqm": 5.36,
+   "centre": [
+    18856.73,
+    5787.809,
+    2.745
+   ],
+   "panels": 3
+  },
+  {
+   "surface": "Indoor enterance 3 Pillar Poster .002",
+   "baseId": "cmqqguv0h000ujorezjgz9c4t",
+   "change": "kept",
+   "part": null,
+   "width": 2.97,
+   "height": 1.8,
+   "sqm": 5.35,
+   "centre": [
+    18865.268,
+    5784.631,
+    2.675
+   ],
+   "panels": 3
+  },
+  {
+   "surface": "Outdoor left Side entrance poster 21",
+   "baseId": "cmqqguv87000vjorewkyh09ph",
+   "change": "kept",
+   "part": null,
+   "width": 1.07,
+   "height": 10.83,
+   "sqm": 11.59,
+   "centre": [
+    18873.376,
+    5780.312,
+    7.213
+   ],
+   "panels": 1
+  },
+  {
+   "surface": "Indoor enterance 3 Pillar Poster .003",
+   "baseId": "cmqqguvfs000wjore4obd2owr",
+   "change": "kept",
+   "part": null,
+   "width": 2.88,
+   "height": 1.86,
+   "sqm": 5.36,
+   "centre": [
+    18873.805,
+    5781.452,
+    2.745
+   ],
+   "panels": 3
+  },
+  {
+   "surface": "Indoor enterance 3 Pillar Poster .005",
+   "baseId": "cmqqguvnc000xjoreaf6e63pp",
+   "change": "kept",
+   "part": null,
+   "width": 2.97,
+   "height": 1.8,
+   "sqm": 5.35,
+   "centre": [
+    18882.344,
+    5778.275,
+    2.675
+   ],
+   "panels": 3
+  },
+  {
+   "surface": "Outdoor left Side entrance poster 20",
+   "baseId": "cmqqguvxd000yjorembcklfuv",
+   "change": "kept",
+   "part": null,
+   "width": 1.07,
+   "height": 10.83,
+   "sqm": 11.59,
+   "centre": [
+    18890.456,
+    5773.953,
+    7.213
+   ],
+   "panels": 1
+  },
+  {
+   "surface": "Indoor enterance 3 Pillar Poster .004",
+   "baseId": "cmqqguw9f000zjoreo1mrluog",
+   "change": "kept",
+   "part": null,
+   "width": 2.88,
+   "height": 1.86,
+   "sqm": 5.36,
+   "centre": [
+    18890.881,
+    5775.096,
+    2.745
+   ],
+   "panels": 3
+  },
+  {
+   "surface": "Outdoor left Side entrance poster 19",
+   "baseId": "cmqqguwh00010jore938ixgnv",
+   "change": "kept",
+   "part": null,
+   "width": 1.07,
+   "height": 10.83,
+   "sqm": 11.59,
+   "centre": [
+    18898.995,
+    5770.775,
+    7.213
+   ],
+   "panels": 1
+  },
+  {
+   "surface": "Indoor enterance 3 Pillar Poster .006",
+   "baseId": "cmqqguwp30011joreyfi30pd0",
+   "change": "kept",
+   "part": null,
+   "width": 2.88,
+   "height": 1.86,
+   "sqm": 5.36,
+   "centre": [
+    18899.418,
+    5771.918,
+    2.745
+   ],
+   "panels": 3
+  },
+  {
+   "surface": "Outdoor left Side entrance poster 18",
+   "baseId": "cmqqguwxx0012jorer2mp3pts",
+   "change": "kept",
+   "part": null,
+   "width": 1.07,
+   "height": 10.83,
+   "sqm": 11.59,
+   "centre": [
+    18907.532,
+    5767.597,
+    7.213
+   ],
+   "panels": 1
+  },
+  {
+   "surface": "Indoor enterance 3 Pillar Poster .007",
+   "baseId": "cmqqhcct20000mnrex7mnh2ig",
+   "change": "kept",
+   "part": null,
+   "width": 2.88,
+   "height": 1.86,
+   "sqm": 5.36,
+   "centre": [
+    18907.955,
+    5768.74,
+    2.745
+   ],
+   "panels": 3
+  },
+  {
+   "surface": "Outdoor left Side entrance poster 17",
+   "baseId": "cmqqhccxi0001mnre3a0zkc3x",
+   "change": "kept",
+   "part": null,
+   "width": 1.07,
+   "height": 10.83,
+   "sqm": 11.59,
+   "centre": [
+    18916.069,
+    5764.419,
+    7.213
+   ],
+   "panels": 1
+  },
+  {
+   "surface": "Indoor enterance 3 Pillar Poster .008",
+   "baseId": "cmqqhcd1u0002mnrem3998geu",
+   "change": "kept",
+   "part": null,
+   "width": 2.88,
+   "height": 1.86,
+   "sqm": 5.36,
+   "centre": [
+    18916.494,
+    5765.563,
+    2.745
+   ],
+   "panels": 3
+  },
+  {
+   "surface": "Outdoor left Side entrance poster 16",
+   "baseId": "cmqqhcd630003mnrejyd524rn",
+   "change": "kept",
+   "part": null,
+   "width": 1.07,
+   "height": 10.83,
+   "sqm": 11.59,
+   "centre": [
+    18924.608,
+    5761.242,
+    7.213
+   ],
+   "panels": 1
+  },
+  {
+   "surface": "Indoor enterance 3 Pillar Poster .009",
+   "baseId": "cmqqhcdad0004mnre60h9p8ft",
+   "change": "kept",
+   "part": null,
+   "width": 2.88,
+   "height": 1.86,
+   "sqm": 5.36,
+   "centre": [
+    18925.031,
+    5762.385,
+    2.745
+   ],
+   "panels": 3
+  },
+  {
+   "surface": "Indoor enterance 3 Pillar Poster .010",
+   "baseId": "cmqqhcdeo0005mnreknecmpp7",
+   "change": "kept",
+   "part": null,
+   "width": 2.97,
+   "height": 1.8,
+   "sqm": 5.35,
+   "centre": [
+    18933.568,
+    5759.206,
+    2.675
+   ],
+   "panels": 3
+  },
+  {
+   "surface": "outdoor Right Side entrance poster 1",
+   "baseId": "cmqq3zgoo000057reotpu17u9",
+   "change": "kept",
+   "part": null,
+   "width": 19,
+   "height": 5.09,
+   "sqm": 96.71,
+   "centre": [
+    18939.807,
+    5812.872,
+    4.428
+   ],
+   "panels": 5
+  },
+  {
+   "surface": "outdoor_side Poster coulmn 1 _2nd entry",
+   "baseId": "cmqqhcdrn0006mnrenvxr35e6",
+   "change": "kept",
+   "part": null,
+   "width": 6,
+   "height": 3,
+   "sqm": 18,
+   "centre": [
+    18958.311,
+    5453.341,
+    2.07
+   ],
+   "panels": 4
+  },
+  {
+   "surface": "Outdoor left Side entrance poster 15",
+   "baseId": "cmqqhce070007mnrejjkpph6t",
+   "change": "kept",
+   "part": null,
+   "width": 1.07,
+   "height": 10.83,
+   "sqm": 11.59,
+   "centre": [
+    18961.882,
+    5726.576,
+    7.22
+   ],
+   "panels": 1
+  },
+  {
+   "surface": "Indoor Pillar left side Enterance Poster 1",
+   "baseId": "cmqqhce4g0008mnre3i7b01sz",
+   "change": "kept",
+   "part": null,
+   "width": 2.88,
+   "height": 1.86,
+   "sqm": 5.36,
+   "centre": [
+    18962.994,
+    5727.084,
+    2.752
+   ],
+   "panels": 3
+  },
+  {
+   "surface": "Outdoor left Side entrance poster 14",
+   "baseId": "cmqqhced70009mnremod7070r",
+   "change": "kept",
+   "part": null,
+   "width": 1.07,
+   "height": 10.83,
+   "sqm": 11.59,
+   "centre": [
+    18965.654,
+    5718.312,
+    7.213
+   ],
+   "panels": 1
+  },
+  {
+   "surface": "outdoor_side Poster coulmn 2 _2nd entry",
+   "baseId": "cmqqhcenn000amnrezxh2qiqe",
+   "change": "kept",
+   "part": null,
+   "width": 6,
+   "height": 3,
+   "sqm": 18,
+   "centre": [
+    18966.552,
+    5475.478,
+    2.07
+   ],
+   "panels": 4
+  },
+  {
+   "surface": "Indoor Pillar left side Enterance Poster 2",
+   "baseId": "cmqqhcery000bmnreo150nyen",
+   "change": "kept",
+   "part": null,
+   "width": 2.88,
+   "height": 1.86,
+   "sqm": 5.36,
+   "centre": [
+    18966.762,
+    5718.818,
+    2.745
+   ],
+   "panels": 3
+  },
+  {
+   "surface": "Outdoor left Side entrance poster 13",
+   "baseId": "cmqqhcey8000cmnremqlx69mo",
+   "change": "kept",
+   "part": null,
+   "width": 1.07,
+   "height": 10.83,
+   "sqm": 11.59,
+   "centre": [
+    18969.423,
+    5710.047,
+    7.213
+   ],
+   "panels": 1
+  },
+  {
+   "surface": "Indoor Pillar left side Enterance Poster 3",
+   "baseId": "cmqqhcf2n000dmnreeuld8mxt",
+   "change": "kept",
+   "part": null,
+   "width": 2.88,
+   "height": 1.86,
+   "sqm": 5.36,
+   "centre": [
+    18970.533,
+    5710.554,
+    2.745
+   ],
+   "panels": 3
+  },
+  {
+   "surface": "Outdoor left Side entrance poster 12",
+   "baseId": "cmqqhcffl000emnregc07szsl",
+   "change": "kept",
+   "part": null,
+   "width": 1.07,
+   "height": 10.83,
+   "sqm": 11.59,
+   "centre": [
+    18973.195,
+    5701.783,
+    7.213
+   ],
+   "panels": 1
+  },
+  {
+   "surface": "Indoor Small enterance left side Poster 1",
+   "baseId": "cmqq3zhj7000757regki938yk",
+   "change": "kept",
+   "part": null,
+   "width": 8.04,
+   "height": 4.28,
+   "sqm": 34.41,
+   "centre": [
+    18973.356,
+    5454.021,
+    3.97
+   ],
+   "panels": 12
+  },
+  {
+   "surface": "Indoor Pillar left side Enterance Poster 4",
+   "baseId": "cmqqhcfoa000fmnreb24facnf",
+   "change": "kept",
+   "part": null,
+   "width": 2.88,
+   "height": 1.86,
+   "sqm": 5.36,
+   "centre": [
+    18974.304,
+    5702.289,
+    2.745
+   ],
+   "panels": 3
+  },
+  {
+   "surface": "outdoor_side Poster coulmn 3_2nd entry",
+   "baseId": "cmqqhcfsl000gmnrewwn2vu4j",
+   "change": "kept",
+   "part": null,
+   "width": 6,
+   "height": 3,
+   "sqm": 18,
+   "centre": [
+    18975.757,
+    5500.21,
+    2.07
+   ],
+   "panels": 4
+  },
+  {
+   "surface": "outdoor_first_left_door_Poster_2nd entry",
+   "baseId": "cmqq3zhni000857re5k3g7whf",
+   "change": "kept",
+   "part": null,
+   "width": 9.27,
+   "height": 7.7,
+   "sqm": 71.38,
+   "centre": [
+    18975.762,
+    5446.398,
+    4.419
+   ],
+   "panels": 26
+  },
+  {
+   "surface": "Outdoor left Side entrance poster 11",
+   "baseId": "cmqqhcg13000hmnreb7ahzpkp",
+   "change": "kept",
+   "part": null,
+   "width": 1.07,
+   "height": 10.83,
+   "sqm": 11.59,
+   "centre": [
+    18976.966,
+    5693.518,
+    7.213
+   ],
+   "panels": 1
+  },
+  {
+   "surface": "Indoor Small enterance left side Poster 2",
+   "baseId": "cmqq3zhx4000a57revwfgo6a4",
+   "change": "kept",
+   "part": null,
+   "width": 10.74,
+   "height": 4.28,
+   "sqm": 45.97,
+   "centre": [
+    18977.488,
+    5465.122,
+    3.97
+   ],
+   "panels": 16
+  },
+  {
+   "surface": "Indoor Pillar left side Enterance Poster 5",
+   "baseId": "cmqqhcgdy000imnrewmvklmpc",
+   "change": "kept",
+   "part": null,
+   "width": 2.88,
+   "height": 1.86,
+   "sqm": 5.36,
+   "centre": [
+    18978.076,
+    5694.024,
+    2.745
+   ],
+   "panels": 3
+  },
+  {
+   "surface": "outdoor_side Poster coulmn 4 _2nd entry",
+   "baseId": "cmqqhcgi7000jmnrenfd06zbg",
+   "change": "kept",
+   "part": null,
+   "width": 6,
+   "height": 3,
+   "sqm": 18,
+   "centre": [
+    18981.776,
+    5516.378,
+    2.07
+   ],
+   "panels": 4
+  },
+  {
+   "surface": "Indoor Pillar left side Enterance Poster 6",
+   "baseId": "cmqqhcgmg000kmnreja27szyl",
+   "change": "kept",
+   "part": null,
+   "width": 2.97,
+   "height": 1.8,
+   "sqm": 5.35,
+   "centre": [
+    18981.859,
+    5685.736,
+    2.683
+   ],
+   "panels": 3
+  },
+  {
+   "surface": "outdoor_second_leftt_door_Poster_2nd entry",
+   "baseId": "cmqq3zi1b000b57req6edm54l",
+   "change": "kept",
+   "part": null,
+   "width": 4.62,
+   "height": 6.69,
+   "sqm": 30.91,
+   "centre": [
+    18982.12,
+    5443.566,
+    5.124
+   ],
+   "panels": 1
+  },
+  {
+   "surface": "Indoor Small enterance left side Poster 3",
+   "baseId": "cmqq3zi5w000c57reepz4bnn2",
+   "change": "kept",
+   "part": null,
+   "width": 9.39,
+   "height": 4.28,
+   "sqm": 40.19,
+   "centre": [
+    18981.857,
+    5476.855,
+    3.97
+   ],
+   "panels": 14
+  },
+  {
+   "surface": "Indoor Small enterance right side Poster 1",
+   "baseId": "cmqq3zia8000d57reacy4agu8",
+   "change": "kept",
+   "part": null,
+   "width": 8.03,
+   "height": 6.45,
+   "sqm": 51.79,
+   "centre": [
+    18982.401,
+    5450.264,
+    5.055
+   ],
+   "panels": 36
+  },
+  {
+   "surface": "Outdoor left Side entrance poster 10",
+   "baseId": "cmqqhch3t000lmnrei149gawe",
+   "change": "kept",
+   "part": null,
+   "width": 1.07,
+   "height": 10.83,
+   "sqm": 11.59,
+   "centre": [
+    18984.531,
+    5676.941,
+    7.22
+   ],
+   "panels": 1
+  },
+  {
+   "surface": "outdoor_left_Side_Poster_2nd entry-A",
+   "baseId": "cmqq3ziep000e57revazof4dk",
+   "change": "split",
+   "part": "A",
+   "width": 10.68,
+   "height": 7.71,
+   "sqm": 82.34,
+   "centre": [
+    18973.12,
+    5452.707,
+    4.425
+   ],
+   "panels": 11
+  },
+  {
+   "surface": "outdoor_left_Side_Poster_2nd entry-B",
+   "baseId": "cmqq3ziep000e57revazof4dk",
+   "change": "split",
+   "part": "B",
+   "width": 13.46,
+   "height": 7.71,
+   "sqm": 103.78,
+   "centre": [
+    18977.202,
+    5463.779,
+    4.425
+   ],
+   "panels": 14
+  },
+  {
+   "surface": "outdoor_left_Side_Poster_2nd entry-C",
+   "baseId": "cmqq3ziep000e57revazof4dk",
+   "change": "split",
+   "part": "C",
+   "width": 26.66,
+   "height": 7.71,
+   "sqm": 205.55,
+   "centre": [
+    18984.107,
+    5482.328,
+    4.425
+   ],
+   "panels": 34
+  },
+  {
+   "surface": "outdoor_left_Side_Poster_2nd entry-D",
+   "baseId": "cmqq3ziep000e57revazof4dk",
+   "change": "split",
+   "part": "D",
+   "width": 2.88,
+   "height": 3.12,
+   "sqm": 8.99,
+   "centre": [
+    18989.492,
+    5495.13,
+    2.13
+   ],
+   "panels": 3
+  },
+  {
+   "surface": "outdoor_left_Side_Poster_2nd entry-E",
+   "baseId": "cmqq3ziep000e57revazof4dk",
+   "change": "split",
+   "part": "E",
+   "width": 2.88,
+   "height": 1.88,
+   "sqm": 5.41,
+   "centre": [
+    18990.796,
+    5498.635,
+    2.751
+   ],
+   "panels": 3
+  },
+  {
+   "surface": "Indoor Pillar left side Enterance Poster 7",
+   "baseId": "cmqqhchcp000mmnrezxmf0yed",
+   "change": "kept",
+   "part": null,
+   "width": 2.88,
+   "height": 1.86,
+   "sqm": 5.36,
+   "centre": [
+    18985.641,
+    5677.448,
+    2.752
+   ],
+   "panels": 3
+  },
+  {
+   "surface": "Indoor Small enterance right side Poster 2",
+   "baseId": "cmqq3zij3000f57re56j1iypk",
+   "change": "kept",
+   "part": null,
+   "width": 10.73,
+   "height": 6.45,
+   "sqm": 69.21,
+   "centre": [
+    18986.549,
+    5461.403,
+    5.055
+   ],
+   "panels": 34
+  },
+  {
+   "surface": "Indoor Small enterance left side Poster 4",
+   "baseId": "cmqq3zind000g57reawwjzc5y",
+   "change": "kept",
+   "part": null,
+   "width": 8.04,
+   "height": 4.28,
+   "sqm": 34.41,
+   "centre": [
+    18987.166,
+    5491.119,
+    3.97
+   ],
+   "panels": 12
+  },
+  {
+   "surface": "Indoor 2nd entrance Glass Poster 2",
+   "baseId": "cmqq3zirm000h57re2qgb3v59",
+   "change": "kept",
+   "part": null,
+   "width": 9.39,
+   "height": 2.11,
+   "sqm": 19.81,
+   "centre": [
+    18986.783,
+    5462.033,
+    7.225
+   ],
+   "panels": 14
+  },
+  {
+   "surface": "outdoor_side Poster coulmn 1 _3rd entry",
+   "baseId": "cmqqhchub000nmnres0gha7r5",
+   "change": "kept",
+   "part": null,
+   "width": 6,
+   "height": 3,
+   "sqm": 18,
+   "centre": [
+    18988.465,
+    5533.471,
+    2.07
+   ],
+   "panels": 4
+  },
+  {
+   "surface": "outdoor_center_door_Poster_2nd entry",
+   "baseId": "cmqq3zivx000i57re7ik4zday",
+   "change": "kept",
+   "part": null,
+   "width": 9.34,
+   "height": 6.45,
+   "sqm": 60.24,
+   "centre": [
+    18988.877,
+    5441.554,
+    5.038
+   ],
+   "panels": 21
+  },
+  {
+   "surface": "Indoor Pillar left side Enterance Poster 8",
+   "baseId": "cmqqhci2z000omnreo861tai8",
+   "change": "kept",
+   "part": null,
+   "width": 2.97,
+   "height": 1.8,
+   "sqm": 5.35,
+   "centre": [
+    18989.424,
+    5669.16,
+    2.683
+   ],
+   "panels": 3
+  },
+  {
+   "surface": "Indoor 2nd entrance DoorPoster 7",
+   "baseId": "cmqq3zj07000j57rebc3fmr9o",
+   "change": "kept",
+   "part": null,
+   "width": 10.36,
+   "height": 3.4,
+   "sqm": 35.22,
+   "centre": [
+    18989.554,
+    5443.374,
+    3.513
+   ],
+   "panels": 14
+  },
+  {
+   "surface": "Indoor Small enterance right side Poster 3",
+   "baseId": "cmqq3zj4f000k57reh0jzgq4i",
+   "change": "kept",
+   "part": null,
+   "width": 10.73,
+   "height": 6.45,
+   "sqm": 69.21,
+   "centre": [
+    18990.832,
+    5472.907,
+    5.055
+   ],
+   "panels": 34
+  },
+  {
+   "surface": "Indoor 2nd entrance Glass Poster 3",
+   "baseId": "cmqq3zje6000l57re3af73msq",
+   "change": "kept",
+   "part": null,
+   "width": 9.39,
+   "height": 2.11,
+   "sqm": 19.81,
+   "centre": [
+    18991.067,
+    5473.537,
+    7.225
+   ],
+   "panels": 14
+  },
+  {
+   "surface": "Outdoor left Side entrance poster 9",
+   "baseId": "cmqqhciq0000pmnregxm9vvvs",
+   "change": "kept",
+   "part": null,
+   "width": 1.07,
+   "height": 10.83,
+   "sqm": 11.59,
+   "centre": [
+    18992.092,
+    5660.365,
+    7.22
+   ],
+   "panels": 1
+  },
+  {
+   "surface": "Indoor Pillar left side Enterance Poster 9",
+   "baseId": "cmqqhciuc000qmnremaaqurij",
+   "change": "kept",
+   "part": null,
+   "width": 2.88,
+   "height": 1.86,
+   "sqm": 5.36,
+   "centre": [
+    18993.205,
+    5660.872,
+    2.752
+   ],
+   "panels": 3
+  },
+  {
+   "surface": "outdoor_second_right_door_Poster_2nd entry",
+   "baseId": "cmqq3zjjv000m57regizy60a6",
+   "change": "kept",
+   "part": null,
+   "width": 3.22,
+   "height": 6.69,
+   "sqm": 21.54,
+   "centre": [
+    18994.648,
+    5438.903,
+    5.124
+   ],
+   "panels": 1
+  },
+  {
+   "surface": "Indoor Small enterance right side Poster 4",
+   "baseId": "cmqq3zjps000n57repx5nh4mo",
+   "change": "kept",
+   "part": null,
+   "width": 9.38,
+   "height": 6.45,
+   "sqm": 60.5,
+   "centre": [
+    18995.054,
+    5484.256,
+    5.055
+   ],
+   "panels": 28
+  },
+  {
+   "surface": "Indoor 2nd entrance Glass Poster 4",
+   "baseId": "cmqq3zjva000o57repal7appd",
+   "change": "kept",
+   "part": null,
+   "width": 6.69,
+   "height": 4.28,
+   "sqm": 28.63,
+   "centre": [
+    18995.524,
+    5485.516,
+    6.14
+   ],
+   "panels": 14
+  },
+  {
+   "surface": "Indoor Pillar left side Enterance Poster 10",
+   "baseId": "cmqqhcjc3000rmnre77qruld7",
+   "change": "kept",
+   "part": null,
+   "width": 2.97,
+   "height": 1.8,
+   "sqm": 5.35,
+   "centre": [
+    18996.986,
+    5652.584,
+    2.683
+   ],
+   "panels": 3
+  },
+  {
+   "surface": "Outdoor left Side entrance poster 8",
+   "baseId": "cmqqhcjgc000smnre57o3uhjd",
+   "change": "kept",
+   "part": null,
+   "width": 1.07,
+   "height": 10.83,
+   "sqm": 11.59,
+   "centre": [
+    18999.656,
+    5643.789,
+    7.22
+   ],
+   "panels": 1
+  },
+  {
+   "surface": "outdoor_side Poster coulmn 2 _3rd entry",
+   "baseId": "cmqqhcjkm000tmnreehrxrmre",
+   "change": "kept",
+   "part": null,
+   "width": 6,
+   "height": 3,
+   "sqm": 18,
+   "centre": [
+    19000.073,
+    5539.077,
+    2.071
+   ],
+   "panels": 4
+  },
+  {
+   "surface": "outdoor_first_right_door_Poster_2nd entry",
+   "baseId": "cmqq3zjzn000p57remplac72y",
+   "change": "kept",
+   "part": null,
+   "width": 9.35,
+   "height": 6.46,
+   "sqm": 60.4,
+   "centre": [
+    19000.747,
+    5437.133,
+    5.041
+   ],
+   "panels": 22
+  },
+  {
+   "surface": "Indoor Pillar left side Enterance Poster 11",
+   "baseId": "cmqqhcjt3000umnrek2h5xofj",
+   "change": "kept",
+   "part": null,
+   "width": 2.88,
+   "height": 1.86,
+   "sqm": 5.36,
+   "centre": [
+    19000.768,
+    5644.296,
+    2.752
+   ],
+   "panels": 3
+  },
+  {
+   "surface": "Indoor 2nd entrance DoorPoster 6",
+   "baseId": "cmqq3zkc3000r57rex12iqh02",
+   "change": "kept",
+   "part": null,
+   "width": 10.2,
+   "height": 3.47,
+   "sqm": 35.39,
+   "centre": [
+    19001.499,
+    5438.927,
+    3.549
+   ],
+   "panels": 13
+  },
+  {
+   "surface": "Outdoor left Side entrance poster 7",
+   "baseId": "cmqqhck5r000vmnresy7vda3o",
+   "change": "kept",
+   "part": null,
+   "width": 1.07,
+   "height": 10.83,
+   "sqm": 11.59,
+   "centre": [
+    19003.427,
+    5635.525,
+    7.213
+   ],
+   "panels": 1
+  },
+  {
+   "surface": "Indoor Pillar left side Enterance Poster 12",
+   "baseId": "cmqqhck9y000wmnre9jxmbfwo",
+   "change": "kept",
+   "part": null,
+   "width": 2.88,
+   "height": 1.86,
+   "sqm": 5.36,
+   "centre": [
+    19004.537,
+    5636.032,
+    2.745
+   ],
+   "panels": 3
+  },
+  {
+   "surface": "Outdoor left Side entrance poster 6",
+   "baseId": "cmqqhcke8000xmnretdmrit70",
+   "change": "kept",
+   "part": null,
+   "width": 1.07,
+   "height": 10.83,
+   "sqm": 11.59,
+   "centre": [
+    19007.198,
+    5627.26,
+    7.213
+   ],
+   "panels": 1
+  },
+  {
+   "surface": "Indoor Pillar left side Enterance Poster 13",
+   "baseId": "cmqqhckig000ymnrexc27wi0t",
+   "change": "kept",
+   "part": null,
+   "width": 2.88,
+   "height": 1.86,
+   "sqm": 5.36,
+   "centre": [
+    19008.308,
+    5627.767,
+    2.745
+   ],
+   "panels": 3
+  },
+  {
+   "surface": "outdoor _3rd entry_Poster",
+   "baseId": "cmqq3zkgq000s57rebiw9c6lo",
+   "change": "kept",
+   "part": null,
+   "width": 21.94,
+   "height": 4.28,
+   "sqm": 93.9,
+   "centre": [
+    19010.013,
+    5528.516,
+    6.136
+   ],
+   "panels": 27
+  },
+  {
+   "surface": "Indoor 2nd entrance DoorPoster 1",
+   "baseId": "cmqq3zkl2000t57reaxwir6yg",
+   "change": "kept",
+   "part": null,
+   "width": 15.43,
+   "height": 2.12,
+   "sqm": 32.71,
+   "centre": [
+    19010.06,
+    5528.325,
+    5.051
+   ],
+   "panels": 16
+  },
+  {
+   "surface": "Outdoor left Side entrance poster 5",
+   "baseId": "cmqqhckv7000zmnreledw4w1t",
+   "change": "kept",
+   "part": null,
+   "width": 1.07,
+   "height": 10.83,
+   "sqm": 11.59,
+   "centre": [
+    19010.969,
+    5618.995,
+    7.213
+   ],
+   "panels": 1
+  },
+  {
+   "surface": "Indoor Pillar left side Enterance Poster 14",
+   "baseId": "cmqqhckzk0010mnresem0rh5u",
+   "change": "kept",
+   "part": null,
+   "width": 2.88,
+   "height": 1.86,
+   "sqm": 5.36,
+   "centre": [
+    19012.08,
+    5619.502,
+    2.745
+   ],
+   "panels": 3
+  },
+  {
+   "surface": "Outdoor left Side entrance poster 4",
+   "baseId": "cmqqhcl3s0011mnre3xjy5or0",
+   "change": "kept",
+   "part": null,
+   "width": 1.07,
+   "height": 10.83,
+   "sqm": 11.59,
+   "centre": [
+    19014.742,
+    5610.731,
+    7.213
+   ],
+   "panels": 1
+  },
+  {
+   "surface": "outdoor_side Poster_coulmn 3 _3rd entry",
+   "baseId": "cmqqhcl800012mnresvejsjwz",
+   "change": "kept",
+   "part": null,
+   "width": 6,
+   "height": 3,
+   "sqm": 18,
+   "centre": [
+    19014.818,
+    5545.771,
+    2.071
+   ],
+   "panels": 4
+  },
+  {
+   "surface": "Indoor Pillar left side Enterance Poster 15",
+   "baseId": "cmqqhclcb0013mnrexlnkt6ng",
+   "change": "kept",
+   "part": null,
+   "width": 2.88,
+   "height": 1.86,
+   "sqm": 5.36,
+   "centre": [
+    19015.852,
+    5611.238,
+    2.745
+   ],
+   "panels": 3
+  },
+  {
+   "surface": "Outdoor left Side entrance poster 3",
+   "baseId": "cmqqhclif0014mnrernhhj4ar",
+   "change": "kept",
+   "part": null,
+   "width": 1.07,
+   "height": 10.83,
+   "sqm": 11.59,
+   "centre": [
+    19018.513,
+    5602.466,
+    7.213
+   ],
+   "panels": 1
+  },
+  {
+   "surface": "Indoor 2nd floor vip enterance right side poster 3",
+   "baseId": "cmqq3zkpz000u57revdg4rzs4",
+   "change": "kept",
+   "part": null,
+   "width": 30.87,
+   "height": 0.94,
+   "sqm": 29.02,
+   "centre": [
+    19020.454,
+    5685.732,
+    9.985
+   ],
+   "panels": 3
+  },
+  {
+   "surface": "Indoor 2nd entrance Glass Poster 6",
+   "baseId": "cmqq3zkug000v57rebgn3t0go",
+   "change": "kept",
+   "part": null,
+   "width": 23.21,
+   "height": 3.25,
+   "sqm": 75.43,
+   "centre": [
+    19020.791,
+    5500.093,
+    3.438
+   ],
+   "panels": 30
+  },
+  {
+   "surface": "Indoor Pillar left side Enterance Poster 16",
+   "baseId": "cmqqhclvv0015mnrec8u3pt1k",
+   "change": "kept",
+   "part": null,
+   "width": 2.88,
+   "height": 1.86,
+   "sqm": 5.36,
+   "centre": [
+    19019.621,
+    5602.973,
+    2.745
+   ],
+   "panels": 3
+  },
+  {
+   "surface": "Indoor 2nd entrance wall Poster 1",
+   "baseId": "cmqq3zkz7000w57rek9lwpedc",
+   "change": "kept",
+   "part": null,
+   "width": 45.36,
+   "height": 4.25,
+   "sqm": 192.78,
+   "centre": [
+    19005.804,
+    5515.653,
+    10.106
+   ],
+   "panels": 2
+  },
+  {
+   "surface": "Indoor Pillar left side Enterance Poster 17",
+   "baseId": "cmqqhcm4g0016mnrebtz8qyve",
+   "change": "kept",
+   "part": null,
+   "width": 2.97,
+   "height": 1.8,
+   "sqm": 5.35,
+   "centre": [
+    19023.406,
+    5594.684,
+    2.683
+   ],
+   "panels": 3
+  },
+  {
+   "surface": "Outdoor left Side entrance poster 2",
+   "baseId": "cmqqhcm8q0017mnrextedb4rl",
+   "change": "kept",
+   "part": null,
+   "width": 1.07,
+   "height": 10.83,
+   "sqm": 11.59,
+   "centre": [
+    19026.075,
+    5585.89,
+    7.22
+   ],
+   "panels": 1
+  },
+  {
+   "surface": "Indoor Pillar left side Enterance Poster 18",
+   "baseId": "cmqqhcmd00018mnrenj6zls19",
+   "change": "kept",
+   "part": null,
+   "width": 2.88,
+   "height": 1.86,
+   "sqm": 5.36,
+   "centre": [
+    19027.188,
+    5586.396,
+    2.752
+   ],
+   "panels": 3
+  },
+  {
+   "surface": "Indoor Pillar left side Enterance Poster 19",
+   "baseId": "cmqqhcmle0019mnretuoi5rky",
+   "change": "kept",
+   "part": null,
+   "width": 2.97,
+   "height": 1.8,
+   "sqm": 5.35,
+   "centre": [
+    19030.969,
+    5578.109,
+    2.683
+   ],
+   "panels": 3
+  },
+  {
+   "surface": "Outdoor left Side entrance poster 1",
+   "baseId": "cmqqhcmpn001amnre1bpa784h",
+   "change": "kept",
+   "part": null,
+   "width": 1.07,
+   "height": 10.83,
+   "sqm": 11.59,
+   "centre": [
+    19033.638,
+    5569.314,
+    7.22
+   ],
+   "panels": 1
+  },
+  {
+   "surface": "Indoor 2nd entrance wallPoster 2",
+   "baseId": "cmqq3zl7v000y57regqoogrrw",
+   "change": "kept",
+   "part": null,
+   "width": 6,
+   "height": 4,
+   "sqm": 24,
+   "centre": [
+    19033.666,
+    5501.237,
+    7.479
+   ],
+   "panels": 1
+  },
+  {
+   "surface": "Indoor Pillar left side Enterance Poster 20",
+   "baseId": "cmqqhcmy6001bmnre97mv4det",
+   "change": "kept",
+   "part": null,
+   "width": 2.88,
+   "height": 1.86,
+   "sqm": 5.36,
+   "centre": [
+    19034.75,
+    5569.821,
+    2.752
+   ],
+   "panels": 3
+  },
+  {
+   "surface": "Indoor Glass Tringal left side Poster 15",
+   "baseId": "cmqqhcn2e001cmnrepzbju7fy",
+   "change": "kept",
+   "part": null,
+   "width": 7.72,
+   "height": 8.48,
+   "sqm": 65.47,
+   "centre": [
+    19036.408,
+    5565.593,
+    4.8
+   ],
+   "panels": 1
+  },
+  {
+   "surface": "Indoor 2nd entrance wall Poster 3",
+   "baseId": "cmqq3zlc7000z57re7cldn6zo",
+   "change": "kept",
+   "part": null,
+   "width": 6,
+   "height": 6,
+   "sqm": 36,
+   "centre": [
+    19036.861,
+    5507.387,
+    6.479
+   ],
+   "panels": 1
+  },
+  {
+   "surface": "Indoor 2nd entrance wall Poster 4",
+   "baseId": "cmqq3zlgi001057rewz6k81z6",
+   "change": "kept",
+   "part": null,
+   "width": 7.55,
+   "height": 3,
+   "sqm": 22.65,
+   "centre": [
+    19037.41,
+    5493.881,
+    10.979
+   ],
+   "panels": 1
+  },
+  {
+   "surface": "Indoor Pillar left side Enterance Poster 21",
+   "baseId": "cmqqhcnf5001dmnrejm3w7956",
+   "change": "kept",
+   "part": null,
+   "width": 2.88,
+   "height": 1.86,
+   "sqm": 5.36,
+   "centre": [
+    19038.52,
+    5561.556,
+    2.745
+   ],
+   "panels": 3
+  },
+  {
+   "surface": "Indoor 2nd enterance Pillar Poster 3",
+   "baseId": "cmqq3zll2001157rem255x9ns",
+   "change": "kept",
+   "part": null,
+   "width": 4.92,
+   "height": 3.5,
+   "sqm": 17.22,
+   "centre": [
+    19039.211,
+    5490.169,
+    3.563
+   ],
+   "panels": 4
+  },
+  {
+   "surface": "Indoor Glass Tringal left side Poster 4",
+   "baseId": "cmqqhcnnn001emnrecjuhn2wc",
+   "change": "kept",
+   "part": null,
+   "width": 7.72,
+   "height": 8.48,
+   "sqm": 65.47,
+   "centre": [
+    19040.179,
+    5557.329,
+    4.8
+   ],
+   "panels": 1
+  },
+  {
+   "surface": "Indoor 2nd entrance wallPoster 3",
+   "baseId": "cmqq3zlpf001257rep8zwodzz",
+   "change": "kept",
+   "part": null,
+   "width": 7,
+   "height": 7.5,
+   "sqm": 52.5,
+   "centre": [
+    19040.403,
+    5499.717,
+    6.646
+   ],
+   "panels": 1
+  },
+  {
+   "surface": "Indoor 2nd entrance wall Poster 5",
+   "baseId": "cmqq3zltq001357reoylccpha",
+   "change": "kept",
+   "part": null,
+   "width": 7.55,
+   "height": 3,
+   "sqm": 22.65,
+   "centre": [
+    19040.832,
+    5486.373,
+    10.979
+   ],
+   "panels": 1
+  },
+  {
+   "surface": "Outdoor Right Side entrance poster 2",
+   "baseId": "cmqq3zly0001457re2cyvf9e8",
+   "change": "kept",
+   "part": null,
+   "width": 19,
+   "height": 5.09,
+   "sqm": 96.71,
+   "centre": [
+    19041.067,
+    5688.932,
+    4.378
+   ],
+   "panels": 5
+  },
+  {
+   "surface": "Indoor Pillar left side Enterance Poster 22",
+   "baseId": "cmqqhco4x001fmnrehj5wd49q",
+   "change": "kept",
+   "part": null,
+   "width": 2.88,
+   "height": 1.86,
+   "sqm": 5.36,
+   "centre": [
+    19042.291,
+    5553.291,
+    2.745
+   ],
+   "panels": 3
+  },
+  {
+   "surface": "Indoor 2nd enterance Pillar Poster 4",
+   "baseId": "cmqq3zm28001557reyzbj83j6",
+   "change": "kept",
+   "part": null,
+   "width": 4.92,
+   "height": 3.5,
+   "sqm": 17.22,
+   "centre": [
+    19042.653,
+    5482.715,
+    3.563
+   ],
+   "panels": 4
+  },
+  {
+   "surface": "Indoor Glass Tringal left side Poster 3",
+   "baseId": "cmqqhcode001gmnreqd8ncyx8",
+   "change": "kept",
+   "part": null,
+   "width": 7.72,
+   "height": 8.48,
+   "sqm": 65.47,
+   "centre": [
+    19043.95,
+    5549.064,
+    4.8
+   ],
+   "panels": 1
+  },
+  {
+   "surface": "Indoor 2nd entrance wall Poster 6",
+   "baseId": "cmqq3zm6g001657re0oi6dj5z",
+   "change": "kept",
+   "part": null,
+   "width": 7.55,
+   "height": 3,
+   "sqm": 22.65,
+   "centre": [
+    19044.238,
+    5478.904,
+    10.979
+   ],
+   "panels": 1
+  },
+  {
+   "surface": "Indoor 2nd left Side hall entrance Wall Poster",
+   "baseId": "cmqr1w0ja0002p0retvtc685w",
+   "change": "kept",
+   "part": null,
+   "width": 15.61,
+   "height": 6.16,
+   "sqm": 96.16,
+   "centre": [
+    19045.581,
+    5524.355,
+    4.901
+   ],
+   "panels": 1
+  },
+  {
+   "surface": "Indoor Pillar left side Enterance Poster 23",
+   "baseId": "cmqqhcos1001hmnredgctqbuz",
+   "change": "kept",
+   "part": null,
+   "width": 2.88,
+   "height": 1.86,
+   "sqm": 5.36,
+   "centre": [
+    19046.063,
+    5545.026,
+    2.745
+   ],
+   "panels": 3
+  },
+  {
+   "surface": "Indoor 2nd entrance DoorPoster 2",
+   "baseId": "cmqq3zmjk001857reprdoxfqo",
+   "change": "kept",
+   "part": null,
+   "width": 7.52,
+   "height": 6.13,
+   "sqm": 46.1,
+   "centre": [
+    19046.122,
+    5497.878,
+    4.907
+   ],
+   "panels": 26
+  },
+  {
+   "surface": "Indoor 2nd enterance Pillar Poster 1",
+   "baseId": "cmqq3zmnv001957re36prss2k",
+   "change": "kept",
+   "part": null,
+   "width": 5.72,
+   "height": 3.5,
+   "sqm": 20.02,
+   "centre": [
+    19046.213,
+    5474.997,
+    3.563
+   ],
+   "panels": 4
+  },
+  {
+   "surface": "Indoor Glass Tringal left side Poster 2",
+   "baseId": "cmqqhcp4x001imnredxain7sb",
+   "change": "kept",
+   "part": null,
+   "width": 7.72,
+   "height": 8.48,
+   "sqm": 65.47,
+   "centre": [
+    19047.721,
+    5540.8,
+    4.8
+   ],
+   "panels": 1
+  },
+  {
+   "surface": "Indoor 2nd entrance wall Poster 7",
+   "baseId": "cmqq3zmt2001a57re1n164fk5",
+   "change": "kept",
+   "part": null,
+   "width": 6.4,
+   "height": 3,
+   "sqm": 19.2,
+   "centre": [
+    19047.605,
+    5471.509,
+    10.979
+   ],
+   "panels": 1
+  },
+  {
+   "surface": "Indoor 2nd enterance Pillar Poster 2",
+   "baseId": "cmqq3zmyi001b57refhr1kvaq",
+   "change": "kept",
+   "part": null,
+   "width": 5.72,
+   "height": 3.5,
+   "sqm": 20.02,
+   "centre": [
+    19049.357,
+    5468.187,
+    3.563
+   ],
+   "panels": 4
+  },
+  {
+   "surface": "Indoor 2nd entrance DoorPoster 3",
+   "baseId": "cmqq3zn3g001c57resws0srrs",
+   "change": "kept",
+   "part": null,
+   "width": 7.52,
+   "height": 6.13,
+   "sqm": 46.1,
+   "centre": [
+    19049.563,
+    5490.423,
+    4.907
+   ],
+   "panels": 26
+  },
+  {
+   "surface": "Indoor Pillar left side Enterance Poster 24",
+   "baseId": "cmqqhcpm1001jmnrem2quasmj",
+   "change": "kept",
+   "part": null,
+   "width": 2.88,
+   "height": 1.86,
+   "sqm": 5.36,
+   "centre": [
+    19049.834,
+    5536.762,
+    2.745
+   ],
+   "panels": 3
+  },
+  {
+   "surface": "Indoor 2nd entrance Glass Poster 1",
+   "baseId": "cmqq3zn7p001d57rexcxfmyix",
+   "change": "kept",
+   "part": null,
+   "width": 22.44,
+   "height": 2.74,
+   "sqm": 61.49,
+   "centre": [
+    19057.252,
+    5453.109,
+    3.2
+   ],
+   "panels": 6
+  },
+  {
+   "surface": "Outdoor_left_VIP_Poster",
+   "baseId": "cmqq3zndu001e57reo0iphgkw",
+   "change": "kept",
+   "part": null,
+   "width": 23.05,
+   "height": 6.45,
+   "sqm": 148.67,
+   "centre": [
+    19050.054,
+    5437.088,
+    5.051
+   ],
+   "panels": 60
+  },
+  {
+   "surface": "Indoor 2nd Rightt Side hall entrance Glass Poster",
+   "baseId": "cmqr1w1ha0003p0re7zq5uxk6",
+   "change": "kept",
+   "part": null,
+   "width": 16.17,
+   "height": 6.28,
+   "sqm": 101.55,
+   "centre": [
+    19050.192,
+    5513.602,
+    4.954
+   ],
+   "panels": 3
+  },
+  {
+   "surface": "Indoor Glass Tringal left side Poster 1",
+   "baseId": "cmqqhcq33001kmnrew2sa7bqz",
+   "change": "kept",
+   "part": null,
+   "width": 7.72,
+   "height": 8.48,
+   "sqm": 65.47,
+   "centre": [
+    19051.494,
+    5532.535,
+    4.8
+   ],
+   "panels": 1
+  },
+  {
+   "surface": "Indoor 2nd entrance DoorPoster 4",
+   "baseId": "cmqq3znov001g57re26bxyu8c",
+   "change": "kept",
+   "part": null,
+   "width": 7.81,
+   "height": 6.13,
+   "sqm": 47.88,
+   "centre": [
+    19053.065,
+    5482.837,
+    4.907
+   ],
+   "panels": 26
+  },
+  {
+   "surface": "Indoor Wall Glass Poster 2",
+   "baseId": "cmqq3znty001h57refwdgzso8",
+   "change": "kept",
+   "part": null,
+   "width": 16.84,
+   "height": 6.29,
+   "sqm": 105.92,
+   "centre": [
+    19053.585,
+    5505.462,
+    4.957
+   ],
+   "panels": 1
+  },
+  {
+   "surface": "Indoor 2nd floor vip enterance Right side poster 2",
+   "baseId": "cmqq3znzn001i57re1k1xbnsl",
+   "change": "kept",
+   "part": null,
+   "width": 30.87,
+   "height": 0.94,
+   "sqm": 29.02,
+   "centre": [
+    19057.544,
+    5604.361,
+    9.985
+   ],
+   "panels": 3
+  },
+  {
+   "surface": "Indoor 2nd entrance DoorPoster 5",
+   "baseId": "cmqq3zo42001j57re56tztugh",
+   "change": "kept",
+   "part": null,
+   "width": 7.52,
+   "height": 6.13,
+   "sqm": 46.1,
+   "centre": [
+    19056.38,
+    5475.56,
+    4.907
+   ],
+   "panels": 24
+  },
+  {
+   "surface": "Indoor 2nd entrance wall Poster 8",
+   "baseId": "cmqq3zo8q001k57reeb12p4bg",
+   "change": "kept",
+   "part": null,
+   "width": 8.15,
+   "height": 4,
+   "sqm": 32.6,
+   "centre": [
+    19060.068,
+    5467.869,
+    8.379
+   ],
+   "panels": 1
+  },
+  {
+   "surface": "Indoor Wall Glass Poster 1",
+   "baseId": "cmqq3zodv001l57rew4p4qnkx",
+   "change": "kept",
+   "part": null,
+   "width": 8.15,
+   "height": 6.28,
+   "sqm": 51.18,
+   "centre": [
+    19060.586,
+    5513.191,
+    4.954
+   ],
+   "panels": 1
+  },
+  {
+   "surface": "Indoor VIP Pillar Poster.015",
+   "baseId": "cmqq3zoio001m57re6ftgq7ja",
+   "change": "kept",
+   "part": null,
+   "width": 6.2,
+   "height": 3,
+   "sqm": 18.6,
+   "centre": [
+    19065.225,
+    5502.238,
+    3.313
+   ],
+   "panels": 4
+  },
+  {
+   "surface": "Indoor Vip Glass Poster 1",
+   "baseId": "cmqq3zoob001n57rena9s0cg2",
+   "change": "kept",
+   "part": null,
+   "width": 18.58,
+   "height": 7.24,
+   "sqm": 134.52,
+   "centre": [
+    19066.134,
+    5475.868,
+    5.434
+   ],
+   "panels": 3
+  },
+  {
+   "surface": "Indoor VIP Pillar Poster.014",
+   "baseId": "cmqqhcr5o001lmnre8otb8gjm",
+   "change": "kept",
+   "part": null,
+   "width": 4.9,
+   "height": 3,
+   "sqm": 14.7,
+   "centre": [
+    19068.336,
+    5494.901,
+    3.313
+   ],
+   "panels": 4
+  },
+  {
+   "surface": "Indoor VIP Pillar Poster.003",
+   "baseId": "cmqqhcrah001mmnrecybbmp78",
+   "change": "kept",
+   "part": null,
+   "width": 4.9,
+   "height": 3,
+   "sqm": 14.7,
+   "centre": [
+    19071.865,
+    5487.168,
+    3.313
+   ],
+   "panels": 4
+  },
+  {
+   "surface": "Indoor VIP Pillar Poster.010",
+   "baseId": "cmqqhcrep001nmnre63mq119o",
+   "change": "kept",
+   "part": null,
+   "width": 4.9,
+   "height": 3,
+   "sqm": 14.7,
+   "centre": [
+    19076.197,
+    5498.477,
+    3.313
+   ],
+   "panels": 4
+  },
+  {
+   "surface": "Indoor VIP Pillar Poster.009",
+   "baseId": "cmqqhcriy001omnrexwka5vzr",
+   "change": "kept",
+   "part": null,
+   "width": 4.9,
+   "height": 3,
+   "sqm": 14.7,
+   "centre": [
+    19079.881,
+    5490.399,
+    3.313
+   ],
+   "panels": 4
+  },
+  {
+   "surface": "Indoor VIP Pillar Poster.002",
+   "baseId": "cmqqhcrn8001pmnre6j3mb6zo",
+   "change": "kept",
+   "part": null,
+   "width": 4.9,
+   "height": 3,
+   "sqm": 14.7,
+   "centre": [
+    19082.99,
+    5483.575,
+    3.313
+   ],
+   "panels": 4
+  },
+  {
+   "surface": "Indoor VIP Pillar Poster.004",
+   "baseId": "cmqqhcrrh001qmnre8bzuv84o",
+   "change": "kept",
+   "part": null,
+   "width": 4.9,
+   "height": 3,
+   "sqm": 14.7,
+   "centre": [
+    19086.766,
+    5475.292,
+    3.313
+   ],
+   "panels": 4
+  },
+  {
+   "surface": "Indoor VIP Pillar Poster.017",
+   "baseId": "cmqqhcrvq001rmnre2j6vrhl6",
+   "change": "kept",
+   "part": null,
+   "width": 4.9,
+   "height": 3,
+   "sqm": 14.7,
+   "centre": [
+    19088.408,
+    5504.043,
+    3.313
+   ],
+   "panels": 4
+  },
+  {
+   "surface": "Outdoor_right_VIP_Poster",
+   "baseId": "cmqq3zoxv001o57reqdd02m4l",
+   "change": "kept",
+   "part": null,
+   "width": 11.01,
+   "height": 4.28,
+   "sqm": 47.12,
+   "centre": [
+    19090.262,
+    5455.789,
+    8.311
+   ],
+   "panels": 16
+  },
+  {
+   "surface": "Indoor VIP Pillar Poster.005",
+   "baseId": "cmqqhcs62001smnreiamszc2g",
+   "change": "kept",
+   "part": null,
+   "width": 4.9,
+   "height": 3,
+   "sqm": 14.7,
+   "centre": [
+    19090.617,
+    5466.845,
+    3.313
+   ],
+   "panels": 4
+  },
+  {
+   "surface": "Indoor VIP Pillar Poster.016",
+   "baseId": "cmqqhcsaa001tmnrevvg2zast",
+   "change": "kept",
+   "part": null,
+   "width": 4.9,
+   "height": 3,
+   "sqm": 14.7,
+   "centre": [
+    19092.092,
+    5495.967,
+    3.313
+   ],
+   "panels": 4
+  },
+  {
+   "surface": "Indoor 2nd floor vip enterance Right side poster 1",
+   "baseId": "cmqq3zp3g001p57regz8qy7x4",
+   "change": "kept",
+   "part": null,
+   "width": 28.24,
+   "height": 0.94,
+   "sqm": 26.55,
+   "centre": [
+    19093.23,
+    5522.028,
+    9.985
+   ],
+   "panels": 2
+  },
+  {
+   "surface": "Indoor VIP Pillar Poster.007",
+   "baseId": "cmqqhcsis001umnreju88xkuf",
+   "change": "kept",
+   "part": null,
+   "width": 4.9,
+   "height": 3,
+   "sqm": 14.7,
+   "centre": [
+    19095.201,
+    5489.141,
+    3.313
+   ],
+   "panels": 4
+  },
+  {
+   "surface": "Indoor VIP Pillar Poster.008",
+   "baseId": "cmqqhcsmz001vmnrew8q7olne",
+   "change": "kept",
+   "part": null,
+   "width": 4.9,
+   "height": 3,
+   "sqm": 14.7,
+   "centre": [
+    19098.978,
+    5480.858,
+    3.313
+   ],
+   "panels": 4
+  },
+  {
+   "surface": "Indoor VIP Pillar Poster.011",
+   "baseId": "cmqqhcsr8001wmnre0a647v1j",
+   "change": "kept",
+   "part": null,
+   "width": 4.9,
+   "height": 3,
+   "sqm": 14.7,
+   "centre": [
+    19099.31,
+    5508.992,
+    3.313
+   ],
+   "panels": 4
+  },
+  {
+   "surface": "Indoor VIP Pillar Poster.006",
+   "baseId": "cmqqhcsvh001xmnrexkcyq4hp",
+   "change": "kept",
+   "part": null,
+   "width": 4.9,
+   "height": 3,
+   "sqm": 14.7,
+   "centre": [
+    19102.828,
+    5472.41,
+    3.313
+   ],
+   "panels": 4
+  },
+  {
+   "surface": "Indoor VIP Pillar Poster.012",
+   "baseId": "cmqqhcszt001ymnre091vqx96",
+   "change": "kept",
+   "part": null,
+   "width": 4.9,
+   "height": 3,
+   "sqm": 14.7,
+   "centre": [
+    19103.037,
+    5500.935,
+    3.313
+   ],
+   "panels": 4
+  },
+  {
+   "surface": "Indoor VIP Pillar Poster.013",
+   "baseId": "cmqqhct43001zmnrew259yyk9",
+   "change": "kept",
+   "part": null,
+   "width": 4.9,
+   "height": 3,
+   "sqm": 14.7,
+   "centre": [
+    19106.121,
+    5494.119,
+    3.313
+   ],
+   "panels": 4
+  },
+  {
+   "surface": "Indoor 2nd Floor Vip enterance wall Poster",
+   "baseId": "cmqq3zp86001q57reygt0af7k",
+   "change": "kept",
+   "part": null,
+   "width": 17.4,
+   "height": 2.54,
+   "sqm": 44.2,
+   "centre": [
+    19103.484,
+    5493.026,
+    13.727
+   ],
+   "panels": 1
+  },
+  {
+   "surface": "Indoor VIP Pillar Poster 1",
+   "baseId": "cmqqhctcm0020mnre7hszgzda",
+   "change": "kept",
+   "part": null,
+   "width": 4.9,
+   "height": 3,
+   "sqm": 14.7,
+   "centre": [
+    19109.897,
+    5485.834,
+    3.313
+   ],
+   "panels": 4
+  },
+  {
+   "surface": "Indoor VIP Pillar Poster.001",
+   "baseId": "cmqqhctgx0021mnre3a0ine63",
+   "change": "kept",
+   "part": null,
+   "width": 4.9,
+   "height": 3,
+   "sqm": 14.7,
+   "centre": [
+    19113.748,
+    5477.387,
+    3.313
+   ],
+   "panels": 4
+  },
+  {
+   "surface": "Outdoor_Right Side entrance poster 3",
+   "baseId": "cmqq3zpfk001r57reg6sk9wez",
+   "change": "kept",
+   "part": null,
+   "width": 19,
+   "height": 5.09,
+   "sqm": 96.71,
+   "centre": [
+    19125.177,
+    5501.358,
+    4.378
+   ],
+   "panels": 5
+  },
+  {
+   "surface": "H2-NEW-01",
+   "baseId": null,
+   "change": "new",
+   "part": null,
+   "width": 6.5,
+   "height": 4.5,
+   "sqm": 29.25,
+   "centre": [
+    18971.038,
+    5431.67,
+    3
+   ],
+   "digital": false,
+   "panels": 1
+  },
+  {
+   "surface": "H2-NEW-02",
+   "baseId": null,
+   "change": "new",
+   "part": null,
+   "width": 13.5,
+   "height": 4.5,
+   "sqm": 60.75,
+   "centre": [
+    18983.428,
+    5427.484,
+    3.1
+   ],
+   "digital": true,
+   "panels": 1
+  },
+  {
+   "surface": "H2-NEW-03",
+   "baseId": null,
+   "change": "new",
+   "part": null,
+   "width": 6.5,
+   "height": 4.5,
+   "sqm": 29.25,
+   "centre": [
+    18994.27,
+    5423.022,
+    2.969
+   ],
+   "digital": false,
+   "panels": 1
+  },
+  {
+   "surface": "H2-NEW-04",
+   "baseId": null,
+   "change": "new",
+   "part": null,
+   "width": 5.54,
+   "height": 12,
+   "sqm": 66.48,
+   "centre": [
+    19035.127,
+    5426.194,
+    7.408
+   ],
+   "digital": false,
+   "panels": 3
+  },
+  {
+   "surface": "H2-NEW-05",
+   "baseId": null,
+   "change": "new",
+   "part": null,
+   "width": 5.59,
+   "height": 12,
+   "sqm": 67.08,
+   "centre": [
+    19055.795,
+    5419.333,
+    7.426
+   ],
+   "digital": false,
+   "panels": 3
+  },
+  {
+   "surface": "H2-NEW-06",
+   "baseId": null,
+   "change": "new",
+   "part": null,
+   "width": 23.06,
+   "height": 8.52,
+   "sqm": 196.47,
+   "centre": [
+    19050.087,
+    5437.017,
+    12.589
+   ],
+   "digital": false,
+   "panels": 1
+  },
+  {
+   "surface": "H2-NEW-07",
+   "baseId": null,
+   "change": "new",
+   "part": null,
+   "width": 5.59,
+   "height": 12,
+   "sqm": 67.08,
+   "centre": [
+    19083.576,
+    5410.605,
+    6.464
+   ],
+   "digital": false,
+   "panels": 3
+  },
+  {
+   "surface": "H2-NEW-08",
+   "baseId": null,
+   "change": "new",
+   "part": null,
+   "width": 5.29,
+   "height": 2.41,
+   "sqm": 12.75,
+   "centre": [
+    19044.525,
+    5454.589,
+    10.974
+   ],
+   "digital": true,
+   "panels": 2
+  },
+  {
+   "surface": "H2-NEW-09",
+   "baseId": null,
+   "change": "new",
+   "part": null,
+   "width": 5.54,
+   "height": 12,
+   "sqm": 66.48,
+   "centre": [
+    19062.678,
+    5438.752,
+    7.408
+   ],
+   "digital": false,
+   "panels": 3
+  },
+  {
+   "surface": "H2-NEW-10",
+   "baseId": null,
+   "change": "new",
+   "part": null,
+   "width": 5.29,
+   "height": 2.41,
+   "sqm": 12.75,
+   "centre": [
+    19025.706,
+    5483.935,
+    10.974
+   ],
+   "digital": true,
+   "panels": 2
+  },
+  {
+   "surface": "H2-NEW-11",
+   "baseId": null,
+   "change": "new",
+   "part": null,
+   "width": 36.25,
+   "height": 6.2,
+   "sqm": 224.75,
+   "centre": [
+    19014.939,
+    5497.439,
+    8.313
+   ],
+   "digital": true,
+   "panels": 2
+  },
+  {
+   "surface": "H2-NEW-12",
+   "baseId": null,
+   "change": "new",
+   "part": null,
+   "width": 12,
+   "height": 5,
+   "sqm": 60,
+   "centre": [
+    19077.372,
+    5449.395,
+    10.639
+   ],
+   "digital": true,
+   "panels": 1
+  },
+  {
+   "surface": "H2-NEW-13",
+   "baseId": null,
+   "change": "new",
+   "part": null,
+   "width": 5.55,
+   "height": 12,
+   "sqm": 66.6,
+   "centre": [
+    19096.385,
+    5437.529,
+    7.426
+   ],
+   "digital": false,
+   "panels": 3
+  },
+  {
+   "surface": "H2-NEW-14",
+   "baseId": null,
+   "change": "new",
+   "part": null,
+   "width": 5.47,
+   "height": 12,
+   "sqm": 65.64,
+   "centre": [
+    19085.241,
+    5449.501,
+    7.408
+   ],
+   "digital": false,
+   "panels": 3
+  },
+  {
+   "surface": "H2-NEW-15",
+   "baseId": null,
+   "change": "new",
+   "part": null,
+   "width": 2.88,
+   "height": 1.88,
+   "sqm": 5.41,
+   "centre": [
+    19012.376,
+    5528.699,
+    2.751
+   ],
+   "digital": false,
+   "panels": 3
+  },
+  {
+   "surface": "H2-NEW-16",
+   "baseId": null,
+   "change": "new",
+   "part": null,
+   "width": 4.3,
+   "height": 1.17,
+   "sqm": 5.03,
+   "centre": [
+    19073.67,
+    5481.958,
+    6.428
+   ],
+   "digital": false,
+   "panels": 1
+  },
+  {
+   "surface": "H2-NEW-17",
+   "baseId": null,
+   "change": "new",
+   "part": null,
+   "width": 4.88,
+   "height": 1.17,
+   "sqm": 5.71,
+   "centre": [
+    19068.98,
+    5492.246,
+    6.428
+   ],
+   "digital": false,
+   "panels": 1
+  },
+  {
+   "surface": "H2-NEW-18",
+   "baseId": null,
+   "change": "new",
+   "part": null,
+   "width": 5.47,
+   "height": 12,
+   "sqm": 65.64,
+   "centre": [
+    19103.952,
+    5458.03,
+    7.408
+   ],
+   "digital": false,
+   "panels": 3
+  },
+  {
+   "surface": "H2-NEW-19",
+   "baseId": null,
+   "change": "new",
+   "part": null,
+   "width": 12,
+   "height": 2.95,
+   "sqm": 35.4,
+   "centre": [
+    19082.052,
+    5483.02,
+    13.343
+   ],
+   "digital": false,
+   "panels": 1
+  },
+  {
+   "surface": "H2-NEW-20",
+   "baseId": null,
+   "change": "new",
+   "part": null,
+   "width": 63.28,
+   "height": 0.94,
+   "sqm": 59.48,
+   "centre": [
+    19078.255,
+    5563.807,
+    9.985
+   ],
+   "digital": false,
+   "panels": 1
+  },
+  {
+   "surface": "H2-NEW-21",
+   "baseId": null,
+   "change": "new",
+   "part": null,
+   "width": 5.17,
+   "height": 2.42,
+   "sqm": 12.51,
+   "centre": [
+    18877.467,
+    5791.035,
+    10.872
+   ],
+   "digital": true,
+   "panels": 2
+  },
+  {
+   "surface": "H2-NEW-22",
+   "baseId": null,
+   "change": "new",
+   "part": null,
+   "width": 12.67,
+   "height": 2.44,
+   "sqm": 30.91,
+   "centre": [
+    18857.308,
+    5820.682,
+    8.235
+   ],
+   "digital": false,
+   "panels": 1
+  },
+  {
+   "surface": "H2-NEW-23",
+   "baseId": null,
+   "change": "new",
+   "part": null,
+   "width": 61.72,
+   "height": 0.94,
+   "sqm": 58.02,
+   "centre": [
+    19040.842,
+    5645.887,
+    9.985
+   ],
+   "digital": false,
+   "panels": 1
+  },
+  {
+   "surface": "H2-NEW-24",
+   "baseId": null,
+   "change": "new",
+   "part": null,
+   "width": 5.5,
+   "height": 3.5,
+   "sqm": 19.25,
+   "centre": [
+    18968.842,
+    5746.356,
+    3.563
+   ],
+   "digital": false,
+   "panels": 1
+  },
+  {
+   "surface": "H2-NEW-25",
+   "baseId": null,
+   "change": "new",
+   "part": null,
+   "width": 70.22,
+   "height": 3.44,
+   "sqm": 241.56,
+   "centre": [
+    18993.182,
+    5725.375,
+    8.735
+   ],
+   "digital": false,
+   "panels": 4
+  },
+  {
+   "surface": "H2-NEW-26",
+   "baseId": null,
+   "change": "new",
+   "part": null,
+   "width": 19.92,
+   "height": 3.09,
+   "sqm": 61.55,
+   "centre": [
+    18979.044,
+    5747.691,
+    12.908
+   ],
+   "digital": false,
+   "panels": 1
+  }
+ ],
+ "dropped": [
+  {
+   "id": "cmqqguoyi0001jorewj1pkpl9",
+   "name": "Left Wing Screen 01",
+   "surfaces": [
+    "Indoor left wing screen 4",
+    "Indoor left wing screen 3"
+   ]
+  },
+  {
+   "id": "cmqq3zgta000157re7jwsfbms",
+   "name": "Center Pillar Poster 01",
+   "surfaces": [
+    "Indoor Center Pillar Poster .003"
+   ]
+  },
+  {
+   "id": "cmqq3zgxj000257redrjg5xdb",
+   "name": "Center Pillar Poster 02",
+   "surfaces": [
+    "Indoor Center Pillar Poster .002"
+   ]
+  },
+  {
+   "id": "cmqr1vvv00000p0repl82a1yc",
+   "name": "Center Wall Interior Poster 01",
+   "surfaces": [
+    "Indoor center wall interior poster"
+   ]
+  },
+  {
+   "id": "cmqq3zh68000457reo2yyscg4",
+   "name": "Center Pillar Poster 03",
+   "surfaces": [
+    "Indoor Center Pillar Poster .001"
+   ]
+  },
+  {
+   "id": "cmqr1vw3q0001p0re3r4b25jr",
+   "name": "Center Pillar Poster 04",
+   "surfaces": [
+    "Indoor Center Pillar Poster"
+   ]
+  },
+  {
+   "id": "cmqq3zhet000657refx0em8y9",
+   "name": "Center Wall Interior Poster 02",
+   "surfaces": [
+    "Indoor center wall interior poster 2"
+   ]
+  },
+  {
+   "id": "cmqq3zhss000957reh7qyjtv8",
+   "name": "Center Pillar Poster 05",
+   "surfaces": [
+    "Indoor Center Pillar Poster .004"
+   ]
+  },
+  {
+   "id": "cmqq3zl3m000x57reu4f927xd",
+   "name": "2nd Entrance Glass Poster 05",
+   "surfaces": [
+    "Indoor 2nd entrance Glass Poster 5"
+   ]
+  }
+ ],
+ "excludedPanels": 0,
+ "unsoldPanels": 1,
+ "rejectedBlobs": [],
+ "hideOld": [
+  "Indoor left wing screen 4",
+  "Indoor left wing screen 3",
+  "Indoor Center Pillar Poster .003",
+  "Indoor Center Pillar Poster .002",
+  "Indoor center wall interior poster",
+  "Indoor Center Pillar Poster .001",
+  "Indoor Center Pillar Poster",
+  "Indoor center wall interior poster 2",
+  "Indoor Center Pillar Poster .004",
+  "outdoor_left_Side_Poster_2nd entry",
+  "Indoor Small enterance left side Poster 4",
+  "Indoor 2nd entrance Glass Poster 2",
+  "Indoor 2nd entrance Glass Poster 3",
+  "Indoor 2nd entrance Glass Poster 4",
+  "Indoor 2nd entrance Glass Poster 5"
+ ]
+}
