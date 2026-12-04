@@ -2,31 +2,85 @@
 
 import Link from "next/link";
 import { useCallback, useEffect, useState } from "react";
-import { formatPrice } from "@/lib/config";
-import type { AdSpot, AdType, Booking, BookingStatus } from "@/lib/types";
 
-const STATUS_STYLES: Record<BookingStatus, string> = {
-  pending: "bg-amber-400/15 text-amber-200",
-  approved: "bg-emerald-400/15 text-emerald-200",
-  rejected: "bg-rose-400/15 text-rose-200",
+/**
+ * Admin overview (first version of the dashboard, phase 9 adds bookings / spots / companies /
+ * analytics pages). Reads the admin API; the session and the email-code step are checked by
+ * the server for every request.
+ */
+
+interface Overview {
+  totalSpots: number;
+  booked: number;
+  available: number;
+  reserved: number;
+  unavailable: number;
+  bookingPercentage: number;
+  totalRevenue: number;
+  remainingPotentialRevenue: number;
+  pendingRequests: number;
+}
+interface HallRow {
+  hallId: string;
+  name: string;
+  total: number;
+  booked: number;
+  reserved: number;
+  available: number;
+  bookingPercentage: number;
+  revenue: number;
+  potential: number;
+}
+interface BookingRow {
+  id: string;
+  bookingReference: string;
+  status: "PENDING" | "CONFIRMED" | "CANCELLED" | "REJECTED";
+  bookingDate: string;
+  price: number;
+  company: { companyName: string };
+  spot: { name: string; hallName: string };
+}
+
+const sar = (n: number) => `${n.toLocaleString("en-US", { maximumFractionDigits: 2 })} SAR`;
+
+const STATUS_STYLES: Record<BookingRow["status"], string> = {
+  PENDING: "bg-amber-400/15 text-amber-200",
+  CONFIRMED: "bg-emerald-400/15 text-emerald-200",
+  CANCELLED: "bg-white/10 text-white/60",
+  REJECTED: "bg-rose-400/15 text-rose-200",
 };
 
+async function get<T>(url: string): Promise<T> {
+  const res = await fetch(url, { cache: "no-store" });
+  if (res.status === 401 || res.status === 403) {
+    window.location.assign("/login?next=/admin");
+    throw new Error("Please sign in again.");
+  }
+  const json = (await res.json()) as { data?: T; error?: { message: string } };
+  if (!res.ok || json.data === undefined) throw new Error(json.error?.message ?? "Could not load the dashboard.");
+  return json.data;
+}
+
 export function AdminDashboard() {
-  const [adTypes, setAdTypes] = useState<AdType[]>([]);
-  const [spots, setSpots] = useState<AdSpot[]>([]);
-  const [bookings, setBookings] = useState<Booking[]>([]);
-  const [prices, setPrices] = useState<Record<string, string>>({});
-  const [saved, setSaved] = useState<string | null>(null);
+  const [overview, setOverview] = useState<Overview | null>(null);
+  const [halls, setHalls] = useState<HallRow[]>([]);
+  const [bookings, setBookings] = useState<BookingRow[]>([]);
+  const [error, setError] = useState<string | null>(null);
 
   const load = useCallback(async () => {
-    const [venue, list] = await Promise.all([
-      fetch("/api/spots", { cache: "no-store" }).then((r) => r.json() as Promise<{ adTypes: AdType[]; spots: AdSpot[] }>),
-      fetch("/api/bookings", { cache: "no-store" }).then((r) => r.json() as Promise<{ bookings: Booking[] }>),
-    ]);
-    setAdTypes(venue.adTypes);
-    setSpots(venue.spots);
-    setBookings(list.bookings);
-    setPrices(Object.fromEntries(venue.adTypes.map((t) => [t.id, String(t.pricePerDay)])));
+    try {
+      const [o, h, b] = await Promise.all([
+        get<Overview>("/api/dashboard/overview"),
+        get<HallRow[]>("/api/dashboard/hall-statistics"),
+        get<BookingRow[]>("/api/dashboard/recent-bookings?limit=10"),
+      ]);
+      setOverview(o);
+      setHalls(h);
+      setBookings(b);
+      setError(null);
+    } catch (err) {
+      setError(err instanceof Error ? err.message : String(err));
+    }
   }, []);
 
   useEffect(() => {
@@ -34,151 +88,126 @@ export function AdminDashboard() {
     void load();
   }, [load]);
 
-  async function savePrice(id: string) {
-    const res = await fetch(`/api/ad-types/${id}`, {
-      method: "PATCH",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ pricePerDay: Number(prices[id]) }),
-    });
-    if (res.ok) {
-      setSaved(id);
-      setTimeout(() => setSaved(null), 1500);
-      void load();
-    }
+  async function logout() {
+    await fetch("/api/auth/logout", { method: "POST" });
+    window.location.assign("/login");
   }
 
-  async function setStatus(id: string, status: BookingStatus) {
-    await fetch(`/api/bookings/${id}`, {
-      method: "PATCH",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ status }),
-    });
-    void load();
-  }
-
-  const revenue = bookings.filter((b) => b.status === "approved").reduce((sum, b) => sum + b.total, 0);
+  const kpis: [string, string][] = overview
+    ? [
+        ["Total spots", String(overview.totalSpots)],
+        ["Booked", String(overview.booked)],
+        ["Reserved", String(overview.reserved)],
+        ["Available", String(overview.available)],
+        ["Booked %", `${overview.bookingPercentage}%`],
+        ["Revenue", sar(overview.totalRevenue)],
+        ["Potential revenue", sar(overview.remainingPotentialRevenue)],
+        ["Pending requests", String(overview.pendingRequests)],
+      ]
+    : [];
 
   return (
     <div className="min-h-screen bg-[#05060a] px-4 py-8 text-white md:px-10">
-      <div className="mx-auto max-w-6xl">
-        <div className="flex flex-wrap items-center justify-between gap-3">
-          <div>
-            <p className="text-xs font-semibold uppercase tracking-[0.3em] text-white/40">Sela · Admin</p>
-            <h1 className="mt-1 text-2xl font-semibold">Ad spaces & bookings</h1>
-          </div>
-          <Link href="/" className="rounded-xl border border-white/10 px-4 py-2 text-sm text-white/70 hover:bg-white/5 hover:text-white">
-            ← Back to venue
+      <header className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-3">
+        <div>
+          <p className="text-xs font-semibold uppercase tracking-[0.2em] text-sky-300">Sela admin</p>
+          <h1 className="text-2xl font-semibold">Overview</h1>
+        </div>
+        <div className="flex gap-2">
+          <Link href="/" className="rounded-lg border border-white/15 px-3 py-2 text-sm hover:bg-white/5">
+            Back to venue
           </Link>
+          <button onClick={() => void load()} className="rounded-lg border border-white/15 px-3 py-2 text-sm hover:bg-white/5">
+            Refresh
+          </button>
+          <button onClick={() => void logout()} className="rounded-lg bg-white/10 px-3 py-2 text-sm hover:bg-white/15">
+            Log out
+          </button>
         </div>
+      </header>
 
-        <p className="mt-4 rounded-xl border border-amber-400/20 bg-amber-400/10 px-4 py-2.5 text-sm text-amber-100/80">
-          Draft: this page has no login yet. Add authentication before putting the site online.
-        </p>
+      <main className="mx-auto mt-8 max-w-6xl space-y-8">
+        {error && <p className="rounded-lg bg-rose-500/10 px-4 py-3 text-sm text-rose-200" role="alert">{error}</p>}
+        {!overview && !error && <p className="text-sm text-white/60">Loading…</p>}
 
-        <div className="mt-6 grid gap-3 sm:grid-cols-3">
-          <Stat label="Ad spaces" value={`${spots.filter((s) => s.status === "available").length} / ${spots.length} available`} />
-          <Stat label="Pending requests" value={String(bookings.filter((b) => b.status === "pending").length)} />
-          <Stat label="Approved revenue" value={formatPrice(revenue)} />
-        </div>
-
-        <section className="mt-8">
-          <h2 className="mb-3 text-sm font-semibold uppercase tracking-widest text-white/50">Prices per day</h2>
-          <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-            {adTypes.map((type) => (
-              <div key={type.id} className="rounded-xl border border-white/10 bg-white/[0.03] p-4">
-                <p className="flex items-center gap-2 font-medium">
-                  <span className="h-2.5 w-2.5 rounded-full" style={{ background: type.color }} />
-                  {type.name}
-                </p>
-                <div className="mt-3 flex gap-2">
-                  <input
-                    type="number"
-                    min={0}
-                    value={prices[type.id] ?? ""}
-                    onChange={(e) => setPrices((p) => ({ ...p, [type.id]: e.target.value }))}
-                    className="input"
-                  />
-                  <button
-                    onClick={() => savePrice(type.id)}
-                    className="rounded-lg bg-white px-3 text-sm font-semibold text-black hover:bg-white/90"
-                  >
-                    {saved === type.id ? "Saved" : "Save"}
-                  </button>
-                </div>
+        {overview && (
+          <section className="grid grid-cols-2 gap-3 md:grid-cols-4">
+            {kpis.map(([label, value]) => (
+              <div key={label} className="rounded-xl border border-white/10 bg-white/[0.03] p-4">
+                <p className="text-xs text-white/60">{label}</p>
+                <p className="mt-1 text-xl font-semibold tabular-nums">{value}</p>
               </div>
             ))}
-          </div>
-        </section>
+          </section>
+        )}
 
-        <section className="mt-8">
-          <h2 className="mb-3 text-sm font-semibold uppercase tracking-widest text-white/50">Booking requests</h2>
-          <div className="overflow-x-auto rounded-xl border border-white/10">
-            <table className="w-full min-w-[760px] text-left text-sm">
-              <thead className="bg-white/5 text-xs uppercase tracking-wider text-white/45">
-                <tr>
-                  <th className="px-4 py-3">Request</th>
-                  <th className="px-4 py-3">Spot</th>
-                  <th className="px-4 py-3">Client</th>
-                  <th className="px-4 py-3">Dates</th>
-                  <th className="px-4 py-3">Total</th>
-                  <th className="px-4 py-3">Status</th>
-                  <th className="px-4 py-3" />
-                </tr>
-              </thead>
-              <tbody className="divide-y divide-white/5">
-                {bookings.length === 0 && (
+        {halls.length > 0 && (
+          <section>
+            <h2 className="mb-3 text-lg font-semibold">Halls</h2>
+            <div className="overflow-x-auto rounded-xl border border-white/10">
+              <table className="w-full text-left text-sm">
+                <thead className="bg-white/5 text-white/60">
                   <tr>
-                    <td colSpan={7} className="px-4 py-8 text-center text-white/40">
-                      No booking requests yet.
-                    </td>
+                    {["Hall", "Spots", "Booked", "Reserved", "Available", "Booked %", "Revenue", "Potential"].map((h) => (
+                      <th key={h} className="px-4 py-2.5 font-medium">{h}</th>
+                    ))}
                   </tr>
-                )}
-                {bookings.map((b) => (
-                  <tr key={b.id}>
-                    <td className="px-4 py-3 font-mono text-xs text-white/60">{b.id}</td>
-                    <td className="px-4 py-3">{spots.find((s) => s.id === b.spotId)?.label ?? b.spotId}</td>
-                    <td className="px-4 py-3">
-                      <p>{b.name}</p>
-                      <p className="text-xs text-white/45">
-                        {[b.company, b.email, b.phone].filter(Boolean).join(" · ")}
-                      </p>
-                    </td>
-                    <td className="px-4 py-3 text-white/70">
-                      {b.startDate} → {b.endDate}
-                      <span className="block text-xs text-white/40">{b.days} days</span>
-                    </td>
-                    <td className="px-4 py-3 font-medium">{formatPrice(b.total)}</td>
-                    <td className="px-4 py-3">
-                      <span className={`rounded-full px-2.5 py-1 text-xs capitalize ${STATUS_STYLES[b.status]}`}>{b.status}</span>
-                    </td>
-                    <td className="px-4 py-3 text-right">
-                      {b.status === "pending" && (
-                        <div className="flex justify-end gap-2">
-                          <button onClick={() => setStatus(b.id, "approved")} className="rounded-lg bg-emerald-400/20 px-3 py-1.5 text-xs text-emerald-100 hover:bg-emerald-400/30">
-                            Approve
-                          </button>
-                          <button onClick={() => setStatus(b.id, "rejected")} className="rounded-lg bg-rose-400/15 px-3 py-1.5 text-xs text-rose-100 hover:bg-rose-400/25">
-                            Reject
-                          </button>
-                        </div>
-                      )}
-                    </td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
-        </section>
-      </div>
-    </div>
-  );
-}
+                </thead>
+                <tbody className="tabular-nums">
+                  {halls.map((h) => (
+                    <tr key={h.hallId} className="border-t border-white/10">
+                      <td className="px-4 py-2.5 font-medium">{h.name}</td>
+                      <td className="px-4 py-2.5">{h.total}</td>
+                      <td className="px-4 py-2.5">{h.booked}</td>
+                      <td className="px-4 py-2.5">{h.reserved}</td>
+                      <td className="px-4 py-2.5">{h.available}</td>
+                      <td className="px-4 py-2.5">{h.bookingPercentage}%</td>
+                      <td className="px-4 py-2.5">{sar(h.revenue)}</td>
+                      <td className="px-4 py-2.5">{sar(h.potential)}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </section>
+        )}
 
-function Stat({ label, value }: { label: string; value: string }) {
-  return (
-    <div className="rounded-xl border border-white/10 bg-white/[0.03] p-4">
-      <p className="text-xs text-white/45">{label}</p>
-      <p className="mt-1 text-xl font-semibold">{value}</p>
+        {overview && (
+          <section>
+            <h2 className="mb-3 text-lg font-semibold">Recent bookings</h2>
+            {bookings.length === 0 ? (
+              <p className="rounded-xl border border-white/10 px-4 py-6 text-sm text-white/60">No bookings yet.</p>
+            ) : (
+              <div className="overflow-x-auto rounded-xl border border-white/10">
+                <table className="w-full text-left text-sm">
+                  <thead className="bg-white/5 text-white/60">
+                    <tr>
+                      {["Reference", "Company", "Spot", "Hall", "Price", "Status", "Date"].map((h) => (
+                        <th key={h} className="px-4 py-2.5 font-medium">{h}</th>
+                      ))}
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {bookings.map((b) => (
+                      <tr key={b.id} className="border-t border-white/10">
+                        <td className="px-4 py-2.5 font-mono text-xs">{b.bookingReference}</td>
+                        <td className="px-4 py-2.5">{b.company.companyName}</td>
+                        <td className="px-4 py-2.5">{b.spot.name}</td>
+                        <td className="px-4 py-2.5">{b.spot.hallName}</td>
+                        <td className="px-4 py-2.5 tabular-nums">{sar(b.price)}</td>
+                        <td className="px-4 py-2.5">
+                          <span className={`rounded-full px-2 py-0.5 text-xs ${STATUS_STYLES[b.status]}`}>{b.status}</span>
+                        </td>
+                        <td className="px-4 py-2.5 text-white/60">{new Date(b.bookingDate).toLocaleDateString()}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            )}
+          </section>
+        )}
+      </main>
     </div>
   );
 }
