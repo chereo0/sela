@@ -18,6 +18,10 @@ export const SPOT_STATES = {
   in_cart: { color: "#34d399", fill: 0.82, edge: 0.8 },
   hovered: { color: "#7c3aed", fill: 0.82, edge: 0.9 },
   active: { color: "#7c3aed", fill: 0.9, edge: 1 },
+  // live booking state (Sela): sold, held by a pending request, taken off sale
+  booked: { color: "#ef4444", fill: 0.45, edge: 0.7 },
+  reserved: { color: "#f59e0b", fill: 0.45, edge: 0.7 },
+  unavailable: { color: "#64748b", fill: 0.5, edge: 0.5 },
 } as const;
 export type SpotState = keyof typeof SPOT_STATES;
 

@@ -9,14 +9,16 @@ import { hallCentre, PORTALS, portalById, yawToward } from "@/lib/connections";
 import { HALL_MAPS, HALLS, onStage, stageFor, VENUE_ID } from "@/lib/halls";
 import type { CameraView, VenueSpot } from "@/lib/venue";
 import { HALL_VIEWS, VENUE_SPOTS } from "@/lib/venue-catalog";
+import { AdminSpotPanel } from "./AdminSpotPanel";
 import { CartDrawer } from "./CartDrawer";
 import { HallMap } from "./HallMap";
 import { NavPad } from "./NavPad";
 import type { Teleport, WalkTarget } from "./Controls";
+import { useLiveSpots } from "./liveSpots";
 import { SpotCard } from "./SpotCard";
 import type { SpotView } from "./spotView";
-import { type CameraMode, VenueScene } from "./VenueScene";
-import { type SurfaceInfo, sanitizeName } from "./VenueModel";
+import { type CameraMode, type SpotLabel, VenueScene } from "./VenueScene";
+import { type SpotScale, type SurfaceInfo, sanitizeName } from "./VenueModel";
 import { type SpotFilters, VenueSidebar } from "./VenueSidebar";
 
 const CART_KEY = "sela-cart";
@@ -67,6 +69,10 @@ export function VenueApp() {
   const [surfaces, setSurfaces] = useState<Map<string, SurfaceInfo>>(new Map());
   const [mapOpen, setMapOpen] = useState(false);
   const { active: loading, progress } = useProgress();
+  // live sizes, prices and booking state from the database (and who is looking: admins can edit)
+  const { spots: live, viewer, reload } = useLiveSpots();
+  const isAdmin = viewer?.role === "ADMIN";
+  const [preview, setPreview] = useState<{ id: string; width: number; height: number } | null>(null);
   // the halls are showing; the rest of the site may still be streaming in
   const [firstView, setFirstView] = useState(false);
 
@@ -78,18 +84,29 @@ export function VenueApp() {
     document.body.style.cursor = hovered ? "pointer" : "";
   }, [hovered]);
 
+  // the 3D catalog with the database's current size, price and availability on top
+  const catalog = useMemo<VenueSpot[]>(
+    () =>
+      VENUE_SPOTS.map((s) => {
+        const l = live.get(s.id);
+        if (!l) return s;
+        return { ...s, width: l.width, height: l.height, sqm: l.area, price: l.price, status: l.status === "AVAILABLE" ? "available" : "booked" };
+      }),
+    [live],
+  );
+
   // spots on this stage, positioned for it
   const stageSpots = useMemo(
     () =>
-      VENUE_SPOTS.filter((s) => !hallId || s.hallId === hallId).map((s) => ({
+      catalog.filter((s) => !hallId || s.hallId === hallId).map((s) => ({
         ...s,
         position: onStage(s.position, stage),
         anchor: s.anchor ? { position: onStage(s.anchor.position, stage), target: onStage(s.anchor.target, stage) } : null,
       })),
-    [hallId, stage],
+    [catalog, hallId, stage],
   );
   // the hall map works in site coordinates (unshifted), like the map models
-  const mapSpots = useMemo(() => VENUE_SPOTS.filter((s) => !hallId || s.hallId === hallId), [hallId]);
+  const mapSpots = useMemo(() => catalog.filter((s) => !hallId || s.hallId === hallId), [catalog, hallId]);
   const mapConfig = useMemo(() => {
     const ids = hallId ? [hallId] : HALLS.map((h) => h.id);
     const maps = ids.map((id) => HALL_MAPS[id]).filter(Boolean);
@@ -124,15 +141,46 @@ export function VenueApp() {
       visible: new Set(listed.map((s) => s.id)),
       filtering,
       inCart,
+      status: new Map(
+        [...live.values()].filter((l) => l.status !== "AVAILABLE").map((l) => [l.spotId, l.status as "RESERVED" | "BOOKED" | "UNAVAILABLE"]),
+      ),
     }),
-    [hovered, selected, focusedId, listed, filtering, inCart],
+    [hovered, selected, focusedId, listed, filtering, inCart, live],
+  );
+
+  // admin-set sizes (and the size being typed in the admin panel) drawn by scaling the real meshes
+  const spotScale = useMemo<SpotScale>(() => {
+    const out: SpotScale = new Map();
+    for (const l of live.values()) if (l.baseWidth > 0 && l.baseHeight > 0) out.set(l.spotId, [l.width / l.baseWidth, l.height / l.baseHeight]);
+    const l = preview && live.get(preview.id);
+    if (preview && l) out.set(preview.id, [preview.width / l.baseWidth, preview.height / l.baseHeight]);
+    return out;
+  }, [live, preview]);
+
+  // the advertiser's name floating over each booked spot
+  const labels = useMemo<SpotLabel[]>(() => {
+    const out: SpotLabel[] = [];
+    for (const l of live.values()) {
+      if (l.status !== "BOOKED") continue;
+      const name = l.companyName ?? (l.booking?.status === "CONFIRMED" ? l.booking.companyName : null);
+      const info = surfaces.get(l.spotId);
+      if (!name || !info) continue;
+      const scaleY = spotScale.get(l.spotId)?.[1] ?? 1;
+      out.push({ id: l.spotId, text: name, position: [info.centre.x, info.centre.y + (info.size * scaleY) / 2 + 0.6, info.centre.z] });
+    }
+    return out;
+  }, [live, surfaces, spotScale]);
+
+  const previewSize = useCallback(
+    (size: { width: number; height: number } | null) => setPreview(size && focusedId ? { id: focusedId, ...size } : null),
+    [focusedId],
   );
 
   const focused = focusedId ? spotById.get(focusedId) ?? null : null;
   const cartSpots = useMemo(() => {
-    const all = new Map(VENUE_SPOTS.map((s) => [s.id, s]));
+    const all = new Map(catalog.map((s) => [s.id, s]));
     return cart.map((id) => all.get(id)).filter((s): s is VenueSpot => Boolean(s));
-  }, [cart]);
+  }, [cart, catalog]);
 
   const fly = (view: SpotView | null) => setFlight((f) => ({ view, id: f.id + 1 }));
 
@@ -267,6 +315,9 @@ export function VenueApp() {
   useEffect(() => {
     if (process.env.NODE_ENV === "production") return;
     (window as unknown as { __selaPortal?: (id: string) => void }).__selaPortal = enterPortal;
+    // and preview a spot at another size, like the admin panel does: __selaResize(id, width, height)
+    (window as unknown as { __selaResize?: (id: string, width: number, height: number) => void }).__selaResize = (id, width, height) =>
+      setPreview({ id, width, height });
   });
 
   const tabs = [{ id: VENUE_ID, name: "All halls" }, ...HALLS.map((h) => ({ id: h.id, name: h.name }))];
@@ -312,10 +363,15 @@ export function VenueApp() {
             <span className="absolute -right-1.5 -top-1.5 grid h-5 min-w-5 place-items-center rounded-full bg-[#fcb331] px-1 text-[10px] font-bold text-black">{cart.length}</span>
           )}
         </button>
-        <Link href="/admin" className="hidden items-center gap-1.5 rounded-xl border border-white/15 px-3 py-2 text-sm font-medium text-white/80 hover:bg-white/10 md:flex">
-          <LayoutDashboard className="h-4 w-4" />
-          Dashboard
-        </Link>
+        {isAdmin && (
+          <Link
+            href="/admin"
+            className="flex items-center gap-1.5 rounded-xl bg-sky-500 px-3 py-2 text-xs font-bold uppercase tracking-wide text-white hover:bg-sky-400"
+          >
+            <LayoutDashboard className="h-4 w-4" />
+            <span className="hidden md:inline">Go to dashboard</span>
+          </Link>
+        )}
       </header>
 
       <div className="relative flex min-h-0 flex-1">
@@ -365,6 +421,8 @@ export function VenueApp() {
             onSpotClick={onSpotClick}
             onWalkTo={(point) => setWalkTarget((t) => ({ point, id: (t?.id ?? 0) + 1 }))}
             onSurfaces={setSurfaces}
+            spotScale={spotScale}
+            labels={labels}
             portals={stage.id === VENUE_ID ? PORTALS : []}
             onPortal={enterPortal}
             teleport={teleport}
@@ -426,13 +484,24 @@ export function VenueApp() {
 
           {focused && (
             <div className="absolute inset-x-3 bottom-3 flex max-h-[70vh] flex-col md:inset-x-auto md:bottom-auto md:right-4 md:top-4 md:max-h-[calc(100%-2rem)] md:w-[360px]">
-              <SpotCard
-                key={focused.id}
-                spot={focused}
-                inCart={inCart.has(focused.id)}
-                onAddToCart={() => addToCart([focused.id])}
-                onClose={() => setFocusedId(null)}
-              />
+              {isAdmin && live.get(focused.id) ? (
+                <AdminSpotPanel
+                  key={focused.id}
+                  spot={focused}
+                  live={live.get(focused.id)!}
+                  onPreview={previewSize}
+                  onSaved={() => void reload()}
+                  onClose={() => setFocusedId(null)}
+                />
+              ) : (
+                <SpotCard
+                  key={focused.id}
+                  spot={focused}
+                  inCart={inCart.has(focused.id)}
+                  onAddToCart={() => addToCart([focused.id])}
+                  onClose={() => setFocusedId(null)}
+                />
+              )}
             </div>
           )}
 

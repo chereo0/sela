@@ -43,7 +43,12 @@ export interface SpotHighlight {
   /** a filter is on: matching spots get Venue Hive's blue "filter match" tint */
   filtering: boolean;
   inCart: Set<string>;
+  /** live booking state of spots that aren't available (from the database) */
+  status?: Map<string, "RESERVED" | "BOOKED" | "UNAVAILABLE">;
 }
+
+/** spot id → [width factor, height factor] against the size built in the model */
+export type SpotScale = Map<string, readonly [number, number]>;
 
 interface VenueModelProps {
   url: string;
@@ -62,6 +67,8 @@ interface VenueModelProps {
   /** the model is loaded, prepared and in the scene */
   onReady?: () => void;
   onSurfaces?: (s: Map<string, SurfaceInfo>) => void;
+  /** admin-set sizes: the spot's real meshes are scaled to them */
+  spotScale?: SpotScale;
 }
 
 const ROOF = /ceiling|roof|^ROOF/i;
@@ -76,6 +83,18 @@ interface Prepared {
   roofTop: number;
   spotMeshes: Map<string, THREE.Mesh[]>;
   overlays: Map<string, AdOverlay[]>;
+  /** resize frames, worked out from the untouched model the first time a spot is resized */
+  bases: Map<string, SpotBasis>;
+  /** spots currently drawn at a size other than the model's */
+  scaled: Map<string, readonly [number, number]>;
+}
+
+interface SpotBasis {
+  /** model space: the point that stays put (face centre, or bottom centre for floor-standing items) */
+  pivot: THREE.Vector3;
+  /** columns: width direction (along the face), height direction, face normal */
+  axes: THREE.Matrix4;
+  parts: { mesh: THREE.Mesh; original: THREE.Matrix4; parentToModel: THREE.Matrix4 }[];
 }
 
 const PLAIN_METAL = /^Metal Plate$/;
@@ -96,7 +115,16 @@ function isRoof(obj: THREE.Object3D): boolean {
 
 function prepare(scene: THREE.Object3D, surfaceToSpot: Map<string, string>, sketchup: boolean, exterior: boolean): Prepared {
   scene.userData.exterior = exterior;
-  const out: Prepared = { meshes: [], colliders: [], roofs: [], roofTop: -Infinity, spotMeshes: new Map(), overlays: new Map() };
+  const out: Prepared = {
+    meshes: [],
+    colliders: [],
+    roofs: [],
+    roofTop: -Infinity,
+    spotMeshes: new Map(),
+    overlays: new Map(),
+    bases: new Map(),
+    scaled: new Map(),
+  };
   scene.updateMatrixWorld(true);
   // snapshot first: dressing a spot adds overlay children that must not be walked again
   const objects: THREE.Object3D[] = [];
@@ -263,17 +291,120 @@ function measureSpots(p: Prepared): Map<string, SurfaceInfo> {
   return out;
 }
 
+/** Model-space frame for resizing a spot: its face's width / height / normal directions and a pivot. */
+function spotBasis(scene: THREE.Object3D, meshes: THREE.Mesh[]): SpotBasis {
+  scene.updateMatrixWorld(true);
+  const toModel = scene.matrixWorld.clone().invert();
+  const box = new THREE.Box3();
+  const normal = new THREE.Vector3();
+  let best = 0;
+  const a = new THREE.Vector3(), b = new THREE.Vector3(), c = new THREE.Vector3();
+  const parts: SpotBasis["parts"] = [];
+  for (const m of meshes) {
+    m.updateMatrix();
+    const meshToModel = toModel.clone().multiply(m.matrixWorld);
+    parts.push({ mesh: m, original: m.matrix.clone(), parentToModel: toModel.clone().multiply(m.parent!.matrixWorld) });
+    if (!m.geometry.boundingBox) m.geometry.computeBoundingBox();
+    box.union(m.geometry.boundingBox!.clone().applyMatrix4(meshToModel));
+    // the face people look at: the logo side if one was fitted, else the largest triangle
+    const ln = m.userData.logoNormal as THREE.Vector3 | undefined;
+    if (ln && best < Infinity) {
+      normal.copy(ln);
+      best = Infinity;
+      continue;
+    }
+    const pos = m.geometry.getAttribute("position");
+    const idx = m.geometry.getIndex();
+    const n = idx ? idx.count : pos.count;
+    for (let i = 0; i < n; i += 3) {
+      a.fromBufferAttribute(pos, idx ? idx.getX(i) : i).applyMatrix4(meshToModel);
+      b.fromBufferAttribute(pos, idx ? idx.getX(i + 1) : i + 1).applyMatrix4(meshToModel);
+      c.fromBufferAttribute(pos, idx ? idx.getX(i + 2) : i + 2).applyMatrix4(meshToModel);
+      const cross = b.clone().sub(a).cross(c.clone().sub(a));
+      if (cross.length() > best) {
+        best = cross.length();
+        normal.copy(cross);
+      }
+    }
+  }
+  normal.normalize();
+  const up = new THREE.Vector3(0, 1, 0);
+  let u: THREE.Vector3, v: THREE.Vector3;
+  if (Math.abs(normal.y) > 0.8) {
+    // lying flat (floor graphic, ceiling banner): width along x, "height" along z
+    u = new THREE.Vector3(1, 0, 0);
+    v = new THREE.Vector3(0, 0, 1);
+  } else {
+    u = up.clone().cross(normal).normalize();
+    v = up;
+  }
+  const n = u.clone().cross(v).normalize();
+  const pivot = box.getCenter(new THREE.Vector3());
+  // standing on the floor (totems, stand fronts): grow upwards instead of sinking into the floor
+  if (Math.abs(normal.y) <= 0.8 && box.min.y < 1) pivot.y = box.min.y;
+  return { pivot, axes: new THREE.Matrix4().makeBasis(u, v, n), parts };
+}
+
+/** Draw each spot at its admin-set size by scaling its real meshes about the spot's pivot. */
+function applySpotScale(p: Prepared, scene: THREE.Object3D, scale: SpotScale | undefined) {
+  const want = new Map<string, readonly [number, number]>();
+  for (const [id, s] of scale ?? []) {
+    if (!p.spotMeshes.has(id)) continue;
+    if (Math.abs(s[0] - 1) > 1e-3 || Math.abs(s[1] - 1) > 1e-3) want.set(id, s);
+  }
+  for (const id of new Set([...p.scaled.keys(), ...want.keys()])) {
+    const next = want.get(id);
+    const prev = p.scaled.get(id);
+    if (next && prev && next[0] === prev[0] && next[1] === prev[1]) continue;
+    let basis = p.bases.get(id);
+    if (!basis) {
+      if (!next) continue;
+      basis = spotBasis(scene, p.spotMeshes.get(id)!); // measured while the meshes are still untouched
+      p.bases.set(id, basis);
+    }
+    // in model space: move pivot to origin, turn the face's axes onto x/y, scale, and back
+    const w = next
+      ? new THREE.Matrix4()
+          .makeTranslation(basis.pivot.x, basis.pivot.y, basis.pivot.z)
+          .multiply(basis.axes)
+          .multiply(new THREE.Matrix4().makeScale(next[0], next[1], 1))
+          .multiply(basis.axes.clone().transpose())
+          .multiply(new THREE.Matrix4().makeTranslation(-basis.pivot.x, -basis.pivot.y, -basis.pivot.z))
+      : null;
+    for (const part of basis.parts) {
+      if (w) {
+        part.mesh.matrixAutoUpdate = false;
+        part.mesh.matrix.copy(part.parentToModel.clone().invert().multiply(w).multiply(part.parentToModel).multiply(part.original));
+      } else {
+        part.mesh.matrix.copy(part.original);
+        part.mesh.matrix.decompose(part.mesh.position, part.mesh.quaternion, part.mesh.scale);
+        part.mesh.matrixAutoUpdate = true;
+      }
+      part.mesh.matrixWorldNeedsUpdate = true;
+    }
+    if (next) p.scaled.set(id, next);
+    else p.scaled.delete(id);
+  }
+}
+
 function applyHighlight(p: Prepared, h: SpotHighlight, pulse: number) {
   for (const [id, overlays] of p.overlays) {
+    const live = h.status?.get(id);
     const state: SpotState = h.selected.has(id)
       ? "active"
       : h.hovered === id
         ? "hovered"
         : h.inCart.has(id)
           ? "in_cart"
-          : h.filtering && h.visible.has(id)
-            ? "filter_match"
-            : "neutral";
+          : live === "BOOKED"
+            ? "booked"
+            : live === "RESERVED"
+              ? "reserved"
+              : live === "UNAVAILABLE"
+                ? "unavailable"
+                : h.filtering && h.visible.has(id)
+                  ? "filter_match"
+                  : "neutral";
     for (const o of overlays) setOverlay(o, state, pulse);
   }
 }
@@ -283,7 +414,19 @@ function setVisible(objects: THREE.Object3D[], visible: boolean) {
 }
 
 /** A Venue Hive hall / environment model, placed in Sela's shared frame. */
-export function VenueModel({ url, position, showRoof, surfaceToSpot, highlight, sketchup = false, exterior = false, onColliders, onReady, onSurfaces }: VenueModelProps) {
+export function VenueModel({
+  url,
+  position,
+  showRoof,
+  surfaceToSpot,
+  highlight,
+  sketchup = false,
+  exterior = false,
+  onColliders,
+  onReady,
+  onSurfaces,
+  spotScale,
+}: VenueModelProps) {
   const { scene } = useGLTF(url, DRACO);
   const prepared = useMemo(() => prepareOnce(scene, surfaceToSpot, sketchup, exterior), [scene, surfaceToSpot, sketchup, exterior]);
 
@@ -302,6 +445,10 @@ export function VenueModel({ url, position, showRoof, surfaceToSpot, highlight, 
   useEffect(() => {
     setVisible(prepared.roofs, showRoof);
   }, [prepared, showRoof]);
+
+  useEffect(() => {
+    applySpotScale(prepared, scene, spotScale);
+  }, [prepared, scene, spotScale]);
 
   useFrame(({ clock, camera }) => {
     // the cutaway only applies from above: once the camera is down inside a hall (zone view,

@@ -39,8 +39,13 @@ export async function listSpots(filter: z.infer<typeof SpotFilter>, admin: boole
     ...(filter.q ? { OR: [{ name: { contains: filter.q, mode: "insensitive" } }, { spotId: { contains: filter.q } }] } : {}),
   };
   if (!admin) {
-    const rows = await prisma.spot.findMany({ where, include: withHall, orderBy: [{ hallId: "asc" }, { name: "asc" }] });
-    return rows.map(publicSpot);
+    // the advertiser on a confirmed booking is public (their ad is on show); pending requests are not
+    const rows = await prisma.spot.findMany({
+      where,
+      include: { ...withHall, bookings: { where: { status: "CONFIRMED" }, include: { company: true }, take: 1 } },
+      orderBy: [{ hallId: "asc" }, { name: "asc" }],
+    });
+    return rows.map((s) => ({ ...publicSpot(s), companyName: s.bookings[0]?.company.companyName ?? null }));
   }
   const rows = await prisma.spot.findMany({
     where,

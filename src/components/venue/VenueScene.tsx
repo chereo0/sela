@@ -1,5 +1,6 @@
 "use client";
 
+import { Html } from "@react-three/drei";
 import { Canvas, type ThreeEvent, useThree } from "@react-three/fiber";
 import { Suspense, useCallback, useEffect, useMemo, useRef, useState } from "react";
 import * as THREE from "three";
@@ -12,7 +13,7 @@ import { modelWorld } from "./HallModel";
 import { PortalMesh } from "./PortalMesh";
 import type { SpotView } from "./spotView";
 import { VenueLighting } from "./VenueLighting";
-import { type SpotHighlight, type SurfaceInfo, VenueModel } from "./VenueModel";
+import { type SpotHighlight, type SpotScale, type SurfaceInfo, VenueModel } from "./VenueModel";
 
 export type CameraMode = "orbit" | "walk";
 type Vec3 = [number, number, number];
@@ -38,6 +39,16 @@ interface VenueSceneProps {
   teleport?: Teleport | null;
   /** the halls themselves are on screen (the site and extra parts may still be streaming in) */
   onFirstView?: (ready: boolean) => void;
+  /** admin-set spot sizes, drawn by scaling the real meshes */
+  spotScale?: SpotScale;
+  /** floating names over spots (e.g. the company that booked it), world positions */
+  labels?: SpotLabel[];
+}
+
+export interface SpotLabel {
+  id: string;
+  text: string;
+  position: Vec3;
 }
 
 /**
@@ -190,6 +201,7 @@ function SceneContent(props: VenueSceneProps) {
               onColliders={colliderSetters[m.key]}
               onReady={readySetters[m.key]}
               onSurfaces={reportSurfaces}
+              spotScale={props.spotScale}
             />
           </Suspense>
         ))}
@@ -197,6 +209,14 @@ function SceneContent(props: VenueSceneProps) {
           <PortalMesh key={p.id} portal={{ ...p, position: onStage(p.position, stage) }} hovered={hoveredPortal === p.id} />
         ))}
       </group>
+
+      {(props.labels ?? []).map((l) => (
+        <Html key={l.id} position={l.position} center zIndexRange={[20, 0]} style={{ pointerEvents: "none" }}>
+          <div className="whitespace-nowrap rounded-full border border-white/20 bg-black/75 px-2.5 py-1 text-[11px] font-semibold text-white shadow-lg backdrop-blur">
+            {l.text}
+          </div>
+        </Html>
+      ))}
 
       <ViewShift active={props.view !== null && orbit} />
       {orbit ? (

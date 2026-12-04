@@ -21,11 +21,11 @@ Stack: Next.js 16, React Three Fiber, Prisma 7 (`prisma-client` + `@prisma/adapt
 | 2–3 | Database: Prisma schema, migrations (incl. CHECK constraints), seed from the 3D catalog | ✅ |
 | 4 | Auth: Supabase login/register/logout/me, roles, `requireAdmin`, `proxy.ts` session refresh; admin two-step sign-in (password + emailed code), `/login` page | ✅ tested against Supabase · ⏳ code email needs the template change below |
 | 5 | Spot / booking / company / hall / dashboard APIs | ✅ |
-| 6 | 3D geometry resize | ⏳ next |
-| 7 | Booking visualization (status colours, company labels) | ⏳ |
-| 8 | Admin sidebar in the 3D view | ⏳ |
+| 6 | 3D geometry resize | ✅ the spot's real meshes are scaled along the face's width / height (`applySpotScale` in `VenueModel.tsx`), live while typing |
+| 7 | Booking visualization (status colours, company labels) | ✅ booked red, reserved amber, not-for-sale grey; company name over confirmed bookings |
+| 8 | Admin sidebar in the 3D view | ✅ `AdminSpotPanel.tsx`: size, price (fixed / per m²), for sale / not; GO TO DASHBOARD button (admins only) |
 | 9 | Dashboard pages | ⏳ |
-| 10 | Realtime in the browser | ⏳ (server side done) |
+| 10 | Realtime in the browser | 🟡 3D view subscribes to the "venue" channel and re-fetches (`liveSpots.ts`); dashboard not yet |
 | 11 | Testing | 🟡 service tests pass (12/12) |
 | 12 | Documentation | ⏳ |
 
@@ -36,6 +36,15 @@ Stack: Next.js 16, React Three Fiber, Prisma 7 (`prisma-client` + `@prisma/adapt
 - `src/app/api/auth/{login,verify,resend-code,register,logout,me}`, `src/app/login/{page,LoginForm}.tsx`, `spots`, `spots/[id]{,/dimensions,/price,/status}`, `bookings`, `bookings/[id]{,/cancel}`, `companies{,/[id]}`, `halls{,/[id]}`, `dashboard/{overview,analytics,recent-bookings,hall-statistics}`
 - `src/proxy.ts`, `.env.example`, `tests/services.test.ts`
 - Removed: `src/lib/db.ts` (JSON-file store), `src/app/api/ad-types`
+
+## Files (phases 6–8)
+
+- `src/components/venue/liveSpots.ts` — live spot data (+ who is viewing) from `/api/spots` and `/api/auth/me`, refreshed on Supabase Realtime broadcasts
+- `src/components/venue/AdminSpotPanel.tsx` — admin editing panel, shown instead of the spot card for admins
+- `src/components/venue/VenueModel.tsx` — `spotBasis` / `applySpotScale` (resize), status states in `applyHighlight`
+- `src/components/venue/VenueScene.tsx` — `spotScale` and floating `labels`
+- `src/components/venue/VenueApp.tsx` — merges the database onto the 3D catalog; dev hook `__selaResize(id, w, h)`
+- `src/server/services/spots.ts` — public spot list includes the company of a confirmed booking
 
 ## Rules enforced
 
@@ -60,6 +69,8 @@ Supabase (2026-12-04): migrations applied, seed done (3 halls, 490 spots, admin)
 - Admin code email: Supabase → Authentication → Emails → **Magic Link** template must show `{{ .Token }}` (otherwise the email has only a link, no code). Supabase's built-in sender only delivers to the project's team members and a few emails per hour — set up custom SMTP (Authentication → Emails → SMTP Settings, e.g. Resend or Brevo) before going live.
 - 33 spots arrive BOOKED from the Venue Hive catalog without a booking/company: they show as booked with no company name.
 - Rate limiting is per serverless instance (not a global limit).
+- Resizing scales the ad face itself: the wall or frame it sits on keeps its size, and the logo stretches with the face. A spot split across a hall model and its Blender supplement resizes each part about its own centre.
+- Floor-standing items grow upwards from their base (bottom below 1 m in model space); others grow about their centre.
 - The old `/admin` page still targets the removed draft API; it is replaced in phase 9.
 
 ## Local development (Windows, PowerShell)
