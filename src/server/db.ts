@@ -13,5 +13,21 @@ function create() {
 }
 
 const globalForPrisma = globalThis as unknown as { prisma?: PrismaClient };
-export const prisma = globalForPrisma.prisma ?? create();
-if (process.env.NODE_ENV !== "production") globalForPrisma.prisma = prisma;
+
+function client(): PrismaClient {
+  if (!globalForPrisma.prisma) globalForPrisma.prisma = create();
+  return globalForPrisma.prisma;
+}
+
+/**
+ * Connected on first use, not when this file is imported: `next build` imports every route to
+ * collect its config, and a build (e.g. on Vercel) must not fail just because the database
+ * settings aren't there. A request that needs the database still fails clearly without them.
+ */
+export const prisma = new Proxy({} as PrismaClient, {
+  get(_target, prop) {
+    const c = client();
+    const value = Reflect.get(c, prop, c);
+    return typeof value === "function" ? value.bind(c) : value;
+  },
+});
