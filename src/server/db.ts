@@ -7,7 +7,9 @@ import { PrismaClient } from "@/generated/prisma/client";
  * DATABASE_URL is Supabase's pooled connection; keep the per-instance pool small on serverless.
  */
 function create() {
-  const url = process.env.DATABASE_URL;
+  // a value pasted with its .env quotes kept (as Vercel's env import does) still has to work:
+  // with a leading quote the URL can't be parsed and pg falls back to a host called "base"
+  const url = process.env.DATABASE_URL?.trim().replace(/^(["'])(.*)\1$/, "$2");
   if (!url) throw new Error("DATABASE_URL is not set — copy .env.example to .env.local and fill it in.");
   return new PrismaClient({ adapter: new PrismaPg({ connectionString: url, max: 5 }) });
 }
