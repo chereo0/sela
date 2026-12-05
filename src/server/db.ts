@@ -9,7 +9,7 @@ import { PrismaClient } from "@/generated/prisma/client";
 function create() {
   // a value pasted with its .env quotes kept (as Vercel's env import does) still has to work:
   // with a leading quote the URL can't be parsed and pg falls back to a host called "base"
-  const url = process.env.DATABASE_URL?.trim().replace(/^(["'])(.*)\1$/, "$2");
+  const url = process.env.DATABASE_URL?.trim().replace(/^["']+/, "").replace(/["']+$/, "");
   if (!url) throw new Error("DATABASE_URL is not set — copy .env.example to .env.local and fill it in.");
   if (!/^postgres(ql)?:\/\//i.test(url)) {
     // only the first characters (the scheme part), never the password
