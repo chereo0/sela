@@ -11,6 +11,10 @@ function create() {
   // with a leading quote the URL can't be parsed and pg falls back to a host called "base"
   const url = process.env.DATABASE_URL?.trim().replace(/^(["'])(.*)\1$/, "$2");
   if (!url) throw new Error("DATABASE_URL is not set — copy .env.example to .env.local and fill it in.");
+  if (!/^postgres(ql)?:\/\//i.test(url)) {
+    // only the first characters (the scheme part), never the password
+    throw new Error(`DATABASE_URL must start with postgresql:// — it starts with "${url.slice(0, 14)}…" (${url.length} chars)`);
+  }
   return new PrismaClient({ adapter: new PrismaPg({ connectionString: url, max: 5 }) });
 }
 
