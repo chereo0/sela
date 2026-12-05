@@ -4,8 +4,8 @@ import { Html } from "@react-three/drei";
 import { Canvas, type ThreeEvent, useThree } from "@react-three/fiber";
 import { Suspense, useCallback, useEffect, useMemo, useRef, useState } from "react";
 import * as THREE from "three";
-import type { Portal } from "@/lib/connections";
-import { ENV_MODEL, onStage, ROADS_MODEL, type Stage, VENUE_MODELS } from "@/lib/halls";
+import { hallCentre, type Portal } from "@/lib/connections";
+import { ENV_MODEL, onStage, ROADS_MODEL, type Stage, VENUE_ID, VENUE_MODELS } from "@/lib/halls";
 import { MODEL_SHIFT } from "@/lib/venue-catalog";
 import { findPortalId, findSpotId, OrbitRig, type Teleport, ViewShift, WalkControls, type WalkTarget } from "./Controls";
 import type { HallColliders } from "./HallModel";
@@ -43,6 +43,8 @@ interface VenueSceneProps {
   spotScale?: SpotScale;
   /** floating names over spots (e.g. the company that booked it), world positions */
   labels?: SpotLabel[];
+  /** on the all-halls stage: each hall's name floats over it; clicking it opens that hall */
+  onHallSelect?: (hallId: string) => void;
 }
 
 export interface SpotLabel {
@@ -86,6 +88,37 @@ function resetCamera(camera: THREE.PerspectiveCamera, position: Vec3, target: Ve
 }
 
 const add = (a: Vec3, b: Vec3): Vec3 => [a[0] + b[0], a[1] + b[1], a[2] + b[2]];
+
+/** Each hall's name floating above its roof (all-halls view); click a name to open that hall. */
+function HallNames({ stage, onSelect }: { stage: Stage; onSelect: (hallId: string) => void }) {
+  return (
+    <>
+      {stage.halls.map(({ config }) => {
+        const [x, z] = hallCentre(config.id);
+        const position = onStage([x, config.size[1] + 10, z], stage);
+        return (
+          <Html key={config.id} position={position} center zIndexRange={[30, 10]}>
+            <button
+              type="button"
+              onClick={() => onSelect(config.id)}
+              title={`Open ${config.name}`}
+              className="group flex flex-col items-center whitespace-nowrap"
+            >
+              <span className="rounded-full border border-[#fcb331]/60 bg-black/80 px-4 py-1.5 text-base font-bold text-white shadow-[0_6px_24px_rgba(0,0,0,0.5)] backdrop-blur transition group-hover:border-[#fcb331] group-hover:bg-[#fcb331] group-hover:text-black">
+                {config.name}
+              </span>
+              <span className="mt-1 rounded-full bg-black/60 px-2 py-0.5 text-[10px] font-medium uppercase tracking-widest text-white/70 opacity-0 transition group-hover:opacity-100">
+                Click to enter
+              </span>
+              {/* pin down to the hall */}
+              <span className="h-5 w-px bg-[#fcb331]/70" />
+            </button>
+          </Html>
+        );
+      })}
+    </>
+  );
+}
 const NO_SPOTS = new Map<string, string>();
 
 function SceneContent(props: VenueSceneProps) {
@@ -237,6 +270,10 @@ function SceneContent(props: VenueSceneProps) {
           </div>
         </Html>
       ))}
+
+      {orbit && stage.id === VENUE_ID && props.onHallSelect && (
+        <HallNames stage={stage} onSelect={props.onHallSelect} />
+      )}
 
       <ViewShift active={props.view !== null && orbit} />
       {orbit ? (

@@ -425,6 +425,7 @@ export function VenueApp() {
             onSurfaces={setSurfaces}
             spotScale={spotScale}
             labels={labels}
+            onHallSelect={switchStage}
             portals={stage.id === VENUE_ID ? PORTALS : []}
             onPortal={enterPortal}
             teleport={teleport}
