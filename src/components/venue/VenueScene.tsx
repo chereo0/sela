@@ -5,7 +5,7 @@ import { Canvas, type ThreeEvent, useThree } from "@react-three/fiber";
 import { Suspense, useCallback, useEffect, useMemo, useRef, useState } from "react";
 import * as THREE from "three";
 import type { Portal } from "@/lib/connections";
-import { ENV_MODEL, onStage, type Stage, VENUE_MODELS } from "@/lib/halls";
+import { ENV_MODEL, onStage, ROADS_MODEL, type Stage, VENUE_MODELS } from "@/lib/halls";
 import { MODEL_SHIFT } from "@/lib/venue-catalog";
 import { findPortalId, findSpotId, OrbitRig, type Teleport, ViewShift, WalkControls, type WalkTarget } from "./Controls";
 import type { HallColliders } from "./HallModel";
@@ -13,7 +13,7 @@ import { modelWorld } from "./HallModel";
 import { PortalMesh } from "./PortalMesh";
 import type { SpotView } from "./spotView";
 import { VenueLighting } from "./VenueLighting";
-import { type SpotHighlight, type SpotScale, type SurfaceInfo, VenueModel } from "./VenueModel";
+import { cutAwayInside, liftBuriedSpots, type SpotHighlight, type SpotScale, type SurfaceInfo, VenueModel } from "./VenueModel";
 
 export type CameraMode = "orbit" | "walk";
 type Vec3 = [number, number, number];
@@ -113,8 +113,11 @@ function SceneContent(props: VenueSceneProps) {
         // the ad spots, as split in the venue team's latest files (drawn over the hall's own faces)
         { key: `${config.id}-spots`, url: VENUE_MODELS[config.id]?.spots, sketchup: true },
         { key: `${config.id}-supp`, url: VENUE_MODELS[config.id]?.supplement, sketchup: true },
+        { key: `${config.id}-details`, url: VENUE_MODELS[config.id]?.details, sketchup: true },
       ]),
       { key: "env", url: ENV_MODEL, sketchup: false },
+      // roads and hard ground from the venue team's master site model (replace the outdoor model's own)
+      { key: "roads", url: ROADS_MODEL, sketchup: false },
     ].filter((m): m is { key: string; url: string; sketchup: boolean } => Boolean(m.url)),
     [stage],
   );
@@ -122,7 +125,7 @@ function SceneContent(props: VenueSceneProps) {
   // load in two waves: the halls first so there is something to look at quickly, then the
   // Blender-only extra parts and the outdoor site stream in around them
   const [ready, setReady] = useState<ReadonlySet<string>>(new Set());
-  const firstWave = useMemo(() => models.filter((m) => !m.key.endsWith("-supp") && m.key !== "env"), [models]);
+  const firstWave = useMemo(() => models.filter((m) => !m.key.endsWith("-supp") && !m.key.endsWith("-details") && m.key !== "env" && m.key !== "roads"), [models]);
   // spots live only in the spot layer: the hall models' own ad faces are shown plain, not as spots
   const isSpotLayer = (key: string) => key.endsWith("-spots");
   const hallsReady = firstWave.every((m) => ready.has(m.key));
@@ -148,6 +151,17 @@ function SceneContent(props: VenueSceneProps) {
     },
     [onSurfaces],
   );
+
+  // spot panels the venue files put inside a hall wall come out in front of it once both models are ready
+  useEffect(() => {
+    for (const { config } of stage.halls) {
+      const hall = colliders[config.id], spots = colliders[`${config.id}-spots`];
+      if (hall && spots) liftBuriedSpots(spots.meshes.filter((m) => m.userData.spotId), hall.meshes);
+      // the venue files' own version of what Venue Hive draws wrong: the hall model's part inside it goes
+      const details = colliders[`${config.id}-details`];
+      if (hall && details) cutAwayInside(hall.meshes, details.meshes);
+    }
+  }, [colliders, stage.halls]);
 
   const world = useMemo(() => {
     if (!models.every((m) => colliders[m.key])) return null;
@@ -203,7 +217,7 @@ function SceneContent(props: VenueSceneProps) {
               plainAds={!isSpotLayer(m.key)}
               highlight={highlight}
               sketchup={m.sketchup}
-              exterior={m.key === "env"}
+              exterior={m.key === "env" || m.key === "roads"}
               onColliders={colliderSetters[m.key]}
               onReady={readySetters[m.key]}
               onSurfaces={reportSurfaces}

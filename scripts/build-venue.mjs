@@ -216,7 +216,7 @@ for (const file of readdirSync("scripts/halls").filter((f) => f.endsWith("-layou
     const position = blenderToSite(l.centre);
     const indoor = before.filter((s) => s.environment === "indoor");
     const nearAll = before.reduce((best, s) => (!best || dist2(s.position, position) < dist2(best.position, position) ? s : best), null);
-    const side = nearAll?.environment ?? "indoor";
+    const side = l.environment ?? nearAll?.environment ?? "indoor";
     const pool = (side === "indoor" ? indoor : before.filter((s) => s.environment === "outdoor")).filter((s) => s.sqm && s.price);
     const near = pool.reduce((best, s) => (!best || dist2(s.position, position) < dist2(best.position, position) ? s : best), null) ?? nearAll;
     const perSqm = near?.sqm ? near.price / near.sqm : 0;

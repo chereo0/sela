@@ -2,13 +2,14 @@
 
 import { useGLTF } from "@react-three/drei";
 import { useFrame } from "@react-three/fiber";
-import { useEffect, useMemo } from "react";
+import { useEffect, useMemo, useRef } from "react";
 import * as THREE from "three";
 import { acceleratedRaycast, computeBoundsTree, disposeBoundsTree } from "three-mesh-bvh";
 import { type AdOverlay, dressAdSurface, type Occluder, setOverlay, type SpotState } from "./adSurface";
 import type { HallColliders } from "./HallModel";
-import { HIDDEN_SURFACES, PLAIN_SURFACES } from "@/lib/venue-catalog";
-import { applyPaving, PAVING_MATERIAL, projectAsphalt } from "./pavingTexture";
+import { HIDDEN_SURFACES, PLAIN_SURFACES, VENUE_SPOTS } from "@/lib/venue-catalog";
+import { applyPaving, hideOldRoads, PAVING_MATERIAL, projectAsphalt, projectRoad } from "./pavingTexture";
+import { fixStretchedUVs } from "./uvFix";
 
 const DRACO = "/draco/";
 
@@ -78,6 +79,12 @@ const ROOF = /ceiling|roof|^ROOF/i;
 const PLAIN = new Set(PLAIN_SURFACES.map(sanitizeName));
 /** hall-model faces of signs the latest files removed or moved (the spot layer has the new ones) */
 const HIDDEN = new Set(HIDDEN_SURFACES.map(sanitizeName));
+/** every current spot's surface names: a hall model's old ad face of one is redrawn by the spot layer */
+const SPOT_SURFACES = new Set(VENUE_SPOTS.flatMap((s) => s.surfaces).map(sanitizeName));
+/** digital spots (SketchUp's blue in the venue files): drawn as screens, the rest as printed banners */
+const SCREENS = new Set(VENUE_SPOTS.filter((s) => s.format === "digital").map((s) => s.id));
+/** spot id → indoor / outdoor */
+const ENVIRONMENT = new Map(VENUE_SPOTS.map((s) => [s.id, s.environment]));
 
 interface Prepared {
   meshes: THREE.Mesh[];
@@ -186,6 +193,11 @@ function prepare(scene: THREE.Object3D, surfaceToSpot: Map<string, string>, sket
     }
     // roads: their own UVs smear the asphalt into streaks, so map them from above instead
     projectAsphalt(mesh);
+    // the road layer from the venue team's master site model replaces the outdoor model's own roads
+    projectRoad(mesh);
+    if (exterior) hideOldRoads(mesh);
+    // faces whose texture mapping collapsed to a line (streaked walls): map them flat at the texture's scale
+    fixStretchedUVs(mesh);
     // surfaces of spots that are not sold: plain fascia, no picture that looks like an ad
     let plain = false;
     for (let p: THREE.Object3D | null = mesh; p && !plain; p = p.parent) plain = PLAIN.has(sanitizeName(p.name));
@@ -201,9 +213,31 @@ function prepare(scene: THREE.Object3D, surfaceToSpot: Map<string, string>, sket
       const mats = (Array.isArray(mesh.material) ? mesh.material : [mesh.material]).map(plainCopy);
       mesh.material = Array.isArray(mesh.material) ? mats : mats[0];
     } else if (plainAds && (Array.isArray(mesh.material) ? mesh.material : [mesh.material]).some(isOldAd)) {
-      // the hall model's own ad faces: the spot layer is drawn just in front of them
-      const mats = (Array.isArray(mesh.material) ? mesh.material : [mesh.material]).map((m) => (isOldAd(m) ? plainCopy(m) : m));
+      // the hall model's own ad faces: plain fascia, or gone where the spot layer redraws that sign
+      // (Venue Hive's copy can stand up to ~10 cm proud of the venue files' panel and would cover it)
+      let redrawn = false;
+      for (let p: THREE.Object3D | null = mesh; p && !redrawn; p = p.parent) redrawn = SPOT_SURFACES.has(sanitizeName(p.name));
+      const mats = (Array.isArray(mesh.material) ? mesh.material : [mesh.material]).map((m) => {
+        if (!isOldAd(m)) return m;
+        const c = plainCopy(m);
+        if (redrawn) c.visible = false;
+        return c;
+      });
       mesh.material = Array.isArray(mesh.material) ? mats : mats[0];
+      if (redrawn && mats.every((m) => !m.visible)) {
+        mesh.visible = false;
+        mesh.raycast = () => {};
+        continue;
+      }
+      if (redrawn) {
+        // clicks go through the hidden faces to the spot behind them
+        mesh.raycast = function (raycaster, hits) {
+          const from = hits.length;
+          acceleratedRaycast.call(this, raycaster, hits);
+          const kept = hits.splice(from).filter((h) => mats[h.face?.materialIndex ?? 0]?.visible !== false);
+          hits.push(...kept);
+        };
+      }
     }
     // which ad spot (if any) this mesh belongs to: its own name or an ancestor's
     let spotId: string | null = null;
@@ -220,8 +254,8 @@ function prepare(scene: THREE.Object3D, surfaceToSpot: Map<string, string>, sket
       // own material copy so highlighting one spot doesn't light up every poster
       const mats = (Array.isArray(mesh.material) ? mesh.material : [mesh.material]).map((m) => m.clone());
       mesh.material = Array.isArray(mesh.material) ? mats : mats[0];
-      // Sela logo on the panel + highlight overlay, the way Venue Hive dresses its spots
-      out.overlays.set(spotId, [...(out.overlays.get(spotId) ?? []), dressAdSurface(mesh, occluders)]);
+      // Sela logo on the panel (printed banner or lit screen) + highlight overlay, as Venue Hive dresses its spots
+      out.overlays.set(spotId, [...(out.overlays.get(spotId) ?? []), dressAdSurface(mesh, occluders, SCREENS.has(spotId))]);
       out.spotMeshes.set(spotId, [...(out.spotMeshes.get(spotId) ?? []), mesh]);
     }
     // collision trees are built after the model is on screen (see buildCollidersLater)
@@ -432,6 +466,166 @@ function applyHighlight(p: Prepared, h: SpotHighlight, pulse: number) {
   }
 }
 
+const liftRay = new THREE.Raycaster();
+
+/**
+ * The venue files put some panels where the hall model has a thick wall (a new banner drawn on the
+ * wall's inner face, 19 cm behind the outer face people see). Move each flat spot panel that the
+ * hall model covers on its viewing side out in front of that cover (at most 0.6 m).
+ * Runs once per panel, after both models' collision trees are built.
+ */
+export function liftBuriedSpots(spotMeshes: THREE.Mesh[], blockers: THREE.Mesh[]) {
+  const solid = (o: THREE.Object3D) => {
+    const m = (o as THREE.Mesh).material as THREE.MeshPhysicalMaterial | undefined;
+    return o.visible && !!m && !m.transparent && m.opacity === 1 && !(m.transmission > 0);
+  };
+  const a = new THREE.Vector3(), b = new THREE.Vector3(), c = new THREE.Vector3(), n = new THREE.Vector3();
+  // the hall's middle: an outdoor sign faces away from it, an indoor one towards it. A panel facing
+  // the other way is turned wrong, and pushing it would put it through the wall: leave it be.
+  const hallBox = new THREE.Box3();
+  for (const m of blockers) hallBox.expandByObject(m);
+  const middle = hallBox.getCenter(new THREE.Vector3());
+  for (const mesh of spotMeshes) {
+    const ln = mesh.userData.logoNormal as THREE.Vector3 | undefined;
+    if (!ln || mesh.userData.lifted) continue;
+    mesh.userData.lifted = true;
+    mesh.updateWorldMatrix(true, false);
+    const env = ENVIRONMENT.get(mesh.userData.spotId as string);
+    const centre = new THREE.Box3().setFromObject(mesh).getCenter(new THREE.Vector3());
+    const outwards = ln.x * (centre.x - middle.x) + ln.z * (centre.z - middle.z) > 0;
+    if (!env || (env === "outdoor") !== outwards) continue;
+    const pos = mesh.geometry.getAttribute("position");
+    const idx = mesh.geometry.getIndex();
+    const count = idx ? idx.count : pos.count;
+    const tris: { area: number; centre: THREE.Vector3 }[] = [];
+    let total = 0, flat = 0;
+    for (let i = 0; i < count; i += 3) {
+      a.fromBufferAttribute(pos, idx ? idx.getX(i) : i).applyMatrix4(mesh.matrixWorld);
+      b.fromBufferAttribute(pos, idx ? idx.getX(i + 1) : i + 1).applyMatrix4(mesh.matrixWorld);
+      c.fromBufferAttribute(pos, idx ? idx.getX(i + 2) : i + 2).applyMatrix4(mesh.matrixWorld);
+      n.subVectors(b, a).cross(c.clone().sub(a));
+      const area = n.length() / 2;
+      if (area < 1e-6) continue;
+      total += area;
+      if (Math.abs(n.normalize().dot(ln)) > 0.98) {
+        flat += area;
+        tris.push({ area, centre: a.clone().add(b).add(c).divideScalar(3) });
+      }
+    }
+    // only flat panels: a column wrap or a box sign has faces all round and is never inside a wall
+    if (!total || flat < 0.9 * total) continue;
+    tris.sort((x, y) => y.area - x.area);
+    const samples = tris.slice(0, 24);
+    const depths: number[] = [];
+    for (const t of samples) {
+      liftRay.set(t.centre.clone().addScaledVector(ln, 0.004), ln);
+      liftRay.near = 0;
+      liftRay.far = 0.6;
+      const hit = liftRay.intersectObjects(blockers, false).find((h) => solid(h.object));
+      if (hit) depths.push(hit.distance + 0.004);
+    }
+    if (depths.length < 0.5 * samples.length) continue;
+    depths.sort((x, y) => x - y);
+    const lift = depths[Math.floor(0.8 * (depths.length - 1))] + 0.015;
+    mesh.userData.liftedBy = lift;
+    // move the geometry (shared with the highlight fill) and the outline along the panel's facing
+    const local = ln.clone().transformDirection(mesh.matrixWorld.clone().invert()).multiplyScalar(lift);
+    mesh.geometry.translate(local.x, local.y, local.z);
+    if (mesh.geometry.boundsTree) mesh.geometry.computeBoundsTree();
+    for (const child of mesh.children) {
+      const g = (child as THREE.Mesh).geometry;
+      if (g && g !== mesh.geometry) g.translate(local.x, local.y, local.z);
+    }
+  }
+}
+
+/**
+ * Remove from the hall model whatever lies wholly inside one of the detail groups (the venue files'
+ * real loading gates, where Venue Hive drew a closed box). The wall behind a gate is one big face
+ * reaching well outside it and stays; the floor under it stays too. Removed triangles are collapsed
+ * to a point, so material groups and index ranges stay as they are. Runs once per hall mesh.
+ */
+export function cutAwayInside(hallMeshes: THREE.Mesh[], detailMeshes: THREE.Mesh[]) {
+  const groups = new Map<THREE.Object3D, THREE.Box3>();
+  for (const m of detailMeshes) {
+    let root: THREE.Object3D | null = m;
+    while (root && !/^DETAIL_/.test(root.name)) root = root.parent;
+    if (!root) continue;
+    const box = groups.get(root) ?? new THREE.Box3();
+    groups.set(root, box.union(new THREE.Box3().setFromObject(m)));
+  }
+  const boxes = [...groups.values()].map((b) => b.clone().expandByScalar(0.25));
+  if (!boxes.length) return;
+  const all = boxes.reduce((u, b) => u.union(b), new THREE.Box3());
+  const a = new THREE.Vector3(), b = new THREE.Vector3(), c = new THREE.Vector3(), n = new THREE.Vector3();
+  for (const mesh of hallMeshes) {
+    if (mesh.userData.cutDone || mesh.userData.spotId) continue;
+    mesh.userData.cutDone = true;
+    mesh.updateWorldMatrix(true, false);
+    if (!new THREE.Box3().setFromObject(mesh).intersectsBox(all)) continue;
+    const geo = mesh.geometry;
+    const pos = geo.getAttribute("position");
+    const index = geo.getIndex();
+    if (!index) continue; // collision trees index every mesh before this runs
+    let cut = 0;
+    for (let i = 0; i < index.count; i += 3) {
+      a.fromBufferAttribute(pos, index.getX(i)).applyMatrix4(mesh.matrixWorld);
+      b.fromBufferAttribute(pos, index.getX(i + 1)).applyMatrix4(mesh.matrixWorld);
+      c.fromBufferAttribute(pos, index.getX(i + 2)).applyMatrix4(mesh.matrixWorld);
+      const box = boxes.find((x) => x.containsPoint(a) && x.containsPoint(b) && x.containsPoint(c));
+      if (!box) continue;
+      // keep the ground: an upward face at the bottom of the box
+      n.subVectors(b, a).cross(c.clone().sub(a)).normalize();
+      if (n.y > 0.9 && Math.max(a.y, b.y, c.y) < box.min.y + 0.6) continue;
+      const v = index.getX(i);
+      index.setX(i + 1, v);
+      index.setX(i + 2, v);
+      cut++;
+    }
+    if (cut) {
+      index.needsUpdate = true;
+      if (geo.boundsTree) geo.computeBoundsTree();
+    }
+  }
+}
+
+/** Smallest on-screen size (pixels across) a fixed detail must have to be drawn. */
+const MIN_PIXELS = 1.5;
+
+/**
+ * Screen-size culling: a fixed mesh (not an ad spot) whose bounding sphere would be under
+ * MIN_PIXELS on screen leaves the camera's layer, so it is neither drawn nor picked. From above the
+ * site that drops thousands of fittings, louvres and rooftop parts; close up they come back.
+ */
+interface CullState {
+  frame: number;
+  spheres: THREE.Sphere[] | null;
+  /** the model's position the spheres were measured at: measured again when it moves (switching halls) */
+  key: string;
+}
+
+function cullSmall(p: Prepared, state: CullState, key: string, camera: THREE.PerspectiveCamera, height: number) {
+  if (!camera.isPerspectiveCamera) return;
+  if (!state.spheres || state.key !== key || state.spheres.length !== p.meshes.length) {
+    state.key = key;
+    state.spheres = p.meshes.map((m) => {
+      if (!m.geometry.boundingSphere) m.geometry.computeBoundingSphere();
+      m.updateWorldMatrix(true, false);
+      return m.geometry.boundingSphere!.clone().applyMatrix4(m.matrixWorld);
+    });
+  }
+  const k = height / 2 / Math.tan((camera.fov * Math.PI) / 360);
+  const eye = camera.position;
+  p.meshes.forEach((m, i) => {
+    if (m.userData.spotId) return;
+    const s = state.spheres![i];
+    const d = Math.max(s.center.distanceTo(eye) - s.radius, 0.1);
+    const show = (2 * s.radius * k) / d >= MIN_PIXELS;
+    if (show) m.layers.enable(0);
+    else m.layers.disable(0);
+  });
+}
+
 function setVisible(objects: THREE.Object3D[], visible: boolean) {
   for (const o of objects) o.visible = visible;
 }
@@ -477,10 +671,14 @@ export function VenueModel({
     applySpotScale(prepared, scene, spotScale);
   }, [prepared, scene, spotScale]);
 
-  useFrame(({ clock, camera }) => {
+  const cull = useRef<CullState>({ frame: 0, spheres: null, key: "" });
+
+  useFrame(({ clock, camera, size }) => {
     // the cutaway only applies from above: once the camera is down inside a hall (zone view,
     // close-up, zooming in), its ceiling is back so the hall looks real from the inside
     if (!showRoof) setVisible(prepared.roofs, camera.position.y < prepared.roofTop + position[1] + 1);
+    // skip drawing fixed details too small to see from here (a few times a second is enough)
+    if (cull.current.frame++ % 15 === 0) cullSmall(prepared, cull.current, `${position.join(",")}`, camera as THREE.PerspectiveCamera, size.height);
     applyHighlight(prepared, highlight, 0.5 + 0.5 * Math.sin(clock.getElapsedTime() * 4));
   });
 

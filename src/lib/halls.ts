@@ -54,12 +54,16 @@ export interface Stage {
  * split them, one mesh per spot (scripts/blender/spot_panels.py). The spot layer sits 1.5 cm in front
  * of the hall model's own faces, which are shown plain.
  */
-export const VENUE_MODELS: Record<string, { model: string; supplement: string; spots: string }> = {
-  hall1: { model: "/venue/hall1.glb", supplement: "/venue/hall1-supplement.glb", spots: "/venue/hall1-spots.glb" },
+export const VENUE_MODELS: Record<string, { model: string; supplement: string; spots: string; details?: string }> = {
+  // details: parts Venue Hive draws wrong (its closed boxes where the loading gates are), from the
+  // venue files (scripts/blender/details.py); the hall model's own version inside them is removed
+  hall1: { model: "/venue/hall1.glb", supplement: "/venue/hall1-supplement.glb", spots: "/venue/hall1-spots.glb", details: "/venue/hall1-details.glb" },
   hall2: { model: "/venue/hall2.glb", supplement: "/venue/hall2-supplement.glb", spots: "/venue/hall2-spots.glb" },
   hall3: { model: "/venue/hall3.glb", supplement: "/venue/hall3-supplement.glb", spots: "/venue/hall3-spots.glb" },
 };
 export const ENV_MODEL = "/venue/env.glb";
+/** Roads and hard ground around the venue from the venue team's master site model (scripts/blender/roads.py). */
+export const ROADS_MODEL = "/venue/roads.glb";
 
 /** Floor-plan models and settings behind Venue Hive's hall map (angle turns the hall's long axis across the map). */
 export const HALL_MAPS: Record<string, { url: string; angleDeg: number; hidden: string[] }> = {

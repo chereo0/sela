@@ -123,3 +123,41 @@ How it is built:
 
 In the 3D view the spot layer carries every spot; the Venue Hive hall models' own ad faces are shown
 plain underneath (exact material list `OLD_AD` in `VenueModel.tsx`).
+
+## Roads and speed (2026-12-04)
+
+**Roads.** The venue team's master site model (`road.blend`, 575 MB: the whole 22 × 7 km site, 48 M
+triangles) has the same ground layout as the site's outdoor model (checked on a 22 m grid around the
+venue). Its road surfaces within 1.5 km of the venue are now the site's roads:
+
+- `scripts/blender/roads.py` exports the faces of `Exposed Aggregate (92ITYU)` (roads) and
+  `Polished Concrete (6GLVX8)` (car parks, hard ground) as one mesh each → `public/venue/roads.glb`
+  (0.4 MB, 18 k triangles, WebP textures).
+- `projectRoad` (`pavingTexture.ts`) maps them from above at the texture's real size (2.5 m / 4 m a
+  repeat), measured from the mesh's corner, so nothing stretches or swims.
+- `hideOldRoads` lowers the outdoor model's own asphalt and flat concrete ground to 0.40 m, under the
+  road layer (≈0.49 m): where the file has no road, the old surface still fills the gap. Kerbs,
+  markings and steps are untouched.
+- Working files (cut-outs, plans, extracted textures) are in `docs/research/road/` (git-ignored).
+
+**Speed.**
+
+| | Before | After |
+|---|---|---|
+| 3D downloads | 123 MB | 71 MB |
+| Draw calls per frame (overview) | ~2 350 | ~870 |
+| Triangles per frame (overview) | 7.3 M | 3.4 M |
+| Frame rate (preview browser, overview) | ~14 fps | ~30 fps |
+
+- `scripts/optimize-models.mjs` (needs `@gltf-transform/cli`, a dev dependency): textures ≤ 2048 px as
+  WebP, supplements and the outdoor model welded and gently simplified, Draco again. Always starts
+  from the originals kept in `docs/research/models-original/` (git-ignored), so it can be re-run.
+  Names are kept (the site finds spots, roofs and plain surfaces by name).
+- Screen-size culling (`cullSmall`, `VenueModel.tsx`): fixed details under 1.5 px on screen are not
+  drawn (ad spots never culled).
+- The sun's shadow map is redrawn only when the view moves to a new 8 m grid point, or once a second,
+  instead of every frame (`VenueLighting.tsx`).
+
+**Hall 1 details.** `scripts/blender/details.py` exports the 7 loading gates from the venue files
+(`public/venue/hall1-details.glb`); `cutAwayInside` removes Venue Hive's closed boxes in their place.
+Walls whose texture coordinates collapsed (streaks) are re-mapped flat at load (`uvFix.ts`).

@@ -36,6 +36,35 @@ function logoTexture(): THREE.Texture {
   return logo;
 }
 
+/** The logo as a lit screen shows it: light mark on black. Black at every edge, so the rest of the panel stays dark. */
+let screen: THREE.CanvasTexture | null = null;
+function screenTexture(): THREE.CanvasTexture {
+  if (!screen) {
+    const canvas = document.createElement("canvas");
+    canvas.width = 1024;
+    canvas.height = Math.round(1024 / LOGO_ASPECT);
+    const ctx = canvas.getContext("2d")!;
+    ctx.fillStyle = "#000";
+    ctx.fillRect(0, 0, canvas.width, canvas.height);
+    const tex = new THREE.CanvasTexture(canvas);
+    tex.colorSpace = THREE.SRGBColorSpace;
+    tex.wrapS = tex.wrapT = THREE.ClampToEdgeWrapping;
+    tex.anisotropy = 8;
+    const img = new Image();
+    img.onload = () => {
+      // the logo file is black on white: inverted, and kept off the edges
+      ctx.filter = "invert(1)";
+      const pad = 0.04 * canvas.height;
+      ctx.drawImage(img, pad, pad, canvas.width - 2 * pad, canvas.height - 2 * pad);
+      ctx.filter = "none";
+      tex.needsUpdate = true;
+    };
+    img.src = LOGO_URL;
+    screen = tex;
+  }
+  return screen;
+}
+
 interface Tri {
   index: number;
   area: number;
@@ -512,12 +541,35 @@ export interface AdOverlay {
   edge: THREE.LineSegments<THREE.BufferGeometry, THREE.LineBasicMaterial>;
 }
 
-/** Put the Sela logo (or the neutral colour) on an ad mesh and add its highlight overlay. */
-export function dressAdSurface(mesh: THREE.Mesh, occluders: Occluder[] = []): AdOverlay {
+/**
+ * Put the Sela logo (or the neutral colour) on an ad mesh and add its highlight overlay.
+ * A banner is printed: black logo on white. A screen is lit: light logo glowing on a black glass panel.
+ */
+export function dressAdSurface(mesh: THREE.Mesh, occluders: Occluder[] = [], isScreen = false): AdOverlay {
   const withLogo = fitLogoUVs(mesh, occluders);
   const mats = Array.isArray(mesh.material) ? mesh.material : [mesh.material];
   for (const m of mats) {
     const std = m as THREE.MeshPhysicalMaterial;
+    if (isScreen) {
+      std.map = withLogo ? screenTexture() : null;
+      std.color?.setHex(withLogo ? 0xffffff : 0x0b0d12);
+      if ("roughness" in std) std.roughness = 0.3;
+      if ("metalness" in std) std.metalness = 0;
+      if ("transmission" in std && std.transmission > 0) {
+        std.transmission = 0;
+        std.transparent = false;
+        std.opacity = 1;
+        std.depthWrite = true;
+      }
+      // lit materials glow with the logo; unlit ones (no emissive channel) already show it at full brightness
+      if (std.emissive) {
+        std.emissive.setHex(0xffffff);
+        std.emissiveMap = withLogo ? screenTexture() : null;
+        std.emissiveIntensity = withLogo ? 0.9 : 0;
+      }
+      std.needsUpdate = true;
+      continue;
+    }
     if (withLogo) {
       std.map = logoTexture();
       std.color?.setHex(0xffffff);

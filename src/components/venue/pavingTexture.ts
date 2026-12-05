@@ -161,6 +161,96 @@ function asphaltTextures() {
   return asphaltCache;
 }
 
+/** The venue's roads and hard ground from the master site model (scripts/blender/roads.py): mesh name → metres per texture repeat. */
+const ROAD_TILES: Record<string, number> = { ROAD_Exposed_Aggregate: 2.5, ROAD_Polished_Concrete: 4 };
+
+/**
+ * Map a road mesh from above at its texture's real size, measured from the mesh's own corner
+ * (site coordinates run into the thousands; UVs that large swim on the GPU).
+ */
+export function projectRoad(mesh: THREE.Mesh) {
+  const tile = ROAD_TILES[mesh.name];
+  if (!tile) return;
+  const pos = mesh.geometry.getAttribute("position");
+  const uv = new Float32Array(pos.count * 2);
+  const v = new THREE.Vector3();
+  mesh.updateWorldMatrix(true, false);
+  mesh.geometry.computeBoundingBox();
+  const o = mesh.geometry.boundingBox!.min.clone().applyMatrix4(mesh.matrixWorld);
+  for (let i = 0; i < pos.count; i++) {
+    v.fromBufferAttribute(pos, i).applyMatrix4(mesh.matrixWorld);
+    uv[2 * i] = (v.x - o.x) / tile;
+    uv[2 * i + 1] = -(v.z - o.z) / tile;
+  }
+  mesh.geometry.setAttribute("uv", new THREE.BufferAttribute(uv, 2));
+  for (const m of (Array.isArray(mesh.material) ? mesh.material : [mesh.material]) as THREE.MeshStandardMaterial[]) {
+    if (m.map) {
+      m.map.wrapS = m.map.wrapT = THREE.RepeatWrapping;
+      m.map.anisotropy = 16;
+      m.map.needsUpdate = true;
+    }
+    m.roughness = 0.9;
+    m.metalness = 0;
+    m.side = THREE.FrontSide;
+    m.needsUpdate = true;
+  }
+  mesh.receiveShadow = true;
+}
+
+/** The outdoor model's own ground that the road layer replaces: its asphalt, and flat concrete slabs at road level. */
+const OLD_ROAD = /^Asphalt Texture$/;
+const OLD_SLAB = /^Concrete$/;
+
+/** Height (site metres) the old road surfaces are lowered to: under the road layer (about 0.49 m). */
+const OLD_ROAD_LEVEL = 0.4;
+
+/**
+ * Put the outdoor model's old road surfaces under the road layer: upward faces of its asphalt (at
+ * 0.625 m it would cover the new roads) and of its plain concrete ground below 0.6 m go down to
+ * 0.40 m. Where the road layer has a surface it now shows; where it has none, the old one still
+ * fills the gap. Kerbs, steps and markings stay where they are.
+ */
+export function hideOldRoads(mesh: THREE.Mesh) {
+  const mats = Array.isArray(mesh.material) ? mesh.material : [mesh.material];
+  if (!mats.some((m) => OLD_ROAD.test(m.name) || OLD_SLAB.test(m.name))) return;
+  const geo = mesh.geometry;
+  const pos = geo.getAttribute("position") as THREE.BufferAttribute;
+  const index = geo.getIndex();
+  const count = index ? index.count : pos.count;
+  const groups = geo.groups.length ? geo.groups : [{ start: 0, count, materialIndex: 0 }];
+  const at = (i: number) => (index ? index.getX(i) : i);
+  mesh.updateWorldMatrix(true, false);
+  const toLocal = mesh.matrixWorld.clone().invert();
+  const a = new THREE.Vector3(), b = new THREE.Vector3(), c = new THREE.Vector3(), n = new THREE.Vector3();
+  const lower = new Set<number>();
+  for (const g of groups) {
+    const name = mats[g.materialIndex ?? 0]?.name ?? "";
+    const road = OLD_ROAD.test(name), slab = OLD_SLAB.test(name);
+    if (!road && !slab) continue;
+    for (let i = g.start; i < g.start + g.count; i += 3) {
+      a.fromBufferAttribute(pos, at(i)).applyMatrix4(mesh.matrixWorld);
+      b.fromBufferAttribute(pos, at(i + 1)).applyMatrix4(mesh.matrixWorld);
+      c.fromBufferAttribute(pos, at(i + 2)).applyMatrix4(mesh.matrixWorld);
+      n.subVectors(b, a).cross(c.clone().sub(a)).normalize();
+      if (n.y < 0.9) continue;
+      if (slab && Math.max(a.y, b.y, c.y) > 0.6) continue;
+      lower.add(at(i)).add(at(i + 1)).add(at(i + 2));
+    }
+  }
+  if (!lower.size) return;
+  const v = new THREE.Vector3();
+  for (const k of lower) {
+    v.fromBufferAttribute(pos, k).applyMatrix4(mesh.matrixWorld);
+    if (v.y <= OLD_ROAD_LEVEL) continue;
+    v.y = OLD_ROAD_LEVEL;
+    v.applyMatrix4(toLocal);
+    pos.setXYZ(k, v.x, v.y, v.z);
+  }
+  pos.needsUpdate = true;
+  geo.computeBoundingBox();
+  geo.computeBoundingSphere();
+}
+
 /**
  * Re-map a flat ground mesh straight from above (world X/Z), so its texture keeps the same scale
  * everywhere instead of following the model's broken UVs. Only for meshes that carry nothing else.

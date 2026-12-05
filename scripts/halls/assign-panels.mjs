@@ -162,6 +162,14 @@ function orient(group, indoor) {
   const facing = n0[0] * toCentre[0] + n0[1] * toCentre[1];
   if ((indoor && facing < 0) || (!indoor && facing > 0)) flips.push(...group.map((p) => p.key));
 }
+// new spots whose side the nearest current spot gets wrong, checked against the venue files
+// (Hall 1's east wall: the big pink faces and the posters beside them are on the outside)
+const SIDE = {
+  "H1-NEW-05": "outdoor",
+  "H1-NEW-06": "outdoor",
+  "H1-NEW-07": "outdoor",
+  "H1-NEW-08": "outdoor",
+};
 // the side of the venue a new spot is on: that of the nearest current spot
 const nearestSpot = (b) => {
   let best = null;
@@ -216,13 +224,15 @@ const fresh = faces(loose).sort((a, b) => along(union(a)) - along(union(b)));
 fresh.forEach((g, i) => {
   const surface = `${prefix}-NEW-${String(i + 1).padStart(2, "0")}`;
   for (const p of g) mapping[p.key] = surface;
-  orient(g, (nearestSpot(union(g))?.environment ?? "indoor") === "indoor");
+  const environment = SIDE[surface] ?? nearestSpot(union(g))?.environment ?? "indoor";
+  orient(g, environment === "indoor");
   const m = measure(g);
   layout.spots.push({
     surface,
     baseId: null,
     change: "new",
     part: null,
+    environment,
     width: m.width,
     height: m.height,
     sqm: +(m.width * m.height).toFixed(2),

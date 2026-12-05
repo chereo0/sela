@@ -38,11 +38,33 @@ function configureRenderer(gl: THREE.WebGLRenderer) {
   gl.shadowMap.type = THREE.PCFShadowMap;
 }
 
-/** Sun that follows what you're looking at, so its sharp shadow area is always on screen. */
+/** Shadows are redrawn when the sun's area moves this far (metres), and at least every REFRESH frames. */
+const SHADOW_STEP = 8;
+const SHADOW_REFRESH = 60;
+
+/**
+ * Sun that follows what you're looking at, so its sharp shadow area is always on screen.
+ * Nothing in the venue moves, so the shadow map (a second drawing of the whole scene) is only
+ * redrawn when that area moves to a new 8 m grid point, and once a second for models that load in.
+ */
 function Sun({ focus }: { focus: () => THREE.Vector3 }) {
   const light = useRef<THREE.DirectionalLight>(null);
   const target = useRef<THREE.Object3D>(null);
-  useFrame(() => placeSun(light.current, target.current, focus()));
+  const last = useRef({ x: NaN, z: NaN, frame: 0 });
+  useFrame(({ gl }) => {
+    gl.shadowMap.autoUpdate = false;
+    const f = focus();
+    const x = Math.round(f.x / SHADOW_STEP) * SHADOW_STEP;
+    const z = Math.round(f.z / SHADOW_STEP) * SHADOW_STEP;
+    const l = last.current;
+    if (x !== l.x || z !== l.z || ++l.frame >= SHADOW_REFRESH) {
+      l.x = x;
+      l.z = z;
+      l.frame = 0;
+      placeSun(light.current, target.current, new THREE.Vector3(x, f.y, z));
+      gl.shadowMap.needsUpdate = true;
+    }
+  });
   return (
     <>
       <directionalLight
